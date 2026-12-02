@@ -1,68 +1,301 @@
 {
-  "asOf": "2026-05-01",
-  "snapshots": 28,
-  "observations": 50,
+  "asOf": "2026-12-02",
+  "snapshots": 56,
+  "observations": 97,
   "startScoreMin": 80,
   "regime": "Normal",
   "methodology": "weekly-sampled, non-overlapping 180-day windows, re-scored at each horizon using full model",
   "scoreStats": {
     "30": {
-      "n": 7,
-      "medianChange": -1,
-      "meanChange": -1.9,
-      "retentionAbove80Pct": 57.1,
-      "retentionAbove70Pct": 100,
+      "n": 51,
+      "medianChange": -3,
+      "meanChange": -4.6,
+      "retentionAbove80Pct": 43.1,
+      "retentionAbove70Pct": 84.3,
       "droppedBelow50Pct": 0
     },
     "90": {
-      "n": 5,
-      "medianChange": -3,
-      "meanChange": -2.8,
-      "retentionAbove80Pct": 40,
-      "retentionAbove70Pct": 100,
-      "droppedBelow50Pct": 0
+      "n": 59,
+      "medianChange": -9,
+      "meanChange": -9.8,
+      "retentionAbove80Pct": 22,
+      "retentionAbove70Pct": 62.7,
+      "droppedBelow50Pct": 3.4
     },
-    "180": null
+    "180": {
+      "n": 37,
+      "medianChange": -12,
+      "meanChange": -12.6,
+      "retentionAbove80Pct": 13.5,
+      "retentionAbove70Pct": 51.4,
+      "droppedBelow50Pct": 0
+    }
   },
   "labelTransitions": {
     "30": {
-      "Buy Now": 1,
-      "missing": 12
+      "Buy Now": 4,
+      "missing": 10,
+      "Avoid": 3
     },
     "90": {
-      "Buy Now": 1,
-      "missing": 12
+      "Buy Now": 6,
+      "Avoid": 8,
+      "Watchlist": 1,
+      "missing": 2
     },
     "180": {
-      "Buy Now": 1,
-      "missing": 12
+      "Buy Now": 3,
+      "missing": 5,
+      "Avoid": 5,
+      "Staged Buy": 4
     }
   },
   "scorePercentiles": {
     "30": [
-      74.4,
-      77.5,
-      80,
+      68,
+      74.5,
+      79,
       81,
-      82.4
+      82
     ],
     "90": [
-      74,
-      77,
-      77,
-      81,
-      82.2
+      59.8,
+      67,
+      73,
+      79,
+      81
     ],
-    "180": null,
+    "180": [
+      57.2,
+      62,
+      70,
+      75,
+      80.4
+    ],
     "start": [
       80,
       80,
-      82,
+      81,
       83,
-      85.1
+      85
     ]
   },
-  "buyNowN": 13,
-  "verdict": "insufficient-data",
-  "verdictReason": "Only 50 observations with full 180-day follow-up (need 20). 0 more needed before the verdict is meaningful."
+  "buyNowN": 17,
+  "verdict": "mixed",
+  "verdictReason": "51.4% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal.",
+  "multiThresholdStats": {
+    "72": {
+      "observations": 97,
+      "buyNowN": 17,
+      "scoreStats": {
+        "30": {
+          "n": 51,
+          "medianChange": -3,
+          "meanChange": -4.6,
+          "retentionAbove80Pct": 43.1,
+          "retentionAbove70Pct": 84.3,
+          "droppedBelow50Pct": 0
+        },
+        "90": {
+          "n": 59,
+          "medianChange": -9,
+          "meanChange": -9.8,
+          "retentionAbove80Pct": 22,
+          "retentionAbove70Pct": 62.7,
+          "droppedBelow50Pct": 3.4
+        },
+        "180": {
+          "n": 37,
+          "medianChange": -12,
+          "meanChange": -12.6,
+          "retentionAbove80Pct": 13.5,
+          "retentionAbove70Pct": 51.4,
+          "droppedBelow50Pct": 0
+        }
+      },
+      "labelTransitions": {
+        "30": {
+          "Buy Now": 4,
+          "missing": 10,
+          "Avoid": 3
+        },
+        "90": {
+          "Buy Now": 6,
+          "Avoid": 8,
+          "Watchlist": 1,
+          "missing": 2
+        },
+        "180": {
+          "Buy Now": 3,
+          "missing": 5,
+          "Avoid": 5,
+          "Staged Buy": 4
+        }
+      },
+      "verdict": "mixed",
+      "verdictReason": "51.4% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
+    },
+    "77": {
+      "observations": 97,
+      "buyNowN": 17,
+      "scoreStats": {
+        "30": {
+          "n": 51,
+          "medianChange": -3,
+          "meanChange": -4.6,
+          "retentionAbove80Pct": 43.1,
+          "retentionAbove70Pct": 84.3,
+          "droppedBelow50Pct": 0
+        },
+        "90": {
+          "n": 59,
+          "medianChange": -9,
+          "meanChange": -9.8,
+          "retentionAbove80Pct": 22,
+          "retentionAbove70Pct": 62.7,
+          "droppedBelow50Pct": 3.4
+        },
+        "180": {
+          "n": 37,
+          "medianChange": -12,
+          "meanChange": -12.6,
+          "retentionAbove80Pct": 13.5,
+          "retentionAbove70Pct": 51.4,
+          "droppedBelow50Pct": 0
+        }
+      },
+      "labelTransitions": {
+        "30": {
+          "Buy Now": 4,
+          "missing": 10,
+          "Avoid": 3
+        },
+        "90": {
+          "Buy Now": 6,
+          "Avoid": 8,
+          "Watchlist": 1,
+          "missing": 2
+        },
+        "180": {
+          "Buy Now": 3,
+          "missing": 5,
+          "Avoid": 5,
+          "Staged Buy": 4
+        }
+      },
+      "verdict": "mixed",
+      "verdictReason": "51.4% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
+    },
+    "80": {
+      "observations": 97,
+      "buyNowN": 17,
+      "scoreStats": {
+        "30": {
+          "n": 51,
+          "medianChange": -3,
+          "meanChange": -4.6,
+          "retentionAbove80Pct": 43.1,
+          "retentionAbove70Pct": 84.3,
+          "droppedBelow50Pct": 0
+        },
+        "90": {
+          "n": 59,
+          "medianChange": -9,
+          "meanChange": -9.8,
+          "retentionAbove80Pct": 22,
+          "retentionAbove70Pct": 62.7,
+          "droppedBelow50Pct": 3.4
+        },
+        "180": {
+          "n": 37,
+          "medianChange": -12,
+          "meanChange": -12.6,
+          "retentionAbove80Pct": 13.5,
+          "retentionAbove70Pct": 51.4,
+          "droppedBelow50Pct": 0
+        }
+      },
+      "labelTransitions": {
+        "30": {
+          "Buy Now": 4,
+          "missing": 10,
+          "Avoid": 3
+        },
+        "90": {
+          "Buy Now": 6,
+          "Avoid": 8,
+          "Watchlist": 1,
+          "missing": 2
+        },
+        "180": {
+          "Buy Now": 3,
+          "missing": 5,
+          "Avoid": 5,
+          "Staged Buy": 4
+        }
+      },
+      "verdict": "mixed",
+      "verdictReason": "51.4% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
+    }
+  },
+  "avoidStats": {
+    "30": null,
+    "90": null,
+    "180": null,
+    "observations": 0
+  },
+  "regressionBaseline": {
+    "overallMean": 81.9,
+    "rho30": 0.762,
+    "expectedChange30": 0.5,
+    "expectedChange90": 1.1,
+    "expectedChange180": 1.5
+  },
+  "mostUnstable": [
+    {
+      "ticker": "GOOG",
+      "startDate": "2026-08-05",
+      "scoreStart": 80,
+      "labelStart": "Buy Now",
+      "maxSwing": 34,
+      "scoreAtSwing": 46,
+      "horizon": "90"
+    },
+    {
+      "ticker": "GOOGL",
+      "startDate": "2026-08-05",
+      "scoreStart": 80,
+      "labelStart": "Buy Now",
+      "maxSwing": 34,
+      "scoreAtSwing": 46,
+      "horizon": "90"
+    },
+    {
+      "ticker": "PRU.L",
+      "startDate": "2026-04-20",
+      "scoreStart": 88,
+      "labelStart": "Buy Now",
+      "maxSwing": 33,
+      "scoreAtSwing": 55,
+      "horizon": "180"
+    },
+    {
+      "ticker": "TXT",
+      "startDate": "2026-04-20",
+      "scoreStart": 84,
+      "labelStart": "Avoid",
+      "maxSwing": 31,
+      "scoreAtSwing": 53,
+      "horizon": "180"
+    },
+    {
+      "ticker": "TRIG.L",
+      "startDate": "2026-06-10",
+      "scoreStart": 80,
+      "labelStart": "Avoid",
+      "maxSwing": 30,
+      "scoreAtSwing": 50,
+      "horizon": "30"
+    }
+  ]
 }
