@@ -1,24 +1,16 @@
 {
-  "asOf": "2026-11-28T00:01:12Z",
+  "asOf": "2026-12-02T07:52:37Z",
   "series": {
     "VIXCLS": {
       "name": "VIX",
       "source": "CBOE via FRED",
-      "latest": 26.8,
-      "latestDate": "2026-11-26",
-      "delta1mPct": 52.968036529680376,
-      "delta1yPct": 55.9045956951716,
-      "deltaYoYPct": 55.9045956951716,
-      "deltaYoYAbs": 9.61,
+      "latest": 21.96,
+      "latestDate": "2026-11-30",
+      "delta1mPct": 3.8297872340425645,
+      "delta1yPct": 27.378190255220435,
+      "deltaYoYPct": 27.378190255220435,
+      "deltaYoYAbs": 4.720000000000002,
       "history": [
-        {
-          "date": "2026-03-19",
-          "value": 24.06
-        },
-        {
-          "date": "2026-03-20",
-          "value": 26.78
-        },
         {
           "date": "2026-03-23",
           "value": 26.15
@@ -730,23 +722,27 @@
         {
           "date": "2026-11-26",
           "value": 26.8
+        },
+        {
+          "date": "2026-11-27",
+          "value": 23.81
+        },
+        {
+          "date": "2026-11-30",
+          "value": 21.96
         }
       ]
     },
     "T10Y2Y": {
       "name": "10y-2y spread",
       "source": "Federal Reserve Board via FRED",
-      "latest": 0.25,
-      "latestDate": "2026-11-27",
-      "delta1mPct": -34.21052631578947,
-      "delta1yPct": -54.545454545454554,
-      "deltaYoYPct": -54.545454545454554,
-      "deltaYoYAbs": -0.30000000000000004,
+      "latest": 0.19,
+      "latestDate": "2026-11-30",
+      "delta1mPct": -40.625,
+      "delta1yPct": -65.45454545454545,
+      "deltaYoYPct": -65.45454545454545,
+      "deltaYoYAbs": -0.36000000000000004,
       "history": [
-        {
-          "date": "2026-03-12",
-          "value": 0.51
-        },
         {
           "date": "2026-03-13",
           "value": 0.55
@@ -1462,27 +1458,23 @@
         {
           "date": "2026-11-27",
           "value": 0.25
+        },
+        {
+          "date": "2026-11-30",
+          "value": 0.19
         }
       ]
     },
     "DGS10": {
       "name": "US 10y yield",
       "source": "Federal Reserve Board via FRED",
-      "latest": 4.85,
-      "latestDate": "2026-11-25",
-      "delta1mPct": -3.000000000000007,
-      "delta1yPct": 20.947630922693264,
-      "deltaYoYPct": 20.947630922693264,
+      "latest": 4.93,
+      "latestDate": "2026-11-30",
+      "delta1mPct": 0.4073319755600728,
+      "delta1yPct": 20.537897310513443,
+      "deltaYoYPct": 20.537897310513443,
       "deltaYoYAbs": 0.8399999999999999,
       "history": [
-        {
-          "date": "2026-03-11",
-          "value": 4.21
-        },
-        {
-          "date": "2026-03-12",
-          "value": 4.27
-        },
         {
           "date": "2026-03-13",
           "value": 4.28
@@ -2194,6 +2186,14 @@
         {
           "date": "2026-11-25",
           "value": 4.85
+        },
+        {
+          "date": "2026-11-27",
+          "value": 4.94
+        },
+        {
+          "date": "2026-11-30",
+          "value": 4.93
         }
       ]
     },
@@ -2207,10 +2207,6 @@
       "deltaYoYPct": -8.888888888888896,
       "deltaYoYAbs": -0.40000000000000036,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 4.2
-        },
         {
           "date": "2024-12-01",
           "value": 4.1
@@ -2312,10 +2308,6 @@
       "deltaYoYAbs": 12.413000000000011,
       "history": [
         {
-          "date": "2024-11-01",
-          "value": 316.528
-        },
-        {
           "date": "2024-12-01",
           "value": 317.604
         },
@@ -2416,10 +2408,6 @@
       "deltaYoYAbs": 78.0,
       "history": [
         {
-          "date": "2024-11-01",
-          "value": 12711.0
-        },
-        {
           "date": "2024-12-01",
           "value": 12693.0
         },
@@ -2516,29 +2504,13 @@
     "DTWEXBGS": {
       "name": "Dollar index (broad)",
       "source": "Federal Reserve Board via FRED",
-      "latest": 123.5978,
-      "latestDate": "2026-11-20",
-      "delta1mPct": 1.8588751481347798,
-      "delta1yPct": 1.5686722453732447,
-      "deltaYoYPct": 1.5686722453732447,
-      "deltaYoYAbs": 1.9089000000000027,
+      "latest": 123.9881,
+      "latestDate": "2026-11-27",
+      "delta1mPct": 1.7554499787031628,
+      "delta1yPct": 2.4248942815814942,
+      "deltaYoYPct": 2.4248942815814942,
+      "deltaYoYAbs": 2.9354000000000013,
       "history": [
-        {
-          "date": "2026-03-06",
-          "value": 119.491
-        },
-        {
-          "date": "2026-03-09",
-          "value": 119.5151
-        },
-        {
-          "date": "2026-03-10",
-          "value": 118.7255
-        },
-        {
-          "date": "2026-03-11",
-          "value": 119.2885
-        },
         {
           "date": "2026-03-12",
           "value": 119.8227
@@ -3242,6 +3214,22 @@
         {
           "date": "2026-11-20",
           "value": 123.5978
+        },
+        {
+          "date": "2026-11-23",
+          "value": 124.0404
+        },
+        {
+          "date": "2026-11-24",
+          "value": 123.9998
+        },
+        {
+          "date": "2026-11-25",
+          "value": 124.1034
+        },
+        {
+          "date": "2026-11-27",
+          "value": 123.9881
         }
       ]
     },
@@ -3980,21 +3968,13 @@
     "BAMLH0A0HYM2": {
       "name": "US HY credit spread",
       "source": "ICE BofA via FRED",
-      "latest": 3.77,
-      "latestDate": "2026-11-26",
-      "delta1mPct": 18.55345911949685,
-      "delta1yPct": 25.666666666666664,
-      "deltaYoYPct": 25.666666666666664,
-      "deltaYoYAbs": 0.77,
+      "latest": 3.6,
+      "latestDate": "2026-11-30",
+      "delta1mPct": 4.956268221574342,
+      "delta1yPct": 23.28767123287672,
+      "deltaYoYPct": 23.28767123287672,
+      "deltaYoYAbs": 0.6800000000000002,
       "history": [
-        {
-          "date": "2026-03-23",
-          "value": 3.19
-        },
-        {
-          "date": "2026-03-24",
-          "value": 3.19
-        },
         {
           "date": "2026-03-25",
           "value": 3.17
@@ -4706,6 +4686,14 @@
         {
           "date": "2026-11-26",
           "value": 3.77
+        },
+        {
+          "date": "2026-11-27",
+          "value": 3.68
+        },
+        {
+          "date": "2026-11-30",
+          "value": 3.6
         }
       ]
     },
@@ -4719,10 +4707,6 @@
       "deltaYoYPct": -13.302752293577983,
       "deltaYoYAbs": -29000.0,
       "history": [
-        {
-          "date": "2024-11-30",
-          "value": 222000.0
-        },
         {
           "date": "2024-12-07",
           "value": 238000.0
@@ -5148,10 +5132,6 @@
       "deltaYoYAbs": -246000.0,
       "history": [
         {
-          "date": "2024-11-30",
-          "value": 1859000.0
-        },
-        {
           "date": "2024-12-07",
           "value": 1865000.0
         },
@@ -5565,16 +5545,12 @@
       "name": "Fed funds rate",
       "source": "Federal Reserve Board via FRED",
       "latest": 3.88,
-      "latestDate": "2026-10-01",
-      "delta1mPct": 3.4666666666666637,
-      "delta1yPct": -5.134474327628361,
-      "deltaYoYPct": -5.134474327628361,
-      "deltaYoYAbs": -0.20999999999999996,
+      "latestDate": "2026-11-01",
+      "delta1mPct": 0.0,
+      "delta1yPct": 0.0,
+      "deltaYoYPct": 0.0,
+      "deltaYoYAbs": 0.0,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 4.64
-        },
         {
           "date": "2024-12-01",
           "value": 4.48
@@ -5666,27 +5642,23 @@
         {
           "date": "2026-10-01",
           "value": 3.88
+        },
+        {
+          "date": "2026-11-01",
+          "value": 3.88
         }
       ]
     },
     "DFII10": {
       "name": "US 10y real yield",
       "source": "Federal Reserve Board via FRED",
-      "latest": 2.73,
-      "latestDate": "2026-11-25",
-      "delta1mPct": 2.631578947368415,
-      "delta1yPct": 52.513966480446925,
-      "deltaYoYPct": 52.513966480446925,
-      "deltaYoYAbs": 0.94,
+      "latest": 2.78,
+      "latestDate": "2026-11-30",
+      "delta1mPct": 6.1068702290076216,
+      "delta1yPct": 50.27027027027026,
+      "deltaYoYPct": 50.27027027027026,
+      "deltaYoYAbs": 0.9299999999999997,
       "history": [
-        {
-          "date": "2026-03-11",
-          "value": 1.85
-        },
-        {
-          "date": "2026-03-12",
-          "value": 1.89
-        },
         {
           "date": "2026-03-13",
           "value": 1.92
@@ -6398,6 +6370,14 @@
         {
           "date": "2026-11-25",
           "value": 2.73
+        },
+        {
+          "date": "2026-11-27",
+          "value": 2.79
+        },
+        {
+          "date": "2026-11-30",
+          "value": 2.78
         }
       ]
     },
@@ -6407,14 +6387,10 @@
       "latest": 136.1,
       "latestDate": "2025-03-01",
       "delta1mPct": 0.3687315634218289,
-      "delta1yPct": 1.1144130757800892,
-      "deltaYoYPct": 1.1144130757800892,
-      "deltaYoYAbs": 1.5,
+      "delta1yPct": 0.7401924500370096,
+      "deltaYoYPct": 0.7401924500370096,
+      "deltaYoYAbs": 1.0,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 134.6
-        },
         {
           "date": "2024-12-01",
           "value": 135.1
@@ -6443,10 +6419,6 @@
       "deltaYoYPct": -2.083333333333326,
       "deltaYoYAbs": -0.09999999999999964,
       "history": [
-        {
-          "date": "2024-11-01",
-          "value": 4.4
-        },
         {
           "date": "2024-12-01",
           "value": 4.4
@@ -6540,10 +6512,6 @@
       "deltaYoYAbs": -0.8399999999999999,
       "history": [
         {
-          "date": "2024-11-01",
-          "value": 4.68
-        },
-        {
           "date": "2024-12-01",
           "value": 4.64
         },
@@ -6604,17 +6572,13 @@
     "DEXUSUK": {
       "name": "GBP/USD",
       "source": "Federal Reserve Board via FRED",
-      "latest": 1.3104,
-      "latestDate": "2026-11-20",
-      "delta1mPct": -2.1432305279665407,
-      "delta1yPct": 0.19114611208807605,
-      "deltaYoYPct": 0.19114611208807605,
-      "deltaYoYAbs": 0.0024999999999999467,
+      "latest": 1.3023,
+      "latestDate": "2026-11-23",
+      "delta1mPct": -2.456744813122608,
+      "delta1yPct": -0.5574221136224865,
+      "deltaYoYPct": -0.5574221136224865,
+      "deltaYoYAbs": -0.007300000000000084,
       "history": [
-        {
-          "date": "2026-03-06",
-          "value": 1.3398
-        },
         {
           "date": "2026-03-09",
           "value": 1.3395
@@ -7330,27 +7294,23 @@
         {
           "date": "2026-11-20",
           "value": 1.3104
+        },
+        {
+          "date": "2026-11-23",
+          "value": 1.3023
         }
       ]
     },
     "IRLTLT01GBM156N": {
       "name": "UK 10y gilt yield",
       "source": "Bank of England",
-      "latest": 5.4568,
-      "latestDate": "2026-11-25",
-      "delta1mPct": -2.4787775891341264,
-      "delta1yPct": 8.76402702756573,
-      "deltaYoYPct": 8.76402702756573,
-      "deltaYoYAbs": 0.4397000000000002,
+      "latest": 5.4171,
+      "latestDate": "2026-11-27",
+      "delta1mPct": -3.0132130196584015,
+      "delta1yPct": 9.167304824473003,
+      "deltaYoYPct": 9.167304824473003,
+      "deltaYoYAbs": 0.4548999999999994,
       "history": [
-        {
-          "date": "2026-03-12",
-          "value": 5.2423
-        },
-        {
-          "date": "2026-03-13",
-          "value": 5.2755
-        },
         {
           "date": "2026-03-16",
           "value": 5.2244
@@ -8062,27 +8022,27 @@
         {
           "date": "2026-11-25",
           "value": 5.4568
+        },
+        {
+          "date": "2026-11-26",
+          "value": 5.4581
+        },
+        {
+          "date": "2026-11-27",
+          "value": 5.4171
         }
       ]
     },
     "FTSE": {
       "name": "FTSE 100",
       "source": "Yahoo Finance",
-      "latest": NaN,
-      "latestDate": "2026-11-27",
-      "delta1mPct": NaN,
-      "delta1yPct": NaN,
-      "deltaYoYPct": NaN,
-      "deltaYoYAbs": NaN,
+      "latest": 10785.400390625,
+      "latestDate": "2026-12-01",
+      "delta1mPct": 0.2239560868567388,
+      "delta1yPct": 11.161044994846689,
+      "deltaYoYPct": 11.161044994846689,
+      "deltaYoYAbs": 1082.900390625,
       "history": [
-        {
-          "date": "2026-03-16",
-          "value": 10317.7001953125
-        },
-        {
-          "date": "2026-03-17",
-          "value": 10403.599609375
-        },
         {
           "date": "2026-03-18",
           "value": 10305.2998046875
@@ -8793,28 +8753,28 @@
         },
         {
           "date": "2026-11-27",
-          "value": NaN
+          "value": 10698.7998046875
+        },
+        {
+          "date": "2026-11-30",
+          "value": 10695.2001953125
+        },
+        {
+          "date": "2026-12-01",
+          "value": 10785.400390625
         }
       ]
     },
     "FTMC": {
       "name": "FTSE 250",
       "source": "Yahoo Finance",
-      "latest": NaN,
-      "latestDate": "2026-11-27",
-      "delta1mPct": NaN,
-      "delta1yPct": NaN,
-      "deltaYoYPct": NaN,
-      "deltaYoYAbs": NaN,
+      "latest": 24201.400390625,
+      "latestDate": "2026-12-01",
+      "delta1mPct": -2.3975737546710443,
+      "delta1yPct": 9.902960619970663,
+      "deltaYoYPct": 9.902960619970663,
+      "deltaYoYAbs": 2180.701171875,
       "history": [
-        {
-          "date": "2026-03-16",
-          "value": 22022.5
-        },
-        {
-          "date": "2026-03-17",
-          "value": 22186.599609375
-        },
         {
           "date": "2026-03-18",
           "value": 22080.80078125
@@ -9525,7 +9485,15 @@
         },
         {
           "date": "2026-11-27",
-          "value": NaN
+          "value": 24314.69921875
+        },
+        {
+          "date": "2026-11-30",
+          "value": 24124.30078125
+        },
+        {
+          "date": "2026-12-01",
+          "value": 24201.400390625
         }
       ]
     }
@@ -9534,7 +9502,7 @@
     "regime": "Normal",
     "confidence": 0.5,
     "reasons": [
-      "VIX at 26.8",
+      "VIX at 22.0",
       "CPI +3.8% YoY"
     ]
   },
