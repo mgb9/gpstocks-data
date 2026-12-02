@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-02T07:52:37Z",
+  "asOf": "2026-12-02T13:34:25Z",
   "series": {
     "VIXCLS": {
       "name": "VIX",
@@ -7304,17 +7304,13 @@
     "IRLTLT01GBM156N": {
       "name": "UK 10y gilt yield",
       "source": "Bank of England",
-      "latest": 5.4171,
-      "latestDate": "2026-11-27",
-      "delta1mPct": -3.0132130196584015,
-      "delta1yPct": 9.167304824473003,
-      "deltaYoYPct": 9.167304824473003,
-      "deltaYoYAbs": 0.4548999999999994,
+      "latest": 5.4148,
+      "latestDate": "2026-11-30",
+      "delta1mPct": -1.0362788997532706,
+      "delta1yPct": 7.997925724998998,
+      "deltaYoYPct": 7.997925724998998,
+      "deltaYoYAbs": 0.4009999999999998,
       "history": [
-        {
-          "date": "2026-03-16",
-          "value": 5.2244
-        },
         {
           "date": "2026-03-17",
           "value": 5.1736
@@ -8030,23 +8026,23 @@
         {
           "date": "2026-11-27",
           "value": 5.4171
+        },
+        {
+          "date": "2026-11-30",
+          "value": 5.4148
         }
       ]
     },
     "FTSE": {
       "name": "FTSE 100",
       "source": "Yahoo Finance",
-      "latest": 10785.400390625,
-      "latestDate": "2026-12-01",
-      "delta1mPct": 0.2239560868567388,
-      "delta1yPct": 11.161044994846689,
-      "deltaYoYPct": 11.161044994846689,
-      "deltaYoYAbs": 1082.900390625,
+      "latest": 10862.6904296875,
+      "latestDate": "2026-12-02",
+      "delta1mPct": 0.9421782390621195,
+      "delta1yPct": 11.965724384862144,
+      "deltaYoYPct": 11.965724384862144,
+      "deltaYoYAbs": 1160.890625,
       "history": [
-        {
-          "date": "2026-03-18",
-          "value": 10305.2998046875
-        },
         {
           "date": "2026-03-19",
           "value": 10063.5
@@ -8762,23 +8758,23 @@
         {
           "date": "2026-12-01",
           "value": 10785.400390625
+        },
+        {
+          "date": "2026-12-02",
+          "value": 10862.6904296875
         }
       ]
     },
     "FTMC": {
       "name": "FTSE 250",
       "source": "Yahoo Finance",
-      "latest": 24201.400390625,
-      "latestDate": "2026-12-01",
-      "delta1mPct": -2.3975737546710443,
-      "delta1yPct": 9.902960619970663,
-      "deltaYoYPct": 9.902960619970663,
-      "deltaYoYAbs": 2180.701171875,
+      "latest": 24196.26953125,
+      "latestDate": "2026-12-02",
+      "delta1mPct": -2.418266124353816,
+      "delta1yPct": 10.073103135519972,
+      "deltaYoYPct": 10.073103135519972,
+      "deltaYoYAbs": 2214.26953125,
       "history": [
-        {
-          "date": "2026-03-18",
-          "value": 22080.80078125
-        },
         {
           "date": "2026-03-19",
           "value": 21560.0
@@ -9494,6 +9490,10 @@
         {
           "date": "2026-12-01",
           "value": 24201.400390625
+        },
+        {
+          "date": "2026-12-02",
+          "value": 24196.26953125
         }
       ]
     }

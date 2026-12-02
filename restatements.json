@@ -5,7 +5,7 @@
     "to": "2026-12-02"
   },
   "pairsCompared": 175,
-  "totalEvents": 4537,
+  "totalEvents": 4539,
   "events": [
     {
       "ticker": "STX",
@@ -3168,6 +3168,14 @@
       "relChangePct": -200.0
     },
     {
+      "ticker": "YUM",
+      "date": "2026-12-02",
+      "field": "piotroskiF",
+      "prev": 1,
+      "curr": 3,
+      "relChangePct": 200.0
+    },
+    {
       "ticker": "ES",
       "date": "2026-11-09",
       "field": "fcf",
@@ -3998,22 +4006,14 @@
       "prev": 5.7,
       "curr": 14,
       "relChangePct": 145.61
-    },
-    {
-      "ticker": "PG",
-      "date": "2026-08-06",
-      "field": "marginTrend3y",
-      "prev": 2.2,
-      "curr": -1,
-      "relChangePct": -145.45
     }
   ],
   "summary": {
     "byField": {
       "opMargin": 1028,
       "piotroskiF": 685,
-      "fcf": 663,
-      "netDebtEbitda": 429,
+      "fcf": 664,
+      "netDebtEbitda": 430,
       "revGrowthTTM": 249,
       "epsGrowthTTM": 226,
       "gpa": 181,
@@ -4049,8 +4049,8 @@
       "AJG": 19,
       "GLW": 19
     },
-    "newFilingUpdates": 9722,
+    "newFilingUpdates": 9753,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 25.93
+    "eventsPerPairAvg": 25.94
   }
 }
