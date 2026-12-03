@@ -3736,7 +3736,7 @@
     },
     "RICA.L": {
       "firstSeen": "2026-06-10",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-02",
       "active": true
     },
     "RNK.L": {
@@ -3826,7 +3826,7 @@
     },
     "TRIG.L": {
       "firstSeen": "2026-06-10",
-      "lastSeen": "2026-12-03",
+      "lastSeen": "2026-12-02",
       "active": true
     },
     "TRST.L": {
@@ -3886,6 +3886,41 @@
     },
     "LION.L": {
       "firstSeen": "2026-10-20",
+      "lastSeen": "2026-12-03",
+      "active": true
+    },
+    "ABDN.L": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "active": true
+    },
+    "BNY": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "active": true
+    },
+    "BT-A.L": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "active": true
+    },
+    "ECHO": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "active": true
+    },
+    "EMG.L": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "active": true
+    },
+    "MCG.L": {
+      "firstSeen": "2026-12-03",
+      "lastSeen": "2026-12-03",
+      "active": true
+    },
+    "SHC.L": {
+      "firstSeen": "2026-12-03",
       "lastSeen": "2026-12-03",
       "active": true
     }
@@ -107977,6 +108012,7 @@
       "AAL.L",
       "AAPL",
       "ABBV",
+      "ABDN.L",
       "ABF.L",
       "ABNB",
       "ABT",
@@ -108057,6 +108093,7 @@
       "BLND.L",
       "BME.L",
       "BMY",
+      "BNY",
       "BNZL.L",
       "BOY.L",
       "BP.L",
@@ -108065,6 +108102,7 @@
       "BRK-B",
       "BRO",
       "BSX",
+      "BT-A.L",
       "BTRW.L",
       "BWY.L",
       "BX",
@@ -108173,6 +108211,7 @@
       "DVN",
       "DXCM",
       "EBAY",
+      "ECHO",
       "ECL",
       "ED",
       "EDV.L",
@@ -108183,6 +108222,7 @@
       "ELM.L",
       "ELV",
       "EME",
+      "EMG.L",
       "EMR",
       "ENOG.L",
       "ENT.L",
@@ -108374,6 +108414,7 @@
       "MAR",
       "MAS",
       "MCD",
+      "MCG.L",
       "MCHP",
       "MCK",
       "MCO",
@@ -108493,7 +108534,6 @@
       "REGN",
       "REL.L",
       "RF",
-      "RICA.L",
       "RIO.L",
       "RJF",
       "RKT.L",
@@ -108521,6 +108561,7 @@
       "SFR.L",
       "SGE.L",
       "SGRO.L",
+      "SHC.L",
       "SHEL.L",
       "SHI.L",
       "SHW",
@@ -108576,7 +108617,6 @@
       "TPR",
       "TPT.L",
       "TRGP",
-      "TRIG.L",
       "TRMB",
       "TROW",
       "TRST.L",
@@ -108654,8 +108694,8 @@
     ]
   },
   "summary": {
-    "totalTickers": 777,
-    "active": 680,
+    "totalTickers": 784,
+    "active": 687,
     "inactive": 97,
     "note": "Tickers absent for more than 21 days from the latest snapshot are marked inactive (delisted or acquired). Pre-snapshot-window survivorship (anything delisted before 2025-10-20) is not captured here \u2014 that's a known limitation of the snapshot record."
   }

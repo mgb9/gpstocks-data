@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-03T08:56:31Z",
+  "asOf": "2026-12-03T12:36:32Z",
   "series": {
     "VIXCLS": {
       "name": "VIX",
@@ -7304,17 +7304,13 @@
     "IRLTLT01GBM156N": {
       "name": "UK 10y gilt yield",
       "source": "Bank of England",
-      "latest": 5.4148,
-      "latestDate": "2026-11-30",
-      "delta1mPct": -1.0362788997532706,
-      "delta1yPct": 7.997925724998998,
-      "deltaYoYPct": 7.997925724998998,
-      "deltaYoYAbs": 0.4009999999999998,
+      "latest": 5.5212,
+      "latestDate": "2026-12-01",
+      "delta1mPct": 0.9083432331170708,
+      "delta1yPct": 10.12006861063466,
+      "deltaYoYPct": 10.12006861063466,
+      "deltaYoYAbs": 0.5074000000000005,
       "history": [
-        {
-          "date": "2026-03-17",
-          "value": 5.1736
-        },
         {
           "date": "2026-03-18",
           "value": 5.216
@@ -8030,18 +8026,22 @@
         {
           "date": "2026-11-30",
           "value": 5.4148
+        },
+        {
+          "date": "2026-12-01",
+          "value": 5.5212
         }
       ]
     },
     "FTSE": {
       "name": "FTSE 100",
       "source": "Yahoo Finance",
-      "latest": 10950.4296875,
+      "latest": 10928.58984375,
       "latestDate": "2026-12-03",
-      "delta1mPct": 2.9330471256747694,
-      "delta1yPct": 12.98304937877278,
-      "deltaYoYPct": 12.98304937877278,
-      "deltaYoYAbs": 1258.330078125,
+      "delta1mPct": 2.7277545727713632,
+      "delta1yPct": 12.757712819820426,
+      "deltaYoYPct": 12.757712819820426,
+      "deltaYoYAbs": 1236.490234375,
       "history": [
         {
           "date": "2026-03-20",
@@ -8761,19 +8761,19 @@
         },
         {
           "date": "2026-12-03",
-          "value": 10950.4296875
+          "value": 10928.58984375
         }
       ]
     },
     "FTMC": {
       "name": "FTSE 250",
       "source": "Yahoo Finance",
-      "latest": 24296.599609375,
+      "latest": 24268.51953125,
       "latestDate": "2026-12-03",
-      "delta1mPct": -1.5331400543109461,
-      "delta1yPct": 10.431559708997113,
-      "deltaYoYPct": 10.431559708997113,
-      "deltaYoYAbs": 2295.099609375,
+      "delta1mPct": -1.6469402224188943,
+      "delta1yPct": 10.303931692157352,
+      "deltaYoYPct": 10.303931692157352,
+      "deltaYoYAbs": 2267.01953125,
       "history": [
         {
           "date": "2026-03-20",
@@ -9493,7 +9493,7 @@
         },
         {
           "date": "2026-12-03",
-          "value": 24296.599609375
+          "value": 24268.51953125
         }
       ]
     }
