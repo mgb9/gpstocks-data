@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-02",
+  "lastUpdated": "2026-12-03",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -13,25 +13,8 @@
     "regime": "Normal",
     "rulesVersion": "3.0"
   },
-  "cashBalance": 7568.41,
+  "cashBalance": 8149.05,
   "positions": [
-    {
-      "id": "5ab4c69b",
-      "ticker": "HAS",
-      "company": "Hasbro, Inc.",
-      "sector": "Consumer Discretionary",
-      "homeIndex": "spy",
-      "entryDate": "2026-10-12",
-      "entryPrice": 93.32,
-      "scoreAtEntry": 75,
-      "labelAtEntry": "Buy Now",
-      "costBasis": 480.72,
-      "cashCommitted": 481.92,
-      "entryFee": 1.2,
-      "positionPct": 5.0,
-      "stopLossPrice": 74.656,
-      "reviewDate": "2027-01-12"
-    },
     {
       "id": "0a945390",
       "ticker": "PFG",
@@ -987,6 +970,27 @@
       "plPct": -4.27,
       "holdDays": 2,
       "positionPct": 5.0
+    },
+    {
+      "id": "5ab4c69b",
+      "ticker": "HAS",
+      "company": "Hasbro, Inc.",
+      "sector": "Consumer Discretionary",
+      "entryDate": "2026-10-12",
+      "entryPrice": 93.32,
+      "scoreAtEntry": 75,
+      "labelAtEntry": "Buy Now",
+      "exitDate": "2026-12-03",
+      "exitPrice": 113,
+      "exitReason": "label_changed_avoid",
+      "costBasis": 480.72,
+      "cashCommitted": 481.92,
+      "entryFee": 1.2,
+      "exitFee": 1.46,
+      "proceeds": 580.64,
+      "plPct": 20.48,
+      "holdDays": 52,
+      "positionPct": 5.0
     }
   ],
   "navHistory": [
@@ -1786,18 +1790,29 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2026-12-03",
+      "nav": 9610.33,
+      "benchmarkPrice": 137.26,
+      "segmentNav": {
+        "spy": 969.35,
+        "isf": 491.93,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -4.23,
+    "totalReturnPct": -3.9,
     "benchmarkReturnPct": null,
     "excessReturnPct": null,
-    "annualizedReturnPct": -6.95,
-    "sharpe": -2.949,
+    "annualizedReturnPct": -6.38,
+    "sharpe": -2.737,
     "maxDrawdownPct": -4.24,
-    "tradeCount": 43,
-    "winRatePct": 11.6,
-    "avgHoldDays": 15.0,
-    "openPositions": 4
+    "tradeCount": 44,
+    "winRatePct": 13.6,
+    "avgHoldDays": 15.8,
+    "openPositions": 3
   }
 }
