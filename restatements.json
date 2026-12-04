@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-03",
+  "asOf": "2026-12-04",
   "window": {
     "from": "2025-10-20",
-    "to": "2026-12-03"
+    "to": "2026-12-04"
   },
-  "pairsCompared": 176,
-  "totalEvents": 4545,
+  "pairsCompared": 177,
+  "totalEvents": 4557,
   "events": [
     {
       "ticker": "STX",
@@ -2376,6 +2376,14 @@
       "relChangePct": -300.0
     },
     {
+      "ticker": "PKG",
+      "date": "2026-12-04",
+      "field": "piotroskiF",
+      "prev": 1,
+      "curr": 4,
+      "relChangePct": 300.0
+    },
+    {
       "ticker": "AMP",
       "date": "2026-04-27",
       "field": "currentRatio",
@@ -3998,24 +4006,16 @@
       "prev": 13,
       "curr": 32,
       "relChangePct": 146.15
-    },
-    {
-      "ticker": "STX",
-      "date": "2026-08-06",
-      "field": "interestCover",
-      "prev": 5.7,
-      "curr": 14,
-      "relChangePct": 145.61
     }
   ],
   "summary": {
     "byField": {
-      "opMargin": 1028,
-      "piotroskiF": 690,
-      "fcf": 664,
-      "netDebtEbitda": 431,
+      "opMargin": 1029,
+      "piotroskiF": 697,
+      "fcf": 665,
+      "netDebtEbitda": 432,
       "revGrowthTTM": 249,
-      "epsGrowthTTM": 226,
+      "epsGrowthTTM": 228,
       "gpa": 181,
       "currentRatio": 169,
       "interestCover": 168,
@@ -4038,19 +4038,19 @@
       "PRU": 24,
       "WAT": 24,
       "LVS": 22,
+      "PKG": 21,
       "CB": 21,
       "MDLZ": 21,
       "PCG": 20,
-      "PKG": 20,
       "EQT": 20,
       "DHI": 20,
       "PFG": 19,
+      "HLT": 19,
       "MRK": 19,
-      "AJG": 19,
-      "GLW": 19
+      "AJG": 19
     },
-    "newFilingUpdates": 9758,
+    "newFilingUpdates": 9775,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 25.82
+    "eventsPerPairAvg": 25.75
   }
 }

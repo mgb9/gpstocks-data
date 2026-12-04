@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-03",
+  "lastUpdated": "2026-12-04",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -13,7 +13,7 @@
     "regime": "Normal",
     "rulesVersion": "3.0"
   },
-  "cashBalance": 8149.05,
+  "cashBalance": 8632.95,
   "positions": [
     {
       "id": "0a945390",
@@ -33,38 +33,21 @@
       "reviewDate": "2027-01-27"
     },
     {
-      "id": "61214745",
-      "ticker": "SHEL.L",
-      "company": "SHELL PLC ORD EUR0.07",
-      "sector": "Energy",
-      "homeIndex": "isf",
-      "entryDate": "2026-12-02",
-      "entryPrice": 36.91,
-      "scoreAtEntry": 86,
-      "labelAtEntry": "Buy Now",
-      "costBasis": 476.19,
-      "cashCommitted": 479.06,
-      "entryFee": 2.87,
-      "positionPct": 5.0,
-      "stopLossPrice": 29.528,
-      "reviewDate": "2027-03-02"
-    },
-    {
-      "id": "28e997e4",
-      "ticker": "BMY",
-      "company": "Bristol-Myers Squibb Company",
-      "sector": "Healthcare",
+      "id": "ad0eb0ba",
+      "ticker": "HAS",
+      "company": "Hasbro, Inc.",
+      "sector": "Consumer Discretionary",
       "homeIndex": "spy",
-      "entryDate": "2026-12-02",
-      "entryPrice": 61.67,
-      "scoreAtEntry": 75,
+      "entryDate": "2026-12-04",
+      "entryPrice": 111.86,
+      "scoreAtEntry": 78,
       "labelAtEntry": "Buy Now",
-      "costBasis": 477.86,
-      "cashCommitted": 479.06,
+      "costBasis": 478.56,
+      "cashCommitted": 479.76,
       "entryFee": 1.2,
       "positionPct": 5.0,
-      "stopLossPrice": 49.336,
-      "reviewDate": "2027-03-02"
+      "stopLossPrice": 89.488,
+      "reviewDate": "2027-03-04"
     }
   ],
   "trades": [
@@ -991,6 +974,48 @@
       "plPct": 20.48,
       "holdDays": 52,
       "positionPct": 5.0
+    },
+    {
+      "id": "61214745",
+      "ticker": "SHEL.L",
+      "company": "SHELL PLC ORD EUR0.07",
+      "sector": "Energy",
+      "entryDate": "2026-12-02",
+      "entryPrice": 36.91,
+      "scoreAtEntry": 86,
+      "labelAtEntry": "Buy Now",
+      "exitDate": "2026-12-04",
+      "exitPrice": 36.91,
+      "exitReason": "removed_from_universe",
+      "costBasis": 476.19,
+      "cashCommitted": 479.06,
+      "entryFee": 2.87,
+      "exitFee": 0.48,
+      "proceeds": 475.71,
+      "plPct": -0.7,
+      "holdDays": 2,
+      "positionPct": 5.0
+    },
+    {
+      "id": "28e997e4",
+      "ticker": "BMY",
+      "company": "Bristol-Myers Squibb Company",
+      "sector": "Healthcare",
+      "entryDate": "2026-12-02",
+      "entryPrice": 61.67,
+      "scoreAtEntry": 75,
+      "labelAtEntry": "Buy Now",
+      "exitDate": "2026-12-04",
+      "exitPrice": 63.13,
+      "exitReason": "label_changed_avoid",
+      "costBasis": 477.86,
+      "cashCommitted": 479.06,
+      "entryFee": 1.2,
+      "exitFee": 1.22,
+      "proceeds": 487.95,
+      "plPct": 1.86,
+      "holdDays": 2,
+      "positionPct": 5.0
     }
   ],
   "navHistory": [
@@ -1801,18 +1826,29 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2026-12-04",
+      "nav": 9593.92,
+      "benchmarkPrice": 135.99,
+      "segmentNav": {
+        "spy": 960.97,
+        "isf": 0.0,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -3.9,
+    "totalReturnPct": -4.06,
     "benchmarkReturnPct": null,
     "excessReturnPct": null,
-    "annualizedReturnPct": -6.38,
-    "sharpe": -2.737,
+    "annualizedReturnPct": -6.62,
+    "sharpe": -2.815,
     "maxDrawdownPct": -4.24,
-    "tradeCount": 44,
-    "winRatePct": 13.6,
-    "avgHoldDays": 15.8,
-    "openPositions": 3
+    "tradeCount": 46,
+    "winRatePct": 15.2,
+    "avgHoldDays": 15.2,
+    "openPositions": 2
   }
 }
