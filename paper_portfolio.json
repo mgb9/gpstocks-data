@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-04",
+  "lastUpdated": "2026-12-07",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -13,7 +13,7 @@
     "regime": "Normal",
     "rulesVersion": "3.0"
   },
-  "cashBalance": 8632.95,
+  "cashBalance": 7193.19,
   "positions": [
     {
       "id": "0a945390",
@@ -48,6 +48,57 @@
       "positionPct": 5.0,
       "stopLossPrice": 89.488,
       "reviewDate": "2027-03-04"
+    },
+    {
+      "id": "b40aa10d",
+      "ticker": "CVX",
+      "company": "Chevron Corporation",
+      "sector": "Energy",
+      "homeIndex": "spy",
+      "entryDate": "2026-12-07",
+      "entryPrice": 212.31,
+      "scoreAtEntry": 88,
+      "labelAtEntry": "Buy Now",
+      "costBasis": 478.72,
+      "cashCommitted": 479.92,
+      "entryFee": 1.2,
+      "positionPct": 5.0,
+      "stopLossPrice": 169.848,
+      "reviewDate": "2027-03-07"
+    },
+    {
+      "id": "483fcc13",
+      "ticker": "SHEL.L",
+      "company": "SHELL PLC ORD EUR0.07",
+      "sector": "Energy",
+      "homeIndex": "isf",
+      "entryDate": "2026-12-07",
+      "entryPrice": 37.58,
+      "scoreAtEntry": 87,
+      "labelAtEntry": "Buy Now",
+      "costBasis": 477.04,
+      "cashCommitted": 479.92,
+      "entryFee": 2.88,
+      "positionPct": 5.0,
+      "stopLossPrice": 30.064,
+      "reviewDate": "2027-03-07"
+    },
+    {
+      "id": "7a4b41fd",
+      "ticker": "COP",
+      "company": "ConocoPhillips",
+      "sector": "Energy",
+      "homeIndex": "spy",
+      "entryDate": "2026-12-07",
+      "entryPrice": 137.33,
+      "scoreAtEntry": 82,
+      "labelAtEntry": "Buy Now",
+      "costBasis": 478.72,
+      "cashCommitted": 479.92,
+      "entryFee": 1.2,
+      "positionPct": 5.0,
+      "stopLossPrice": 109.864,
+      "reviewDate": "2027-03-07"
     }
   ],
   "trades": [
@@ -1837,18 +1888,29 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2026-12-07",
+      "nav": 9593.13,
+      "benchmarkPrice": 134.34,
+      "segmentNav": {
+        "spy": 1922.9,
+        "isf": 477.04,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -4.06,
+    "totalReturnPct": -4.07,
     "benchmarkReturnPct": null,
     "excessReturnPct": null,
-    "annualizedReturnPct": -6.62,
-    "sharpe": -2.815,
+    "annualizedReturnPct": -6.54,
+    "sharpe": -2.81,
     "maxDrawdownPct": -4.24,
     "tradeCount": 46,
     "winRatePct": 15.2,
     "avgHoldDays": 15.2,
-    "openPositions": 2
+    "openPositions": 5
   }
 }

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-11-16",
+  "asOf": "2026-12-07",
   "source": "SEC XBRL companyfacts (as-filed)",
   "note": "Shadow data for cross-checking yfinance. Values are as originally filed (earliest filing per fiscal period); each derived metric's asOfFiled is the newest filing date used. NOT consumed by the scorer.",
   "tickers": {
@@ -986,124 +986,124 @@
     },
     "ADI": {
       "cik": 6281,
-      "entityName": "ANALOG DEVICES INC",
+      "entityName": "Analog Devices, Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 33.648002102669786,
-          "asOfFiled": "2026-08-19"
+          "value": 37.74456072198653,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthTTM": {
-          "value": 114.79591836734696,
-          "asOfFiled": "2026-08-19"
+          "value": 123.90350877192988,
+          "asOfFiled": "2026-11-24"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 39.63239858517096,
-          "asOfFiled": "2026-08-19"
+          "value": 42.17339587538444,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 163.46153846153845,
-          "asOfFiled": "2026-08-19"
+          "value": 112.5786163522014,
+          "asOfFiled": "2026-11-24"
         },
         "opMargin": {
-          "value": 35.5494669833992,
-          "asOfFiled": "2026-08-19"
+          "value": 38.59391831384408,
+          "asOfFiled": "2026-11-24"
         },
         "netMargin": {
-          "value": 29.78735236725299,
-          "asOfFiled": "2026-08-19"
+          "value": 32.923180223369755,
+          "asOfFiled": "2026-11-24"
         },
         "grossMargin": {
-          "value": 65.79962143085191,
-          "asOfFiled": "2026-08-19"
+          "value": 67.36284563846465,
+          "asOfFiled": "2026-11-24"
         },
         "fcf": {
-          "value": 4937.495,
-          "asOfFiled": "2026-08-19"
+          "value": 5452.635,
+          "asOfFiled": "2026-11-24"
         },
         "sharesYoYChange": {
-          "value": -1.5021626877602001,
-          "asOfFiled": "2026-08-19"
+          "value": -1.425023101563061,
+          "asOfFiled": "2026-11-24"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 13881744000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-19"
+            "value": 15179047000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 4135004000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-19"
+            "value": 4997425000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 4934886000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-19"
+            "value": 5858189000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 9134135000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-19"
+            "value": 10225038000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 8.42,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-19"
+            "value": 10.21,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 5545325000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-19"
+            "value": 6185545000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 607830000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-19"
+            "value": 732910000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 48424417000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-19"
+            "value": 51526674000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 33550897000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-19"
+            "value": 33908669000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 484565465,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-19"
+            "value": 482676413,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         }
       }
@@ -1355,124 +1355,124 @@
     },
     "ADSK": {
       "cik": 769397,
-      "entityName": "Autodesk, Inc.",
+      "entityName": "AUTODESK, INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 17.940953822861474,
-          "asOfFiled": "2026-08-28"
+          "value": 17.55226480836236,
+          "asOfFiled": "2026-11-25"
         },
         "epsGrowthTTM": {
-          "value": 60.165975103734446,
-          "asOfFiled": "2026-08-28"
+          "value": 70.873786407767,
+          "asOfFiled": "2026-11-25"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 16.05218377765174,
-          "asOfFiled": "2026-08-28"
+          "value": 16.567728008634642,
+          "asOfFiled": "2026-11-25"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 59.58904109589043,
-          "asOfFiled": "2026-08-28"
+          "value": 67.5,
+          "asOfFiled": "2026-11-25"
         },
         "opMargin": {
-          "value": 26.2002567394095,
-          "asOfFiled": "2026-08-28"
+          "value": 26.20723724836359,
+          "asOfFiled": "2026-11-25"
         },
         "netMargin": {
-          "value": 21.078305519897302,
-          "asOfFiled": "2026-08-28"
+          "value": 22.99617142151414,
+          "asOfFiled": "2026-11-25"
         },
         "grossMargin": {
-          "value": 91.2451861360719,
-          "asOfFiled": "2026-08-28"
+          "value": 91.09546745708286,
+          "asOfFiled": "2026-11-25"
         },
         "fcf": {
-          "value": 2839.0,
-          "asOfFiled": "2026-08-28"
+          "value": 2914.0,
+          "asOfFiled": "2026-11-25"
         },
         "sharesYoYChange": {
-          "value": -1.8779342723004744,
-          "asOfFiled": "2026-08-28"
+          "value": -1.8867924528301883,
+          "asOfFiled": "2026-11-25"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 7790000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 8097000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 1642000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 1862000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 2041000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 2122000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 7108000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 7376000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 7.720000000000001,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 8.8,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 2896000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 2975000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 57000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 61000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 12983000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 14539000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 3383000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 3819000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 209000000,
-            "periodEnd": "2026-08-21",
-            "asOfFiled": "2026-08-28"
+            "value": 208000000,
+            "periodEnd": "2026-11-19",
+            "asOfFiled": "2026-11-25"
           }
         }
       }
@@ -3200,7 +3200,7 @@
     },
     "AMD": {
       "cik": 2488,
-      "entityName": "ADVANCED MICRO DEVICES, INC",
+      "entityName": "ADVANCED MICRO DEVICES INC",
       "metrics": {
         "revGrowthTTM": {
           "value": 41.86779904455615,
@@ -4431,68 +4431,68 @@
     },
     "APD": {
       "cik": 2969,
-      "entityName": "AIR PRODUCTS AND CHEMICALS, INC.",
+      "entityName": "Air Products & Chemicals, Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 4.514053027475762,
-          "asOfFiled": "2026-07-30"
+          "value": 7.922042318460121,
+          "asOfFiled": "2026-11-19"
         },
         "epsGrowthTTM": {
-          "value": -103.16546762589928,
-          "asOfFiled": "2026-07-30"
+          "value": null,
+          "reason": "prior-year EPS TTM not positive"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 4.575379627485354,
-          "asOfFiled": "2026-07-30"
+          "value": 12.273832454450728,
+          "asOfFiled": "2026-11-19"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": -302.18749999999994,
-          "asOfFiled": "2026-07-30"
+          "value": null,
+          "reason": "prior-year quarterly EPS TTM below 0.025 \u2014 growth rate not meaningful"
         },
         "opMargin": {
-          "value": -4.706321118534859,
-          "asOfFiled": "2026-07-30"
+          "value": 0.17935631865382692,
+          "asOfFiled": "2026-11-19"
         },
         "netMargin": {
-          "value": -0.3753312913618257,
-          "asOfFiled": "2026-07-30"
+          "value": 4.095944083935678,
+          "asOfFiled": "2026-11-19"
         },
         "grossMargin": {
-          "value": 23.79108409642761,
-          "asOfFiled": "2026-07-30"
+          "value": 23.079232385746945,
+          "asOfFiled": "2026-11-19"
         },
         "fcf": {
-          "value": null,
-          "reason": "quarterly chain incomplete"
+          "value": 476.8,
+          "asOfFiled": "2026-11-19"
         },
         "sharesYoYChange": {
-          "value": 0.05926211766296152,
-          "asOfFiled": "2026-07-30"
+          "value": 0.04634884240051207,
+          "asOfFiled": "2026-11-19"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 12602200000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-30"
+            "value": 12990900000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-19"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": -47300000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-30"
+            "value": 532100000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-19"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": -593100000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-30"
+            "value": 23300000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-19"
           }
         },
         "grossProfit": {
@@ -4506,48 +4506,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": -0.21999999999999975,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-30"
+            "value": 2.39,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-19"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": null,
-            "reason": "quarterly chain incomplete"
+            "value": 4680700000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-19"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 4872200000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-30"
+            "value": 4203900000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-19"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 40445600000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-30"
+            "value": 41209800000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-19"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 13883800000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-30"
+            "value": 14280800000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-19"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 222685530,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-30"
+            "value": 222693409,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         }
       }
@@ -5286,65 +5287,65 @@
       "entityName": "ATMOS ENERGY CORP",
       "metrics": {
         "revGrowthTTM": {
-          "value": 6.4523657650654265,
-          "asOfFiled": "2026-08-05"
+          "value": 5.900732655645458,
+          "asOfFiled": "2026-11-16"
         },
         "epsGrowthTTM": {
-          "value": 15.86206896551725,
-          "asOfFiled": "2026-08-05"
+          "value": 13.806970509383376,
+          "asOfFiled": "2026-11-16"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 4.80284319733324,
-          "asOfFiled": "2026-08-05"
+          "value": 7.963063405109283,
+          "asOfFiled": "2026-11-16"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 23.275862068965523,
-          "asOfFiled": "2026-08-05"
+          "value": 9.433962264151008,
+          "asOfFiled": "2026-11-16"
         },
         "opMargin": {
-          "value": 36.96957000735138,
-          "asOfFiled": "2026-08-05"
+          "value": 37.33262895130608,
+          "asOfFiled": "2026-11-16"
         },
         "netMargin": {
-          "value": 28.49610059969205,
-          "asOfFiled": "2026-08-05"
+          "value": 28.6437312810677,
+          "asOfFiled": "2026-11-16"
         },
         "grossMargin": {
-          "value": 35.964373651586925,
-          "asOfFiled": "2026-08-05"
+          "value": 35.54028992910399,
+          "asOfFiled": "2026-11-16"
         },
         "fcf": {
-          "value": -2020.304,
-          "asOfFiled": "2026-08-05"
+          "value": -2098.235,
+          "asOfFiled": "2026-11-16"
         },
         "sharesYoYChange": {
-          "value": 5.27335764290966,
-          "asOfFiled": "2026-08-05"
+          "value": 5.267591856723142,
+          "asOfFiled": "2026-11-16"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 4921526000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 4980252000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-16"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 1402443000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 1426530000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-16"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 1819467000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 1859259000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-16"
           }
         },
         "grossProfit": {
@@ -5358,49 +5359,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 8.4,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 8.49,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-16"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 2019590000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 2075570000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-16"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquireProductiveAssets",
           "ttm": {
-            "value": 4039894000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 4173805000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-16"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 31585539000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 32438263000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-16"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 15258058000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 15431436000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-16"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 168988553,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-05"
+            "value": 170210681,
+            "periodEnd": "2026-11-13",
+            "asOfFiled": "2026-11-16"
           }
         }
       }
@@ -6641,192 +6642,192 @@
     },
     "BBY": {
       "cik": 764478,
-      "entityName": "Best Buy Co., Inc.",
+      "entityName": "BEST BUY CO., INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 1.4495889225443426,
-          "asOfFiled": "2026-09-04"
+          "value": 2.247459653317385,
+          "asOfFiled": "2026-12-02"
         },
         "epsGrowthTTM": {
-          "value": 65.56473829201099,
-          "asOfFiled": "2026-09-04"
+          "value": 131.3531353135313,
+          "asOfFiled": "2026-12-02"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 3.6130536130536184,
-          "asOfFiled": "2026-09-04"
+          "value": 5.831265508684869,
+          "asOfFiled": "2026-12-02"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 70.11494252873563,
-          "asOfFiled": "2026-09-04"
+          "value": 151.51515151515147,
+          "asOfFiled": "2026-12-02"
         },
         "opMargin": {
-          "value": 4.052036681595223,
-          "asOfFiled": "2026-09-04"
+          "value": 4.592540629019058,
+          "asOfFiled": "2026-12-02"
         },
         "netMargin": {
-          "value": 3.0141465842041657,
-          "asOfFiled": "2026-09-04"
+          "value": 3.472465801473167,
+          "asOfFiled": "2026-12-02"
         },
         "grossMargin": {
-          "value": 22.677187744366247,
-          "asOfFiled": "2026-09-04"
+          "value": 22.836431661405353,
+          "asOfFiled": "2026-12-02"
         },
         "fcf": {
-          "value": 1768.0,
-          "asOfFiled": "2026-09-04"
+          "value": 2130.0,
+          "asOfFiled": "2026-12-02"
         },
         "sharesYoYChange": {
-          "value": -0.1778033083237318,
-          "asOfFiled": "2026-09-04"
+          "value": -0.4117539198193465,
+          "asOfFiled": "2026-12-02"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
           "ttm": {
-            "value": 42201000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-09-04"
+            "value": 42765000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-02"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 1272000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-09-04"
+            "value": 1485000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-02"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 1710000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-09-04"
+            "value": 1964000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-02"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 9570000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-09-04"
+            "value": 9766000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-02"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 6.01,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-09-04"
+            "value": 7.01,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-02"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 2475000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-09-04"
+            "value": 2841000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-02"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 707000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-09-04"
+            "value": 711000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-02"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 16107000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-09-04"
+            "value": 18627000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-02"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 3183000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-09-04"
+            "value": 3231000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-02"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 209727698,
-            "periodEnd": "2026-09-02",
-            "asOfFiled": "2026-09-04"
+            "value": 208672334,
+            "periodEnd": "2026-11-30",
+            "asOfFiled": "2026-12-02"
           }
         }
       }
     },
     "BDX": {
       "cik": 10795,
-      "entityName": "BECTON, DICKINSON AND COMPANY",
+      "entityName": "BECTON DICKINSON & CO",
       "metrics": {
         "revGrowthTTM": {
-          "value": -2.553072103245113,
-          "asOfFiled": "2026-08-06"
+          "value": -10.911172161172155,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthTTM": {
-          "value": -39.41605839416058,
-          "asOfFiled": "2026-08-06"
+          "value": -29.725085910652925,
+          "asOfFiled": "2026-11-24"
         },
         "revGrowthQuarterlyYoY": {
-          "value": -9.548012343438007,
-          "asOfFiled": "2026-08-06"
+          "value": -10.473603802410459,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": -31.499999999999993,
-          "asOfFiled": "2026-08-06"
+          "value": 45.348837209302275,
+          "asOfFiled": "2026-11-24"
         },
         "opMargin": {
-          "value": 9.620921305182343,
-          "asOfFiled": "2026-08-06"
+          "value": 11.599938325538368,
+          "asOfFiled": "2026-11-24"
         },
         "netMargin": {
-          "value": 4.51535508637236,
-          "asOfFiled": "2026-08-06"
+          "value": 5.884771547515033,
+          "asOfFiled": "2026-11-24"
         },
         "grossMargin": {
-          "value": 36.35796545105566,
-          "asOfFiled": "2026-08-06"
+          "value": 38.94228298298813,
+          "asOfFiled": "2026-11-24"
         },
         "fcf": {
-          "value": null,
-          "reason": "quarterly chain incomplete"
+          "value": 2933.0,
+          "asOfFiled": "2026-11-24"
         },
         "sharesYoYChange": {
-          "value": -4.9683545857218565,
-          "asOfFiled": "2026-08-06"
+          "value": -5.015688696422538,
+          "asOfFiled": "2026-11-24"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 20840000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 19457000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 941000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 1145000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 2005000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 2257000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "grossProfit": {
@@ -6840,48 +6841,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 3.3200000000000003,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 4.09,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
           "ttm": {
-            "value": null,
-            "reason": "quarterly chain incomplete"
+            "value": 3605000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 728000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 672000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 50731000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 50791000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 24416000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 24682000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 272386800,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 271102845,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         }
       }
@@ -7011,39 +7013,39 @@
     },
     "BF-B": {
       "cik": 14693,
-      "entityName": "BROWN FORMAN CORP",
+      "entityName": "Brown-Forman Corporation",
       "metrics": {
         "revGrowthTTM": {
-          "value": 0.7148530579825341,
-          "asOfFiled": "2026-09-02"
+          "value": 0.820656525220187,
+          "asOfFiled": "2026-12-03"
         },
         "epsGrowthTTM": {
-          "value": -13.407821229050288,
-          "asOfFiled": "2026-09-02"
+          "value": -8.771929824561397,
+          "asOfFiled": "2026-12-03"
         },
         "revGrowthQuarterlyYoY": {
-          "value": -0.8396305625524736,
-          "asOfFiled": "2026-09-02"
+          "value": -2.6197604790419216,
+          "asOfFiled": "2026-12-03"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 5.555555555555558,
-          "asOfFiled": "2026-09-02"
+          "value": 2.127659574468077,
+          "asOfFiled": "2026-12-03"
         },
         "opMargin": {
-          "value": 19.57807570977918,
-          "asOfFiled": "2026-09-02"
+          "value": 19.7736748064324,
+          "asOfFiled": "2026-12-03"
         },
         "netMargin": {
-          "value": 14.215299684542588,
-          "asOfFiled": "2026-09-02"
+          "value": 14.254516577327776,
+          "asOfFiled": "2026-12-03"
         },
         "grossMargin": {
-          "value": 46.82570977917981,
-          "asOfFiled": "2026-09-02"
+          "value": 46.69446098868374,
+          "asOfFiled": "2026-12-03"
         },
         "fcf": {
-          "value": 925.0,
-          "asOfFiled": "2026-09-02"
+          "value": 968.0,
+          "asOfFiled": "2026-12-03"
         },
         "sharesYoYChange": {
           "value": null,
@@ -7054,73 +7056,73 @@
         "revenue": {
           "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
           "ttm": {
-            "value": 5072000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 5037000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 721000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 718000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 993000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 996000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 2375000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 2352000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 1.5499999999999998,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 1.56,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 1013000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 1043000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 88000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 75000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 7825000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 8015000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 3969000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 4140000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "sharesOutstanding": {
@@ -7372,6 +7374,128 @@
             "value": 147820223,
             "periodEnd": "2026-10-26",
             "asOfFiled": "2026-10-28"
+          }
+        }
+      }
+    },
+    "BNY": {
+      "cik": 1390777,
+      "entityName": "THE BANK OF NEW YORK MELLON CORPORATION",
+      "metrics": {
+        "revGrowthTTM": {
+          "value": -7.822073993639956,
+          "asOfFiled": "2026-10-30"
+        },
+        "epsGrowthTTM": {
+          "value": 30.447330447330458,
+          "asOfFiled": "2026-10-30"
+        },
+        "revGrowthQuarterlyYoY": {
+          "value": -13.588110403397025,
+          "asOfFiled": "2026-10-30"
+        },
+        "epsGrowthQuarterlyYoY": {
+          "value": 24.468085106382986,
+          "asOfFiled": "2026-10-30"
+        },
+        "opMargin": {
+          "value": null,
+          "reason": "no usable tag (tried: OperatingIncomeLoss)"
+        },
+        "netMargin": {
+          "value": 27.53165888341958,
+          "asOfFiled": "2026-10-30"
+        },
+        "grossMargin": {
+          "value": null,
+          "reason": "no usable tag (tried: GrossProfit)"
+        },
+        "fcf": {
+          "value": 7144.0,
+          "asOfFiled": "2026-10-30"
+        },
+        "sharesYoYChange": {
+          "value": -3.5062256706871575,
+          "asOfFiled": "2026-10-30"
+        }
+      },
+      "raw": {
+        "revenue": {
+          "tag": "InterestAndDividendIncomeOperating",
+          "ttm": {
+            "value": 23769000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-10-30"
+          }
+        },
+        "netIncome": {
+          "tag": "NetIncomeLoss",
+          "ttm": {
+            "value": 6544000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-10-30"
+          }
+        },
+        "operatingIncome": {
+          "tag": null,
+          "ttm": {
+            "value": null,
+            "reason": "no usable tag (tried: OperatingIncomeLoss)"
+          }
+        },
+        "grossProfit": {
+          "tag": null,
+          "ttm": {
+            "value": null,
+            "reason": "no usable tag (tried: GrossProfit)"
+          }
+        },
+        "epsDiluted": {
+          "tag": "EarningsPerShareDiluted",
+          "ttm": {
+            "value": 9.040000000000001,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-10-30"
+          }
+        },
+        "cfo": {
+          "tag": "NetCashProvidedByUsedInOperatingActivities",
+          "ttm": {
+            "value": 9367000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-10-30"
+          }
+        },
+        "capex": {
+          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
+          "ttm": {
+            "value": 2223000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-10-30"
+          }
+        },
+        "assets": {
+          "tag": "Assets",
+          "latest": {
+            "value": 493984000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-10-30"
+          }
+        },
+        "equity": {
+          "tag": "StockholdersEquity",
+          "latest": {
+            "value": 43575000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-10-30"
+          }
+        },
+        "sharesOutstanding": {
+          "tag": "EntityCommonStockSharesOutstanding",
+          "latest": {
+            "value": 672898490,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-10-30"
           }
         }
       }
@@ -8364,7 +8488,7 @@
     },
     "BSX": {
       "cik": 885725,
-      "entityName": "BOSTON SCIENTIFIC CORPORATION",
+      "entityName": "BOSTON SCIENTIFIC CORP",
       "metrics": {
         "revGrowthTTM": {
           "value": 8.883720930232553,
@@ -10826,7 +10950,7 @@
     },
     "CHRW": {
       "cik": 1043277,
-      "entityName": "C.H. ROBINSON WORLDWIDE, INC.",
+      "entityName": "C.H. Robinson Worldwide, Inc.",
       "metrics": {
         "revGrowthTTM": {
           "value": 10.378450855312572,
@@ -13155,121 +13279,121 @@
       "entityName": "CENCORA, INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 5.089761416873029,
-          "asOfFiled": "2026-08-05"
+          "value": 4.999327504110318,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthTTM": {
-          "value": 38.295687885010274,
-          "asOfFiled": "2026-08-05"
+          "value": 125.50251256281406,
+          "asOfFiled": "2026-11-24"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 5.072062800324684,
-          "asOfFiled": "2026-08-05"
+          "value": 5.524968220518889,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 11.931818181818187,
-          "asOfFiled": "2026-08-05"
+          "value": null,
+          "reason": "prior-year quarterly EPS TTM not positive"
         },
         "opMargin": {
-          "value": 0.9140697499345519,
-          "asOfFiled": "2026-08-05"
+          "value": 1.1648181570060523,
+          "asOfFiled": "2026-11-24"
         },
         "netMargin": {
-          "value": 0.7887677869405832,
-          "asOfFiled": "2026-08-05"
+          "value": 1.0325805838771696,
+          "asOfFiled": "2026-11-24"
         },
         "grossMargin": {
-          "value": 3.973065311279843,
-          "asOfFiled": "2026-08-05"
+          "value": 4.1103372911115095,
+          "asOfFiled": "2026-11-24"
         },
         "fcf": {
-          "value": 4060.102,
-          "asOfFiled": "2026-08-05"
+          "value": 3880.666,
+          "asOfFiled": "2026-11-24"
         },
         "sharesYoYChange": {
-          "value": -1.5735245218612692,
-          "asOfFiled": "2026-08-05"
+          "value": -1.8627778988242527,
+          "asOfFiled": "2026-11-24"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 332771323000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 337397299000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 2624793000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 3483899000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 3041762000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 3930065000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 13221222000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 13868167000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 13.47,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 17.95,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 4820947000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 4790167000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 760845000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 909501000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 83805553000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 87104977000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 3050958000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 3486988000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 190827165,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-05"
+            "value": 190379777,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         }
       }
@@ -13523,7 +13647,7 @@
     },
     "CPB": {
       "cik": 16732,
-      "entityName": "The Campbell\u2019s Company",
+      "entityName": "CAMPBELL'S Co",
       "metrics": {
         "revGrowthTTM": {
           "value": -4.964400663220525,
@@ -14142,245 +14266,245 @@
       "entityName": "Salesforce, Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 11.229811148802593,
-          "asOfFiled": "2026-08-27"
+          "value": 12.381873651313335,
+          "asOfFiled": "2026-12-03"
         },
         "epsGrowthTTM": {
-          "value": 59.21625544267051,
-          "asOfFiled": "2026-08-27"
+          "value": 50.0,
+          "asOfFiled": "2026-12-03"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 10.834310277452118,
-          "asOfFiled": "2026-08-27"
+          "value": 13.363875621405597,
+          "asOfFiled": "2026-12-03"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 118.87755102040818,
-          "asOfFiled": "2026-08-27"
+          "value": 12.785388127853903,
+          "asOfFiled": "2026-12-03"
         },
         "opMargin": {
-          "value": 19.88028585734444,
-          "asOfFiled": "2026-08-27"
+          "value": 20.313844931470566,
+          "asOfFiled": "2026-12-03"
         },
         "netMargin": {
-          "value": 21.99007692657836,
-          "asOfFiled": "2026-08-27"
+          "value": 21.209914145092586,
+          "asOfFiled": "2026-12-03"
         },
         "grossMargin": {
-          "value": 77.2816241066958,
-          "asOfFiled": "2026-08-27"
+          "value": 77.2495530689267,
+          "asOfFiled": "2026-12-03"
         },
         "fcf": {
-          "value": 15154.0,
-          "asOfFiled": "2026-08-27"
+          "value": 14443.0,
+          "asOfFiled": "2026-12-03"
         },
         "sharesYoYChange": {
-          "value": -13.550420168067223,
-          "asOfFiled": "2026-08-27"
+          "value": -15.04802561366062,
+          "asOfFiled": "2026-12-03"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 43938000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 45309000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 9662000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 9610000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 8735000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 9204000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 33956000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 35001000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 10.969999999999999,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 11.25,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 15750000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 15068000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 596000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 625000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 109620000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 110706000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 38378000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 40963000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 823000000,
-            "periodEnd": "2026-08-20",
-            "asOfFiled": "2026-08-27"
+            "value": 796000000,
+            "periodEnd": "2026-11-27",
+            "asOfFiled": "2026-12-03"
           }
         }
       }
     },
     "CRWD": {
       "cik": 1535527,
-      "entityName": "CrowdStrike Holdings, Inc.",
+      "entityName": "CROWDSTRIKE HOLDINGS, INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 24.303575451578887,
-          "asOfFiled": "2026-08-27"
+          "value": 25.851228257098093,
+          "asOfFiled": "2026-11-23"
         },
         "epsGrowthTTM": {
           "value": null,
           "reason": "prior-year EPS TTM not positive"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 25.83040193267132,
-          "asOfFiled": "2026-08-27"
+          "value": 28.290597321113164,
+          "asOfFiled": "2026-11-23"
         },
         "epsGrowthQuarterlyYoY": {
           "value": null,
           "reason": "prior-year quarterly EPS TTM not positive"
         },
         "opMargin": {
-          "value": -2.214340052018617,
-          "asOfFiled": "2026-08-27"
+          "value": -0.8842327320323324,
+          "asOfFiled": "2026-11-23"
         },
         "netMargin": {
-          "value": 1.0833659955394082,
-          "asOfFiled": "2026-08-27"
+          "value": 2.041888006238121,
+          "asOfFiled": "2026-11-23"
         },
         "grossMargin": {
-          "value": 75.24562442262022,
-          "asOfFiled": "2026-08-27"
+          "value": 75.47147939540356,
+          "asOfFiled": "2026-11-23"
         },
         "fcf": {
-          "value": 1608.718,
-          "asOfFiled": "2026-08-27"
+          "value": 1796.992,
+          "asOfFiled": "2026-11-23"
         },
         "sharesYoYChange": {
           "value": null,
-          "reason": "sharesYoYChange 308.0 outside plausible range [-50, 50] \u2014 derivation artifact"
+          "reason": "sharesYoYChange 308.8 outside plausible range [-50, 50] \u2014 derivation artifact"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
           "ttm": {
-            "value": 5396145000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 5745320000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-23"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 58460000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 117313000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-23"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": -119489000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": -50802000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-23"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 4060363000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 4336078000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-23"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 0.21999999999999997,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 0.38,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-23"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 2016615000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 2284250000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-23"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 407897000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 487258000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-23"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 12025001000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 13120723000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-23"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 5101724000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 5912138000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-23"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 1023934842,
-            "periodEnd": "2026-08-20",
-            "asOfFiled": "2026-08-27"
+            "value": 1030596521,
+            "periodEnd": "2026-11-19",
+            "asOfFiled": "2026-11-23"
           }
         }
       }
@@ -14390,121 +14514,121 @@
       "entityName": "CISCO SYSTEMS, INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 11.77498499664631,
-          "asOfFiled": "2026-09-02"
+          "value": 16.05483915696062,
+          "asOfFiled": "2026-11-17"
         },
         "epsGrowthTTM": {
-          "value": 30.58823529411765,
-          "asOfFiled": "2026-09-02"
+          "value": 45.173745173745175,
+          "asOfFiled": "2026-11-17"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 17.576501056362016,
-          "asOfFiled": "2026-09-02"
+          "value": 24.417120204259902,
+          "asOfFiled": "2026-11-17"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 51.56250000000004,
-          "asOfFiled": "2026-09-02"
+          "value": 58.33333333333333,
+          "asOfFiled": "2026-11-17"
         },
         "opMargin": {
-          "value": 24.268456375838927,
-          "asOfFiled": "2026-09-02"
+          "value": 26.289221762571124,
+          "asOfFiled": "2026-11-17"
         },
         "netMargin": {
-          "value": 20.9506514015002,
-          "asOfFiled": "2026-09-02"
+          "value": 22.340536746367178,
+          "asOfFiled": "2026-11-17"
         },
         "grossMargin": {
-          "value": 64.5242795104619,
-          "asOfFiled": "2026-09-02"
+          "value": 64.07353753789633,
+          "asOfFiled": "2026-11-17"
         },
         "fcf": {
-          "value": 12767.0,
-          "asOfFiled": "2026-09-02"
+          "value": 13733.0,
+          "asOfFiled": "2026-11-17"
         },
         "sharesYoYChange": {
-          "value": -0.26839239547495897,
-          "asOfFiled": "2026-09-02"
+          "value": -0.21883503070184718,
+          "asOfFiled": "2026-11-17"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 63325000000,
-            "periodEnd": "2026-07-25",
-            "asOfFiled": "2026-09-02"
+            "value": 66959000000,
+            "periodEnd": "2026-10-24",
+            "asOfFiled": "2026-11-17"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 13267000000,
-            "periodEnd": "2026-07-25",
-            "asOfFiled": "2026-09-02"
+            "value": 14959000000,
+            "periodEnd": "2026-10-24",
+            "asOfFiled": "2026-11-17"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 15368000000,
-            "periodEnd": "2026-07-25",
-            "asOfFiled": "2026-09-02"
+            "value": 17603000000,
+            "periodEnd": "2026-10-24",
+            "asOfFiled": "2026-11-17"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 40860000000,
-            "periodEnd": "2026-07-25",
-            "asOfFiled": "2026-09-02"
+            "value": 42903000000,
+            "periodEnd": "2026-10-24",
+            "asOfFiled": "2026-11-17"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 3.33,
-            "periodEnd": "2026-07-25",
-            "asOfFiled": "2026-09-02"
+            "value": 3.76,
+            "periodEnd": "2026-10-24",
+            "asOfFiled": "2026-11-17"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 14177000000,
-            "periodEnd": "2026-07-25",
-            "asOfFiled": "2026-09-02"
+            "value": 15322000000,
+            "periodEnd": "2026-10-24",
+            "asOfFiled": "2026-11-17"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 1410000000,
-            "periodEnd": "2026-07-25",
-            "asOfFiled": "2026-09-02"
+            "value": 1589000000,
+            "periodEnd": "2026-10-24",
+            "asOfFiled": "2026-11-17"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 129637000000,
-            "periodEnd": "2026-07-25",
-            "asOfFiled": "2026-09-02"
+            "value": 129458000000,
+            "periodEnd": "2026-10-24",
+            "asOfFiled": "2026-11-17"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 50285000000,
-            "periodEnd": "2026-07-25",
-            "asOfFiled": "2026-09-02"
+            "value": 51607000000,
+            "periodEnd": "2026-10-24",
+            "asOfFiled": "2026-11-17"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 3942586873,
-            "periodEnd": "2026-08-27",
-            "asOfFiled": "2026-09-02"
+            "value": 3942448184,
+            "periodEnd": "2026-11-12",
+            "asOfFiled": "2026-11-17"
           }
         }
       }
@@ -16472,121 +16596,121 @@
       "entityName": "DOLLAR GENERAL CORP",
       "metrics": {
         "revGrowthTTM": {
-          "value": 4.76897405389205,
-          "asOfFiled": "2026-08-27"
+          "value": 4.756714427466813,
+          "asOfFiled": "2026-12-03"
         },
         "epsGrowthTTM": {
-          "value": 42.40740740740738,
-          "asOfFiled": "2026-08-27"
+          "value": 36.44214162348875,
+          "asOfFiled": "2026-12-03"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 5.244750127636433,
-          "asOfFiled": "2026-08-27"
+          "value": 4.536224875463057,
+          "asOfFiled": "2026-12-03"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 33.33333333333333,
-          "asOfFiled": "2026-08-27"
+          "value": 16.40625,
+          "asOfFiled": "2026-12-03"
         },
         "opMargin": {
-          "value": 5.591014968193545,
-          "asOfFiled": "2026-08-27"
+          "value": 5.644675841011239,
+          "asOfFiled": "2026-12-03"
         },
         "netMargin": {
-          "value": 3.903476506873665,
-          "asOfFiled": "2026-08-27"
+          "value": 3.9633956384704176,
+          "asOfFiled": "2026-12-03"
         },
         "grossMargin": {
-          "value": 31.161204966368988,
-          "asOfFiled": "2026-08-27"
+          "value": 31.311200194754974,
+          "asOfFiled": "2026-12-03"
         },
         "fcf": {
-          "value": 2010.656,
-          "asOfFiled": "2026-08-27"
+          "value": 1649.526,
+          "asOfFiled": "2026-12-03"
         },
         "sharesYoYChange": {
-          "value": 0.23205270870636507,
-          "asOfFiled": "2026-08-27"
+          "value": -0.7859716852718135,
+          "asOfFiled": "2026-12-03"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 43637998000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 44121081000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-03"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 1703399000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 1748693000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-03"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 2439807000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 2490492000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-03"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 13598126000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 13814840000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-03"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 7.6899999999999995,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 7.9,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-03"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 3316350000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 3023503000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-03"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquireProductiveAssets",
           "ttm": {
-            "value": 1305694000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 1373977000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-03"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 32167333000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 32171300000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-03"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 9288648000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 9206840000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-03"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 220616790,
-            "periodEnd": "2026-08-25",
-            "asOfFiled": "2026-08-27"
+            "value": 218388799,
+            "periodEnd": "2026-12-01",
+            "asOfFiled": "2026-12-03"
           }
         }
       }
@@ -16720,57 +16844,57 @@
       "entityName": "D.R. Horton, Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": -3.544148568486749,
-          "asOfFiled": "2026-07-23"
+          "value": -3.524046434494199,
+          "asOfFiled": "2026-11-18"
         },
         "epsGrowthTTM": {
-          "value": -15.650080256821807,
-          "asOfFiled": "2026-07-23"
+          "value": -12.61884183232499,
+          "asOfFiled": "2026-11-18"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 0.015175000270972738,
-          "asOfFiled": "2026-07-23"
+          "value": -3.168075389034697,
+          "asOfFiled": "2026-11-18"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": -4.761904761904756,
-          "asOfFiled": "2026-07-23"
+          "value": -12.500000000000055,
+          "asOfFiled": "2026-11-18"
         },
         "opMargin": {
           "value": null,
           "reason": "no usable tag (tried: OperatingIncomeLoss)"
         },
         "netMargin": {
-          "value": 9.154150387257532,
-          "asOfFiled": "2026-07-23"
+          "value": 8.74425755218894,
+          "asOfFiled": "2026-11-18"
         },
         "grossMargin": {
-          "value": 1.5781156765087752,
-          "asOfFiled": "2026-07-23"
+          "value": 1.592753772311566,
+          "asOfFiled": "2026-11-18"
         },
         "fcf": {
-          "value": 3202.2,
-          "asOfFiled": "2026-07-23"
+          "value": 3346.8,
+          "asOfFiled": "2026-11-18"
         },
         "sharesYoYChange": {
-          "value": -6.179405584589059,
-          "asOfFiled": "2026-07-23"
+          "value": -8.376670524382856,
+          "asOfFiled": "2026-11-18"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 33349900000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-23"
+            "value": 33043400000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-18"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 3052900000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-23"
+            "value": 2889400000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-18"
           }
         },
         "operatingIncome": {
@@ -16791,49 +16915,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 10.510000000000002,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-23"
+            "value": 10.11,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-18"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 3352600000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-23"
+            "value": 3507200000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-18"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 150400000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-23"
+            "value": 160400000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-18"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 36511300000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-23"
+            "value": 34818300000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-18"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 23819500000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-23"
+            "value": 23109500000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-18"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 279701267,
-            "periodEnd": "2026-07-16",
-            "asOfFiled": "2026-07-23"
+            "value": 267595589,
+            "periodEnd": "2026-11-12",
+            "asOfFiled": "2026-11-18"
           }
         }
       }
@@ -16967,65 +17091,65 @@
       "entityName": "WALT DISNEY CO/",
       "metrics": {
         "revGrowthTTM": {
-          "value": 4.576082932247316,
-          "asOfFiled": "2026-08-05"
+          "value": 8.386550172094264,
+          "asOfFiled": "2026-11-17"
         },
         "epsGrowthTTM": {
-          "value": -24.100156494522707,
-          "asOfFiled": "2026-08-05"
+          "value": -17.81021897810219,
+          "asOfFiled": "2026-11-17"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 6.7568710359408035,
-          "asOfFiled": "2026-08-05"
+          "value": 15.504807692307686,
+          "asOfFiled": "2026-11-17"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": -48.287671232876704,
-          "asOfFiled": "2026-08-05"
+          "value": 106.84931506849327,
+          "asOfFiled": "2026-11-17"
         },
         "opMargin": {
-          "value": 18.44812413388495,
-          "asOfFiled": "2026-08-05"
+          "value": 19.27616665363871,
+          "asOfFiled": "2026-11-17"
         },
         "netMargin": {
-          "value": 8.699082550247317,
-          "asOfFiled": "2026-08-05"
+          "value": 9.672281716563747,
+          "asOfFiled": "2026-11-17"
         },
         "grossMargin": {
           "value": null,
           "reason": "no usable tag (tried: GrossProfit)"
         },
         "fcf": {
-          "value": 8293.0,
-          "asOfFiled": "2026-08-05"
+          "value": 10572.0,
+          "asOfFiled": "2026-11-17"
         },
         "sharesYoYChange": {
-          "value": -3.9627115131994906,
-          "asOfFiled": "2026-08-05"
+          "value": -4.32754498932214,
+          "asOfFiled": "2026-11-17"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 98861000000,
-            "periodEnd": "2026-06-27",
-            "asOfFiled": "2026-08-05"
+            "value": 102344000000,
+            "periodEnd": "2026-10-03",
+            "asOfFiled": "2026-11-17"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 8600000000,
-            "periodEnd": "2026-06-27",
-            "asOfFiled": "2026-08-05"
+            "value": 9899000000,
+            "periodEnd": "2026-10-03",
+            "asOfFiled": "2026-11-17"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 18238000000,
-            "periodEnd": "2026-06-27",
-            "asOfFiled": "2026-08-05"
+            "value": 19728000000,
+            "periodEnd": "2026-10-03",
+            "asOfFiled": "2026-11-17"
           }
         },
         "grossProfit": {
@@ -17038,49 +17162,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 4.85,
-            "periodEnd": "2026-06-27",
-            "asOfFiled": "2026-08-05"
+            "value": 5.63,
+            "periodEnd": "2026-10-03",
+            "asOfFiled": "2026-11-17"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 16989000000,
-            "periodEnd": "2026-06-27",
-            "asOfFiled": "2026-08-05"
+            "value": 19270000000,
+            "periodEnd": "2026-10-03",
+            "asOfFiled": "2026-11-17"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 8696000000,
-            "periodEnd": "2026-06-27",
-            "asOfFiled": "2026-08-05"
+            "value": 8698000000,
+            "periodEnd": "2026-10-03",
+            "asOfFiled": "2026-11-17"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 204740000000,
-            "periodEnd": "2026-06-27",
-            "asOfFiled": "2026-08-05"
+            "value": 206138000000,
+            "periodEnd": "2026-10-03",
+            "asOfFiled": "2026-11-17"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 110032000000,
-            "periodEnd": "2026-06-27",
-            "asOfFiled": "2026-08-05"
+            "value": 111600000000,
+            "periodEnd": "2026-10-03",
+            "asOfFiled": "2026-11-17"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 1726686902,
-            "periodEnd": "2026-07-29",
-            "asOfFiled": "2026-08-05"
+            "value": 1708029668,
+            "periodEnd": "2026-11-11",
+            "asOfFiled": "2026-11-17"
           }
         }
       }
@@ -17212,65 +17336,65 @@
       "entityName": "DOLLAR TREE, INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 70.40587585972659,
-          "asOfFiled": "2026-08-27"
+          "value": 127.64012589566734,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthTTM": {
           "value": null,
           "reason": "prior-year EPS TTM not positive"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 7.019079292840891,
-          "asOfFiled": "2026-08-27"
+          "value": 6.8911808040412526,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 196.7032967032967,
-          "asOfFiled": "2026-08-27"
+          "value": 3.3333333333333437,
+          "asOfFiled": "2026-11-24"
         },
         "opMargin": {
-          "value": 10.969320384479314,
-          "asOfFiled": "2026-08-27"
+          "value": 10.623109319919005,
+          "asOfFiled": "2026-11-24"
         },
         "netMargin": {
-          "value": 8.034900118094345,
-          "asOfFiled": "2026-08-27"
+          "value": 7.844146675099652,
+          "asOfFiled": "2026-11-24"
         },
         "grossMargin": {
-          "value": 35.13281876753352,
-          "asOfFiled": "2026-08-27"
+          "value": 34.56886365530665,
+          "asOfFiled": "2026-11-24"
         },
         "fcf": {
-          "value": 1978.1,
-          "asOfFiled": "2026-08-27"
+          "value": 2156.8,
+          "asOfFiled": "2026-11-24"
         },
         "sharesYoYChange": {
-          "value": -8.009862162487359,
-          "asOfFiled": "2026-08-27"
+          "value": -6.504130607672886,
+          "asOfFiled": "2026-11-24"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 20068700000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 20396100000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 1612500000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 1599900000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 2201400000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 2166700000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "grossProfit": {
@@ -17284,49 +17408,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 8.16,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 8.2,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivitiesContinuingOperations",
           "ttm": {
-            "value": 3117000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 3173000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquireProductiveAssets",
           "ttm": {
-            "value": 1138900000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 1016200000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 14029600000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 14484700000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 3425300000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 3467500000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 187630299,
-            "periodEnd": "2026-08-25",
-            "asOfFiled": "2026-08-27"
+            "value": 185919516,
+            "periodEnd": "2026-11-20",
+            "asOfFiled": "2026-11-24"
           }
         }
       }
@@ -18809,7 +18933,7 @@
     },
     "ED": {
       "cik": 1047862,
-      "entityName": "Consolidated Edison, Inc.",
+      "entityName": "CONSOLIDATED EDISON INC",
       "metrics": {
         "revGrowthTTM": {
           "value": null,
@@ -22596,124 +22720,124 @@
     },
     "FFIV": {
       "cik": 1048695,
-      "entityName": "F5, INC.",
+      "entityName": "F5, Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 9.411847165429732,
-          "asOfFiled": "2026-08-06"
+          "value": 10.640846456947894,
+          "asOfFiled": "2026-11-17"
         },
         "epsGrowthTTM": {
-          "value": 10.660792951541854,
-          "asOfFiled": "2026-08-06"
+          "value": 6.10169491525423,
+          "asOfFiled": "2026-11-17"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 10.854722759716552,
-          "asOfFiled": "2026-08-06"
+          "value": 13.250009258230566,
+          "asOfFiled": "2026-11-17"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 11.384615384615394,
-          "asOfFiled": "2026-08-06"
+          "value": -0.9202453987730452,
+          "asOfFiled": "2026-11-17"
         },
         "opMargin": {
-          "value": 24.540451063840074,
-          "asOfFiled": "2026-08-06"
+          "value": 23.947739743007006,
+          "asOfFiled": "2026-11-17"
         },
         "netMargin": {
-          "value": 21.953373067434757,
-          "asOfFiled": "2026-08-06"
+          "value": 21.13605385830468,
+          "asOfFiled": "2026-11-17"
         },
         "grossMargin": {
-          "value": 81.86552452277378,
-          "asOfFiled": "2026-08-06"
+          "value": 81.87667579153849,
+          "asOfFiled": "2026-11-17"
         },
         "fcf": {
-          "value": 969.595,
-          "asOfFiled": "2026-08-06"
+          "value": 868.944,
+          "asOfFiled": "2026-11-17"
         },
         "sharesYoYChange": {
-          "value": -1.4273775366132058,
-          "asOfFiled": "2026-08-06"
+          "value": -1.9857663368188283,
+          "asOfFiled": "2026-11-17"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 3309332000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 3416669000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-17"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 726510000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 722149000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-17"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 812125000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 818215000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-17"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 2709202000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 2797455000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-17"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 12.560000000000002,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 12.52,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-17"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 1049441000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 959489000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-17"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 79846000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 90545000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-17"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 6829074000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 7062128000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-17"
           }
         },
         "equity": {
           "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
           "latest": {
-            "value": 3855729000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-06"
+            "value": 4005251000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-17"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 56627182,
-            "periodEnd": "2026-08-03",
-            "asOfFiled": "2026-08-06"
+            "value": 56936090,
+            "periodEnd": "2026-11-12",
+            "asOfFiled": "2026-11-17"
           }
         }
       }
@@ -26899,124 +27023,124 @@
     },
     "HD": {
       "cik": 354950,
-      "entityName": "The Home Depot, Inc.",
+      "entityName": "HOME DEPOT,\u00a0INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 2.4973644988912636,
-          "asOfFiled": "2026-08-25"
+          "value": 3.028479622598357,
+          "asOfFiled": "2026-11-20"
         },
         "epsGrowthTTM": {
-          "value": -2.8552005438477246,
-          "asOfFiled": "2026-08-25"
+          "value": -1.8417462482946734,
+          "asOfFiled": "2026-11-20"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 5.707091900965167,
-          "asOfFiled": "2026-08-25"
+          "value": 4.947765525246672,
+          "asOfFiled": "2026-11-20"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 4.585152838427953,
-          "asOfFiled": "2026-08-25"
+          "value": 2.7624309392265234,
+          "asOfFiled": "2026-11-20"
         },
         "opMargin": {
-          "value": 12.426112450938668,
-          "asOfFiled": "2026-08-25"
+          "value": 12.35121654927521,
+          "asOfFiled": "2026-11-20"
         },
         "netMargin": {
-          "value": 8.409585283964628,
-          "asOfFiled": "2026-08-25"
+          "value": 8.374507948744904,
+          "asOfFiled": "2026-11-20"
         },
         "grossMargin": {
-          "value": 33.20624674894784,
-          "asOfFiled": "2026-08-25"
+          "value": 33.04598708109939,
+          "asOfFiled": "2026-11-20"
         },
         "fcf": {
-          "value": 15099.0,
-          "asOfFiled": "2026-08-25"
+          "value": 15106.0,
+          "asOfFiled": "2026-11-20"
         },
         "sharesYoYChange": {
-          "value": 0.231365269660877,
-          "asOfFiled": "2026-08-25"
+          "value": 0.23513159167620756,
+          "asOfFiled": "2026-11-20"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 169176000000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-25"
+            "value": 171222000000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-20"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 14227000000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-25"
+            "value": 14339000000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-20"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 21022000000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-25"
+            "value": 21148000000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-20"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 56177000000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-25"
+            "value": 56582000000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-20"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 14.29,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-25"
+            "value": 14.39,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-20"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 18779000000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-25"
+            "value": 18843000000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-20"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquireProductiveAssets",
           "ttm": {
-            "value": 3680000000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-25"
+            "value": 3737000000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-20"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 109384000000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-25"
+            "value": 110102000000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-20"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 16617000000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-25"
+            "value": 18134000000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-20"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 997689626,
-            "periodEnd": "2026-08-18",
-            "asOfFiled": "2026-08-25"
+            "value": 997852247,
+            "periodEnd": "2026-11-17",
+            "asOfFiled": "2026-11-20"
           }
         }
       }
@@ -27757,124 +27881,124 @@
     },
     "HPQ": {
       "cik": 47217,
-      "entityName": "HP INC.",
+      "entityName": "HP Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 8.13547549852862,
-          "asOfFiled": "2026-08-27"
+          "value": 9.461976670585038,
+          "asOfFiled": "2026-12-04"
         },
         "epsGrowthTTM": {
-          "value": -4.7445255474452885,
-          "asOfFiled": "2026-08-27"
+          "value": -1.1320754716981019,
+          "asOfFiled": "2026-12-04"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 12.525122021246048,
-          "asOfFiled": "2026-08-27"
+          "value": 9.324407404877388,
+          "asOfFiled": "2026-12-04"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": -11.250000000000004,
-          "asOfFiled": "2026-08-27"
+          "value": 2.220446049250313e-14,
+          "asOfFiled": "2026-12-04"
         },
         "opMargin": {
-          "value": 5.446063351475609,
-          "asOfFiled": "2026-08-27"
+          "value": 5.13324631982421,
+          "asOfFiled": "2026-12-04"
         },
         "netMargin": {
-          "value": 4.142861972211893,
-          "asOfFiled": "2026-08-27"
+          "value": 4.006476448527104,
+          "asOfFiled": "2026-12-04"
         },
         "grossMargin": {
-          "value": 19.874243602312294,
-          "asOfFiled": "2026-08-27"
+          "value": 19.158392122523832,
+          "asOfFiled": "2026-12-04"
         },
         "fcf": {
-          "value": 3881.0,
-          "asOfFiled": "2026-08-27"
+          "value": 3185.0,
+          "asOfFiled": "2026-12-04"
         },
         "sharesYoYChange": {
-          "value": -3.5210031909950756,
-          "asOfFiled": "2026-08-27"
+          "value": -3.5045172542631176,
+          "asOfFiled": "2026-12-04"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 59162000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 60527000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-04"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 2451000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 2425000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-04"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 3222000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 3107000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-04"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 11758000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 11596000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-04"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 2.6099999999999994,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 2.62,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-04"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 4668000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 3976000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-04"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquireProductiveAssets",
           "ttm": {
-            "value": 787000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 791000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-04"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 45701000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 47553000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-04"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": -92000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 527000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-04"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 901790969,
-            "periodEnd": "2026-08-19",
-            "asOfFiled": "2026-08-27"
+            "value": 885813597,
+            "periodEnd": "2026-12-01",
+            "asOfFiled": "2026-12-04"
           }
         }
       }
@@ -27884,36 +28008,36 @@
       "entityName": "HORMEL FOODS CORPORATION",
       "metrics": {
         "revGrowthTTM": {
-          "value": 0.7324322329559152,
-          "asOfFiled": "2026-08-27"
+          "value": -0.3549102275205329,
+          "asOfFiled": "2026-12-03"
         },
         "epsGrowthTTM": {
-          "value": -54.01459854014598,
-          "asOfFiled": "2026-08-27"
+          "value": 5.747126436781613,
+          "asOfFiled": "2026-12-03"
         },
         "revGrowthQuarterlyYoY": {
-          "value": -2.3589160915250096,
-          "asOfFiled": "2026-08-27"
+          "value": -2.6279318483667935,
+          "asOfFiled": "2026-12-03"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": -66.66666666666667,
-          "asOfFiled": "2026-08-27"
+          "value": null,
+          "reason": "prior-year quarterly EPS TTM not positive"
         },
         "opMargin": {
-          "value": 4.72454272530687,
-          "asOfFiled": "2026-08-27"
+          "value": 6.192000228131953,
+          "asOfFiled": "2026-12-03"
         },
         "netMargin": {
-          "value": 2.8213839716122067,
-          "asOfFiled": "2026-08-27"
+          "value": 4.192082130155579,
+          "asOfFiled": "2026-12-03"
         },
         "grossMargin": {
-          "value": 15.678372880150352,
-          "asOfFiled": "2026-08-27"
+          "value": 15.96539855033418,
+          "asOfFiled": "2026-12-03"
         },
         "fcf": {
-          "value": 780.869,
-          "asOfFiled": "2026-08-27"
+          "value": 811.709,
+          "asOfFiled": "2026-12-03"
         },
         "sharesYoYChange": {
           "value": null,
@@ -27924,73 +28048,73 @@
         "revenue": {
           "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
           "ttm": {
-            "value": 12146911000,
-            "periodEnd": "2026-07-26",
-            "asOfFiled": "2026-08-27"
+            "value": 12063194000,
+            "periodEnd": "2026-10-25",
+            "asOfFiled": "2026-12-03"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 342711000,
-            "periodEnd": "2026-07-26",
-            "asOfFiled": "2026-08-27"
+            "value": 505699000,
+            "periodEnd": "2026-10-25",
+            "asOfFiled": "2026-12-03"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 573886000,
-            "periodEnd": "2026-07-26",
-            "asOfFiled": "2026-08-27"
+            "value": 746953000,
+            "periodEnd": "2026-10-25",
+            "asOfFiled": "2026-12-03"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 1904438000,
-            "periodEnd": "2026-07-26",
-            "asOfFiled": "2026-08-27"
+            "value": 1925937000,
+            "periodEnd": "2026-10-25",
+            "asOfFiled": "2026-12-03"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 0.63,
-            "periodEnd": "2026-07-26",
-            "asOfFiled": "2026-08-27"
+            "value": 0.92,
+            "periodEnd": "2026-10-25",
+            "asOfFiled": "2026-12-03"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 1091658000,
-            "periodEnd": "2026-07-26",
-            "asOfFiled": "2026-08-27"
+            "value": 1118211000,
+            "periodEnd": "2026-10-25",
+            "asOfFiled": "2026-12-03"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 310789000,
-            "periodEnd": "2026-07-26",
-            "asOfFiled": "2026-08-27"
+            "value": 306502000,
+            "periodEnd": "2026-10-25",
+            "asOfFiled": "2026-12-03"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 13292014000,
-            "periodEnd": "2026-07-26",
-            "asOfFiled": "2026-08-27"
+            "value": 13376188000,
+            "periodEnd": "2026-10-25",
+            "asOfFiled": "2026-12-03"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 7843444000,
-            "periodEnd": "2026-07-26",
-            "asOfFiled": "2026-08-27"
+            "value": 7890987000,
+            "periodEnd": "2026-10-25",
+            "asOfFiled": "2026-12-03"
           }
         },
         "sharesOutstanding": {
@@ -28862,7 +28986,7 @@
     },
     "IBM": {
       "cik": 51143,
-      "entityName": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+      "entityName": "INTERNATIONAL BUSINESS MACHINES CORP",
       "metrics": {
         "revGrowthTTM": {
           "value": 6.826903964649933,
@@ -29728,65 +29852,65 @@
       "entityName": "INTUIT INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 13.897297010249066,
-          "asOfFiled": "2026-09-09"
+          "value": 12.782380486800804,
+          "asOfFiled": "2026-11-19"
         },
         "epsGrowthTTM": {
-          "value": 20.409656181419166,
-          "asOfFiled": "2026-09-09"
+          "value": 20.177838577291386,
+          "asOfFiled": "2026-11-19"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 13.651788044896884,
-          "asOfFiled": "2026-09-09"
+          "value": 12.072072072072082,
+          "asOfFiled": "2026-11-19"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 5.2238805970149516,
-          "asOfFiled": "2026-09-09"
+          "value": 62.89308176100627,
+          "asOfFiled": "2026-11-19"
         },
         "opMargin": {
-          "value": 27.43379336068631,
-          "asOfFiled": "2026-09-09"
+          "value": 28.37067116849934,
+          "asOfFiled": "2026-11-19"
         },
         "netMargin": {
-          "value": 21.28869824692279,
-          "asOfFiled": "2026-09-09"
+          "value": 21.96924761600584,
+          "asOfFiled": "2026-11-19"
         },
         "grossMargin": {
           "value": null,
           "reason": "no usable tag (tried: GrossProfit)"
         },
         "fcf": {
-          "value": 8663.0,
-          "asOfFiled": "2026-09-09"
+          "value": 9051.0,
+          "asOfFiled": "2026-11-19"
         },
         "sharesYoYChange": {
-          "value": -4.149495166872907,
-          "asOfFiled": "2026-09-09"
+          "value": -5.1670258620689635,
+          "asOfFiled": "2026-11-19"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 21448000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-09"
+            "value": 21917000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 4566000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-09"
+            "value": 4815000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 5884000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-09"
+            "value": 6218000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "grossProfit": {
@@ -29799,49 +29923,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 16.46,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-09"
+            "value": 17.57,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 8838000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-09"
+            "value": 9263000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 175000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-09"
+            "value": 212000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 36786000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-09"
+            "value": 35698000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 18992000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-09"
+            "value": 18235000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 267236000,
-            "periodEnd": "2026-08-31",
-            "asOfFiled": "2026-09-09"
+            "value": 264015000,
+            "periodEnd": "2026-11-12",
+            "asOfFiled": "2026-11-19"
           }
         }
       }
@@ -30957,124 +31081,124 @@
     },
     "J": {
       "cik": 52988,
-      "entityName": "JACOBS SOLUTIONS INC.",
+      "entityName": "Jacobs Solutions Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 20.14253306362017,
-          "asOfFiled": "2026-08-04"
+          "value": 31.148259282814994,
+          "asOfFiled": "2026-11-23"
         },
         "epsGrowthTTM": {
-          "value": -28.927680798004996,
-          "asOfFiled": "2026-08-04"
+          "value": 40.336134453781504,
+          "asOfFiled": "2026-11-23"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 34.456528335941286,
-          "asOfFiled": "2026-08-04"
+          "value": 49.37593592177121,
+          "asOfFiled": "2026-11-23"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": -25.806451612903235,
-          "asOfFiled": "2026-08-04"
+          "value": 52.17391304347827,
+          "asOfFiled": "2026-11-23"
         },
         "opMargin": {
-          "value": 4.568768067100184,
-          "asOfFiled": "2026-08-04"
+          "value": 4.878857003846965,
+          "asOfFiled": "2026-11-23"
         },
         "netMargin": {
-          "value": 2.3800749633453773,
-          "asOfFiled": "2026-08-04"
+          "value": 2.4191202667756704,
+          "asOfFiled": "2026-11-23"
         },
         "grossMargin": {
-          "value": 22.067032387720957,
-          "asOfFiled": "2026-08-04"
+          "value": 20.841915791687455,
+          "asOfFiled": "2026-11-23"
         },
         "fcf": {
-          "value": 644.544,
-          "asOfFiled": "2026-08-04"
+          "value": 528.501,
+          "asOfFiled": "2026-11-23"
         },
         "sharesYoYChange": {
-          "value": -2.0896200305197232,
-          "asOfFiled": "2026-08-04"
+          "value": -2.187317330289873,
+          "asOfFiled": "2026-11-23"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
           "ttm": {
-            "value": 14219216000,
-            "periodEnd": "2026-06-26",
-            "asOfFiled": "2026-08-04"
+            "value": 15776851000,
+            "periodEnd": "2026-10-02",
+            "asOfFiled": "2026-11-23"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 338428000,
-            "periodEnd": "2026-06-26",
-            "asOfFiled": "2026-08-04"
+            "value": 381661000,
+            "periodEnd": "2026-10-02",
+            "asOfFiled": "2026-11-23"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 649643000,
-            "periodEnd": "2026-06-26",
-            "asOfFiled": "2026-08-04"
+            "value": 769730000,
+            "periodEnd": "2026-10-02",
+            "asOfFiled": "2026-11-23"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 3137759000,
-            "periodEnd": "2026-06-26",
-            "asOfFiled": "2026-08-04"
+            "value": 3288198000,
+            "periodEnd": "2026-10-02",
+            "asOfFiled": "2026-11-23"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 2.8499999999999996,
-            "periodEnd": "2026-06-26",
-            "asOfFiled": "2026-08-04"
+            "value": 3.34,
+            "periodEnd": "2026-10-02",
+            "asOfFiled": "2026-11-23"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 735843000,
-            "periodEnd": "2026-06-26",
-            "asOfFiled": "2026-08-04"
+            "value": 622638000,
+            "periodEnd": "2026-10-02",
+            "asOfFiled": "2026-11-23"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 91299000,
-            "periodEnd": "2026-06-26",
-            "asOfFiled": "2026-08-04"
+            "value": 94137000,
+            "periodEnd": "2026-10-02",
+            "asOfFiled": "2026-11-23"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 11743702000,
-            "periodEnd": "2026-06-26",
-            "asOfFiled": "2026-08-04"
+            "value": 12023728000,
+            "periodEnd": "2026-10-02",
+            "asOfFiled": "2026-11-23"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 3264489000,
-            "periodEnd": "2026-06-26",
-            "asOfFiled": "2026-08-04"
+            "value": 3345064000,
+            "periodEnd": "2026-10-02",
+            "asOfFiled": "2026-11-23"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 117038611,
-            "periodEnd": "2026-07-24",
-            "asOfFiled": "2026-08-04"
+            "value": 116151741,
+            "periodEnd": "2026-11-16",
+            "asOfFiled": "2026-11-23"
           }
         }
       }
@@ -34525,124 +34649,124 @@
     },
     "LOW": {
       "cik": 60667,
-      "entityName": "LOWES COMPANIES INC",
+      "entityName": "LOWE\u2019S COMPANIES,\u00a0INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 8.15543037565929,
-          "asOfFiled": "2026-08-27"
+          "value": 9.636109001139381,
+          "asOfFiled": "2026-11-25"
         },
         "epsGrowthTTM": {
-          "value": -2.9532403609516145,
-          "asOfFiled": "2026-08-27"
+          "value": -1.2417218543046227,
+          "asOfFiled": "2026-11-25"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 8.335072415376278,
-          "asOfFiled": "2026-08-27"
+          "value": 9.335511459184165,
+          "asOfFiled": "2026-11-25"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 0.0,
-          "asOfFiled": "2026-08-27"
+          "value": 3.472222222222232,
+          "asOfFiled": "2026-11-25"
         },
         "opMargin": {
-          "value": 11.380927105449398,
-          "asOfFiled": "2026-08-27"
+          "value": 11.243301759133965,
+          "asOfFiled": "2026-11-25"
         },
         "netMargin": {
-          "value": 7.345851026185421,
-          "asOfFiled": "2026-08-27"
+          "value": 7.253044654939107,
+          "asOfFiled": "2026-11-25"
         },
         "grossMargin": {
-          "value": 33.08231599433829,
-          "asOfFiled": "2026-08-27"
+          "value": 32.798917456021655,
+          "asOfFiled": "2026-11-25"
         },
         "fcf": {
-          "value": 7000.0,
-          "asOfFiled": "2026-08-27"
+          "value": 7990.0,
+          "asOfFiled": "2026-11-25"
         },
         "sharesYoYChange": {
-          "value": 0.04085303593996947,
-          "asOfFiled": "2026-08-27"
+          "value": 0.017195605572695172,
+          "asOfFiled": "2026-11-25"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 90432000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 92375000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-11-25"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 6643000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 6700000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-11-25"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 10292000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 10386000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-11-25"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 29917000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 30298000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-11-25"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 11.829999999999998,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 11.93,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-11-25"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 9263000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 10257000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-11-25"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 2263000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 2267000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-11-25"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 55881000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 56635000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-11-25"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": -7437000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": -6408000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-11-25"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 561054019,
-            "periodEnd": "2026-08-25",
-            "asOfFiled": "2026-08-27"
+            "value": 561047916,
+            "periodEnd": "2026-11-23",
+            "asOfFiled": "2026-11-25"
           }
         }
       }
@@ -36502,65 +36626,65 @@
       "entityName": "Medtronic plc",
       "metrics": {
         "revGrowthTTM": {
-          "value": 9.769005847953217,
-          "asOfFiled": "2026-09-03"
+          "value": 9.166235111341269,
+          "asOfFiled": "2026-12-02"
         },
         "epsGrowthTTM": {
-          "value": 12.121212121212132,
-          "asOfFiled": "2026-09-03"
+          "value": 40.16172506738545,
+          "asOfFiled": "2026-12-02"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 13.732804849615299,
-          "asOfFiled": "2026-09-03"
+          "value": 4.497265930141725,
+          "asOfFiled": "2026-12-02"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 40.74074074074072,
-          "asOfFiled": "2026-09-03"
+          "value": 105.60747663551405,
+          "asOfFiled": "2026-12-02"
         },
         "opMargin": {
-          "value": 18.0789004022269,
-          "asOfFiled": "2026-09-03"
+          "value": 22.227493147796753,
+          "asOfFiled": "2026-12-02"
         },
         "netMargin": {
-          "value": 13.934098718734184,
-          "asOfFiled": "2026-09-03"
+          "value": 17.54954670040059,
+          "asOfFiled": "2026-12-02"
         },
         "grossMargin": {
-          "value": 51.91657121547109,
-          "asOfFiled": "2026-09-03"
+          "value": 51.365169723803504,
+          "asOfFiled": "2026-12-02"
         },
         "fcf": {
-          "value": 6132.0,
-          "asOfFiled": "2026-09-03"
+          "value": 7006.0,
+          "asOfFiled": "2026-12-02"
         },
         "sharesYoYChange": {
-          "value": -0.27660645913306636,
-          "asOfFiled": "2026-09-03"
+          "value": -4.338396380705323,
+          "asOfFiled": "2026-12-02"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 37541000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-03"
+            "value": 37944000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-02"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 5231000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-03"
+            "value": 6659000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-02"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 6787000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-03"
+            "value": 8434000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-02"
           }
         },
         "grossProfit": {
@@ -36574,49 +36698,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 4.07,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-03"
+            "value": 5.2,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-02"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 8035000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-03"
+            "value": 8832000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-02"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 1903000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-03"
+            "value": 1826000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-02"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 93306000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-03"
+            "value": 88890000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-02"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 50232000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-03"
+            "value": 47228000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-02"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 1279137890,
-            "periodEnd": "2026-08-28",
-            "asOfFiled": "2026-09-03"
+            "value": 1226395350,
+            "periodEnd": "2026-11-27",
+            "asOfFiled": "2026-12-02"
           }
         }
       }
@@ -39077,7 +39201,7 @@
     },
     "MU": {
       "cik": 723125,
-      "entityName": "Micron Technology, Inc.",
+      "entityName": "Micron Technology,\u00a0Inc.",
       "metrics": {
         "revGrowthTTM": {
           "value": 256.3272513243084,
@@ -40684,121 +40808,121 @@
       "entityName": "NetApp, Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 12.154779969650997,
-          "asOfFiled": "2026-09-02"
+          "value": 20.32544824468887,
+          "asOfFiled": "2026-12-01"
         },
         "epsGrowthTTM": {
-          "value": 25.48672566371679,
-          "asOfFiled": "2026-09-02"
+          "value": 36.75958188153312,
+          "asOfFiled": "2026-12-01"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 29.890955740859514,
-          "asOfFiled": "2026-09-02"
+          "value": 34.89736070381231,
+          "asOfFiled": "2026-12-01"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 63.478260869565226,
-          "asOfFiled": "2026-09-02"
+          "value": 50.33112582781456,
+          "asOfFiled": "2026-12-01"
         },
         "opMargin": {
-          "value": 25.016912461101338,
-          "asOfFiled": "2026-09-02"
+          "value": 25.381918357124967,
+          "asOfFiled": "2026-12-01"
         },
         "netMargin": {
-          "value": 19.18549587335949,
-          "asOfFiled": "2026-09-02"
+          "value": 19.60931630353118,
+          "asOfFiled": "2026-12-01"
         },
         "grossMargin": {
-          "value": 70.6264375591936,
-          "asOfFiled": "2026-09-02"
+          "value": 68.99574254946155,
+          "asOfFiled": "2026-12-01"
         },
         "fcf": {
-          "value": 1650.0,
-          "asOfFiled": "2026-09-02"
+          "value": 1919.0,
+          "asOfFiled": "2026-12-01"
         },
         "sharesYoYChange": {
-          "value": -1.6027486566292493,
-          "asOfFiled": "2026-09-02"
+          "value": -1.319291835233971,
+          "asOfFiled": "2026-12-01"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 7391000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 7986000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-01"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 1418000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 1566000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-01"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 1849000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 2027000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-01"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 5220000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 5510000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-01"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 7.089999999999999,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 7.85,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-01"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 1897000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 2224000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-01"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 247000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 305000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-01"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 10955000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 11226000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-01"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 1495000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-02"
+            "value": 1654000000,
+            "periodEnd": "2026-10-30",
+            "asOfFiled": "2026-12-01"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 196419005,
-            "periodEnd": "2026-08-28",
-            "asOfFiled": "2026-09-02"
+            "value": 195447354,
+            "periodEnd": "2026-11-27",
+            "asOfFiled": "2026-12-01"
           }
         }
       }
@@ -42765,124 +42889,124 @@
     },
     "PANW": {
       "cik": 1327567,
-      "entityName": "Palo Alto Networks, Inc.",
+      "entityName": "PALO ALTO NETWORKS, INC",
       "metrics": {
         "revGrowthTTM": {
-          "value": 24.4916770590468,
-          "asOfFiled": "2026-09-10"
+          "value": 30.285558822606127,
+          "asOfFiled": "2026-11-19"
         },
         "epsGrowthTTM": {
-          "value": -75.0,
-          "asOfFiled": "2026-09-10"
+          "value": -63.9240506329114,
+          "asOfFiled": "2026-11-19"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 34.44781768718212,
-          "asOfFiled": "2026-09-10"
+          "value": 39.248181083265976,
+          "asOfFiled": "2026-11-19"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": -208.33333333333331,
-          "asOfFiled": "2026-09-10"
+          "value": 21.276595744680836,
+          "asOfFiled": "2026-11-19"
         },
         "opMargin": {
-          "value": 6.054006968641115,
-          "asOfFiled": "2026-09-10"
+          "value": 3.8711750060236123,
+          "asOfFiled": "2026-11-19"
         },
         "netMargin": {
-          "value": 2.6742160278745644,
-          "asOfFiled": "2026-09-10"
+          "value": 3.65432495381897,
+          "asOfFiled": "2026-11-19"
         },
         "grossMargin": {
-          "value": 70.35714285714286,
-          "asOfFiled": "2026-09-10"
+          "value": 68.93422215083126,
+          "asOfFiled": "2026-11-19"
         },
         "fcf": {
-          "value": 4113.0,
-          "asOfFiled": "2026-09-10"
+          "value": 4268.0,
+          "asOfFiled": "2026-11-19"
         },
         "sharesYoYChange": {
-          "value": 22.29032740319927,
-          "asOfFiled": "2026-09-10"
+          "value": 17.79053084648494,
+          "asOfFiled": "2026-11-19"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 11480000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-10"
+            "value": 12451000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 307000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-10"
+            "value": 455000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 695000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-10"
+            "value": 482000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 8077000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-10"
+            "value": 8583000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 0.4,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-10"
+            "value": 0.57,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 4553000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-10"
+            "value": 4711000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquireProductiveAssets",
           "ttm": {
-            "value": 440000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-10"
+            "value": 443000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 48460000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-10"
+            "value": 49110000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 27492000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-09-10"
+            "value": 28665000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-19"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 818000000,
-            "periodEnd": "2026-08-31",
-            "asOfFiled": "2026-09-10"
+            "value": 821000000,
+            "periodEnd": "2026-11-11",
+            "asOfFiled": "2026-11-19"
           }
         }
       }
@@ -45588,7 +45712,7 @@
     },
     "PRU": {
       "cik": 1137774,
-      "entityName": "Prudential Financial, Inc.",
+      "entityName": "PRUDENTIAL FINANCIAL INC",
       "metrics": {
         "revGrowthTTM": {
           "value": 6.455812661655691,
@@ -45955,36 +46079,36 @@
       "entityName": "PTC Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 19.49831268724884,
-          "asOfFiled": "2026-07-31"
+          "value": -0.21155611110583727,
+          "asOfFiled": "2026-11-20"
         },
         "epsGrowthTTM": {
-          "value": 141.88235294117644,
-          "asOfFiled": "2026-07-31"
+          "value": 46.875,
+          "asOfFiled": "2026-11-20"
         },
         "revGrowthQuarterlyYoY": {
-          "value": -6.81557357319117,
-          "asOfFiled": "2026-07-31"
+          "value": -24.67467372272165,
+          "asOfFiled": "2026-11-20"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": -11.965811965811957,
-          "asOfFiled": "2026-07-31"
+          "value": -47.916666666666664,
+          "asOfFiled": "2026-11-20"
         },
         "opMargin": {
-          "value": 37.81376397609727,
-          "asOfFiled": "2026-07-31"
+          "value": 32.7815847555691,
+          "asOfFiled": "2026-11-20"
         },
         "netMargin": {
-          "value": 41.42943805831606,
-          "asOfFiled": "2026-07-31"
+          "value": 37.80172245064902,
+          "asOfFiled": "2026-11-20"
         },
         "grossMargin": {
-          "value": 84.50063169183728,
-          "asOfFiled": "2026-07-31"
+          "value": 83.28810933950774,
+          "asOfFiled": "2026-11-20"
         },
         "fcf": {
-          "value": 935.484,
-          "asOfFiled": "2026-07-31"
+          "value": 872.661,
+          "asOfFiled": "2026-11-20"
         },
         "sharesYoYChange": {
           "value": -9.421644743906942,
@@ -45995,73 +46119,73 @@
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 2953972000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-31"
+            "value": 2733431000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-20"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 1223814000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-31"
+            "value": 1033284000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-20"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 1117008000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-31"
+            "value": 896062000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-20"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 2496125000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-31"
+            "value": 2276623000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-20"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 10.28,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-31"
+            "value": 8.93,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-20"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 955321000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-31"
+            "value": 898609000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-20"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 19837000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-31"
+            "value": 25948000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-20"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 6513577000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-31"
+            "value": 6712556000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-20"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 3469743000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-07-31"
+            "value": 3412182000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-20"
           }
         },
         "sharesOutstanding": {
@@ -47061,57 +47185,57 @@
       "entityName": "RAYMOND JAMES FINANCIAL, INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 8.044515103338634,
-          "asOfFiled": "2026-08-05"
+          "value": 10.224987430869792,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthTTM": {
-          "value": 12.561334641805733,
-          "asOfFiled": "2026-08-05"
+          "value": 15.631067961165046,
+          "asOfFiled": "2026-11-24"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 13.534617386777725,
-          "asOfFiled": "2026-08-05"
+          "value": 13.10262529832935,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 41.98113207547167,
-          "asOfFiled": "2026-08-05"
+          "value": 14.915254237288122,
+          "asOfFiled": "2026-11-24"
         },
         "opMargin": {
           "value": null,
           "reason": "no usable tag (tried: OperatingIncomeLoss)"
         },
         "netMargin": {
-          "value": 13.572689817539729,
-          "asOfFiled": "2026-08-05"
+          "value": 13.501339871144308,
+          "asOfFiled": "2026-11-24"
         },
         "grossMargin": {
           "value": null,
           "reason": "no usable tag (tried: GrossProfit)"
         },
         "fcf": {
-          "value": 1442.0,
-          "asOfFiled": "2026-08-05"
+          "value": 2380.0,
+          "asOfFiled": "2026-11-24"
         },
         "sharesYoYChange": {
-          "value": -3.5219806229563777,
-          "asOfFiled": "2026-08-05"
+          "value": -2.819769206527234,
+          "asOfFiled": "2026-11-24"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 16990000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 17539000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 2306000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 2368000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "operatingIncome": {
@@ -47131,49 +47255,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 11.47,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 11.91,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 1639000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 2612000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 197000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 232000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 94237000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 94430000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 12699000000,
-            "periodEnd": "2026-06-30",
-            "asOfFiled": "2026-08-05"
+            "value": 13128000000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-24"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 192361711,
-            "periodEnd": "2026-08-03",
-            "asOfFiled": "2026-08-05"
+            "value": 191128182,
+            "periodEnd": "2026-11-20",
+            "asOfFiled": "2026-11-24"
           }
         }
       }
@@ -47423,7 +47547,7 @@
     },
     "ROK": {
       "cik": 1024478,
-      "entityName": "Rockwell Automation, Inc",
+      "entityName": "ROCKWELL AUTOMATION, INC",
       "metrics": {
         "revGrowthTTM": {
           "value": 7.755933828818029,
@@ -48287,41 +48411,41 @@
         }
       }
     },
-    "SATS": {
-      "cik": 1920406,
-      "entityName": "STRIVE, INC.",
+    "ECHO": {
+      "cik": 1415404,
+      "entityName": "EchoStar Corporation",
       "metrics": {
         "revGrowthTTM": {
-          "value": 88.4915350960624,
-          "asOfFiled": "2026-11-06"
+          "value": -19.82506752641505,
+          "asOfFiled": "2026-11-03"
         },
         "epsGrowthTTM": {
           "value": null,
           "reason": "prior-year EPS TTM not positive"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 109.31677018633539,
-          "asOfFiled": "2026-11-06"
+          "value": -68.8010374466903,
+          "asOfFiled": "2026-11-03"
         },
         "epsGrowthQuarterlyYoY": {
           "value": null,
           "reason": "prior-year quarterly EPS TTM not positive"
         },
         "opMargin": {
-          "value": null,
-          "reason": "opMargin -3073.1 outside plausible range [-200, 100] \u2014 derivation artifact"
+          "value": 2.2503307642021495,
+          "asOfFiled": "2026-11-03"
         },
         "netMargin": {
-          "value": null,
-          "reason": "netMargin -4118.2 outside plausible range [-200, 100] \u2014 derivation artifact"
+          "value": 81.28813198810776,
+          "asOfFiled": "2026-11-03"
         },
         "grossMargin": {
           "value": null,
           "reason": "no usable tag (tried: GrossProfit)"
         },
         "fcf": {
-          "value": null,
-          "reason": "quarterly chain incomplete"
+          "value": -532.754,
+          "asOfFiled": "2026-11-03"
         },
         "sharesYoYChange": {
           "value": null,
@@ -48332,25 +48456,25 @@
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 9909000,
+            "value": 12167278000,
             "periodEnd": "2026-09-30",
-            "asOfFiled": "2026-11-06"
+            "asOfFiled": "2026-11-03"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": -408075000,
+            "value": 9890553000,
             "periodEnd": "2026-09-30",
-            "asOfFiled": "2026-11-06"
+            "asOfFiled": "2026-11-03"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": -304510000,
+            "value": 273804000,
             "periodEnd": "2026-09-30",
-            "asOfFiled": "2026-11-06"
+            "asOfFiled": "2026-11-03"
           }
         },
         "grossProfit": {
@@ -48363,40 +48487,41 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": -12.1,
+            "value": 27.42,
             "periodEnd": "2026-09-30",
-            "asOfFiled": "2026-11-06"
+            "asOfFiled": "2026-11-03"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": -74499000,
+            "value": -83955000,
             "periodEnd": "2026-09-30",
-            "asOfFiled": "2026-11-06"
+            "asOfFiled": "2026-11-03"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": null,
-            "reason": "quarterly chain incomplete"
+            "value": 448799000,
+            "periodEnd": "2026-09-30",
+            "asOfFiled": "2026-11-03"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 2684170000,
+            "value": 36311639000,
             "periodEnd": "2026-09-30",
-            "asOfFiled": "2026-11-06"
+            "asOfFiled": "2026-11-03"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 1435830000,
+            "value": 16946511000,
             "periodEnd": "2026-09-30",
-            "asOfFiled": "2026-11-06"
+            "asOfFiled": "2026-11-03"
           }
         },
         "sharesOutstanding": {
@@ -48900,124 +49025,124 @@
     },
     "SJM": {
       "cik": 91419,
-      "entityName": "J M SMUCKER Co",
+      "entityName": "The J. M. Smucker Company",
       "metrics": {
         "revGrowthTTM": {
-          "value": 5.079008067199897,
-          "asOfFiled": "2026-08-26"
+          "value": 3.8389641179957135,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthTTM": {
           "value": null,
           "reason": "prior-year EPS TTM not positive"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 5.015851985047082,
-          "asOfFiled": "2026-08-26"
+          "value": -2.0127891506802276,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": null,
-          "reason": "prior-year quarterly EPS TTM not positive"
+          "value": 2.6548672566371723,
+          "asOfFiled": "2026-11-24"
         },
         "opMargin": {
-          "value": 9.022704190282738,
-          "asOfFiled": "2026-08-26"
+          "value": 8.983534577387486,
+          "asOfFiled": "2026-11-24"
         },
         "netMargin": {
-          "value": 2.506306719522983,
-          "asOfFiled": "2026-08-26"
+          "value": 2.6004390779363336,
+          "asOfFiled": "2026-11-24"
         },
         "grossMargin": {
-          "value": 38.65281918553222,
-          "asOfFiled": "2026-08-26"
+          "value": 38.869374313940725,
+          "asOfFiled": "2026-11-24"
         },
         "fcf": {
-          "value": 1588.4,
-          "asOfFiled": "2026-08-26"
+          "value": 1512.0,
+          "asOfFiled": "2026-11-24"
         },
         "sharesYoYChange": {
-          "value": 0.12937413225981853,
-          "asOfFiled": "2026-08-26"
+          "value": 0.24089753150604576,
+          "asOfFiled": "2026-11-24"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
           "ttm": {
-            "value": 9156900000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-26"
+            "value": 9110000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 229500000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-26"
+            "value": 236900000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 826200000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-26"
+            "value": 818400000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 3539400000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-26"
+            "value": 3541000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 2.14,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-26"
+            "value": 2.2,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 1909900000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-26"
+            "value": 1857200000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 321500000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-26"
+            "value": 345200000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 16203200000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-26"
+            "value": 16326800000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 5750800000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-26"
+            "value": 5905400000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 106823183,
-            "periodEnd": "2026-08-19",
-            "asOfFiled": "2026-08-26"
+            "value": 106951351,
+            "periodEnd": "2026-11-17",
+            "asOfFiled": "2026-11-24"
           }
         }
       }
@@ -52587,68 +52712,68 @@
     },
     "TGT": {
       "cik": 27419,
-      "entityName": "Target Corporation",
+      "entityName": "TARGET CORPORATION",
       "metrics": {
         "revGrowthTTM": {
-          "value": 1.9547519878833741,
-          "asOfFiled": "2026-08-28"
+          "value": 4.047813610535722,
+          "asOfFiled": "2026-11-25"
         },
         "epsGrowthTTM": {
-          "value": 12.121212121212155,
-          "asOfFiled": "2026-08-28"
+          "value": 30.58252427184467,
+          "asOfFiled": "2026-11-25"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 5.267541945975962,
-          "asOfFiled": "2026-08-28"
+          "value": 7.111199050257233,
+          "asOfFiled": "2026-11-25"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 100.48780487804882,
-          "asOfFiled": "2026-08-28"
+          "value": 75.49668874172184,
+          "asOfFiled": "2026-11-25"
         },
         "opMargin": {
-          "value": 5.592126642217167,
-          "asOfFiled": "2026-08-28"
+          "value": 6.161531296232033,
+          "asOfFiled": "2026-11-25"
         },
         "netMargin": {
-          "value": 4.078733577828327,
-          "asOfFiled": "2026-08-28"
+          "value": 4.488502493105149,
+          "asOfFiled": "2026-11-25"
         },
         "grossMargin": {
-          "value": 19.26930040388097,
-          "asOfFiled": "2026-08-28"
+          "value": 18.953078482584793,
+          "asOfFiled": "2026-11-25"
         },
         "fcf": {
-          "value": 4456.0,
-          "asOfFiled": "2026-08-28"
+          "value": 4157.0,
+          "asOfFiled": "2026-11-25"
         },
         "sharesYoYChange": {
-          "value": -0.02253789437123288,
-          "asOfFiled": "2026-08-28"
+          "value": -0.014195691016027912,
+          "asOfFiled": "2026-11-25"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 107705000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 109502000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 4393000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 4915000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 6023000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 6747000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "grossProfit": {
@@ -52662,49 +52787,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 9.620000000000001,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 10.760000000000002,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 8723000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 8804000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 4267000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 4647000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 61235000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 64049000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 17843000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 18367000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-25"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 454296736,
-            "periodEnd": "2026-08-21",
-            "asOfFiled": "2026-08-28"
+            "value": 452742139,
+            "periodEnd": "2026-11-18",
+            "asOfFiled": "2026-11-25"
           }
         }
       }
@@ -52714,57 +52839,57 @@
       "entityName": "The TJX Companies, Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 7.661631419939585,
-          "asOfFiled": "2026-08-28"
+          "value": 7.153393580766032,
+          "asOfFiled": "2026-12-01"
         },
         "epsGrowthTTM": {
-          "value": 23.006833712984065,
-          "asOfFiled": "2026-08-28"
+          "value": 21.63355408388521,
+          "asOfFiled": "2026-12-01"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 5.409346573154639,
-          "asOfFiled": "2026-08-28"
+          "value": 5.523582721439446,
+          "asOfFiled": "2026-12-01"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 23.636363636363633,
-          "asOfFiled": "2026-08-28"
+          "value": 8.59375,
+          "asOfFiled": "2026-12-01"
         },
         "opMargin": {
-          "value": 7.637905488831518,
-          "asOfFiled": "2026-08-28"
+          "value": 7.536990094623247,
+          "asOfFiled": "2026-12-01"
         },
         "netMargin": {
-          "value": 9.728524926639192,
-          "asOfFiled": "2026-08-28"
+          "value": 9.759802525396372,
+          "asOfFiled": "2026-12-01"
         },
         "grossMargin": {
-          "value": 12.191759536904897,
-          "asOfFiled": "2026-08-28"
+          "value": 12.03067660368999,
+          "asOfFiled": "2026-12-01"
         },
         "fcf": {
-          "value": 5876.0,
-          "asOfFiled": "2026-08-28"
+          "value": 6009.0,
+          "asOfFiled": "2026-12-01"
         },
         "sharesYoYChange": {
-          "value": -1.1649058854316996,
-          "asOfFiled": "2026-08-28"
+          "value": -1.4700078978927333,
+          "asOfFiled": "2026-12-01"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerIncludingAssessedTax",
           "ttm": {
-            "value": 62363000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 63198000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-01"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 6067000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 6168000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-01"
           }
         },
         "operatingIncome": {
@@ -52786,49 +52911,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 5.400000000000001,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 5.51,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-01"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 8034000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 8199000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-01"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 2158000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 2190000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-01"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 37115000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 38059000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-01"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 10651000000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-28"
+            "value": 10733000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-01"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 1099974061,
-            "periodEnd": "2026-08-21",
-            "asOfFiled": "2026-08-28"
+            "value": 1094143141,
+            "periodEnd": "2026-11-20",
+            "asOfFiled": "2026-12-01"
           }
         }
       }
@@ -54189,7 +54314,7 @@
     },
     "TSN": {
       "cik": 100493,
-      "entityName": "TYSON FOODS, INC.",
+      "entityName": "Tyson Foods, Inc.",
       "metrics": {
         "revGrowthTTM": {
           "value": 3.6332910857625578,
@@ -55535,121 +55660,121 @@
       "entityName": "ULTA BEAUTY, INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 11.162691325408813,
-          "asOfFiled": "2026-08-27"
+          "value": 9.992490451155467,
+          "asOfFiled": "2026-12-03"
         },
         "epsGrowthTTM": {
-          "value": 5.33999231655784,
-          "asOfFiled": "2026-08-27"
+          "value": 8.259700345754894,
+          "asOfFiled": "2026-12-03"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 8.865330760356315,
-          "asOfFiled": "2026-08-27"
+          "value": 7.834098479750473,
+          "asOfFiled": "2026-12-03"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 13.321799307958472,
-          "asOfFiled": "2026-08-27"
+          "value": 14.785992217898848,
+          "asOfFiled": "2026-12-03"
         },
         "opMargin": {
-          "value": 12.460004490750928,
-          "asOfFiled": "2026-08-27"
+          "value": 12.523193417356469,
+          "asOfFiled": "2026-12-03"
         },
         "netMargin": {
-          "value": 9.339858841603927,
-          "asOfFiled": "2026-08-27"
+          "value": 9.339046598984202,
+          "asOfFiled": "2026-12-03"
         },
         "grossMargin": {
-          "value": 39.318237936780136,
-          "asOfFiled": "2026-08-27"
+          "value": 39.344435317396425,
+          "asOfFiled": "2026-12-03"
         },
         "fcf": {
-          "value": 1149.452,
-          "asOfFiled": "2026-08-27"
+          "value": 1264.981,
+          "asOfFiled": "2026-12-03"
         },
         "sharesYoYChange": {
-          "value": -4.640876281748374,
-          "asOfFiled": "2026-08-27"
+          "value": -5.355937035724945,
+          "asOfFiled": "2026-12-03"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 12955517000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 13179386000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 1210027000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 1230829000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 1614258000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 1650480000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 5093881000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 5185355000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 27.420000000000005,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 28.18,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 1567827000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 1690669000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 418375000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 425688000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 6963950000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 7494973000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 2643741000,
-            "periodEnd": "2026-08-01",
-            "asOfFiled": "2026-08-27"
+            "value": 2531389000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-12-03"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 42757471,
-            "periodEnd": "2026-08-24",
-            "asOfFiled": "2026-08-27"
+            "value": 41986162,
+            "periodEnd": "2026-11-30",
+            "asOfFiled": "2026-12-03"
           }
         }
       }
@@ -58112,39 +58237,39 @@
     },
     "WDAY": {
       "cik": 1327811,
-      "entityName": "Workday, Inc.",
+      "entityName": "WORKDAY, INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 13.349704208058943,
-          "asOfFiled": "2026-08-27"
+          "value": 12.967175820604492,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthTTM": {
-          "value": 129.7674418604651,
-          "asOfFiled": "2026-08-27"
+          "value": 109.28270042194094,
+          "asOfFiled": "2026-11-24"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 12.819420783645663,
-          "asOfFiled": "2026-08-27"
+          "value": 11.225328947368428,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 205.95238095238093,
-          "asOfFiled": "2026-08-27"
+          "value": 2.127659574468077,
+          "asOfFiled": "2026-11-24"
         },
         "opMargin": {
-          "value": 10.674544559330378,
-          "asOfFiled": "2026-08-27"
+          "value": 11.066359800537015,
+          "asOfFiled": "2026-11-24"
         },
         "netMargin": {
-          "value": 12.319054652880354,
-          "asOfFiled": "2026-08-27"
+          "value": 11.852704257767549,
+          "asOfFiled": "2026-11-24"
         },
         "grossMargin": {
           "value": null,
           "reason": "no usable tag (tried: GrossProfit)"
         },
         "fcf": {
-          "value": 2844.0,
-          "asOfFiled": "2026-08-27"
+          "value": 2985.0,
+          "asOfFiled": "2026-11-24"
         },
         "sharesYoYChange": {
           "value": 4.761904761904767,
@@ -58155,25 +58280,25 @@
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 10155000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 10428000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 1251000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 1236000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 1084000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 1154000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "grossProfit": {
@@ -58186,41 +58311,41 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 4.9399999999999995,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 4.96,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 3081000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 3228000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 237000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 243000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 15857000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 18129000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 6460000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-27"
+            "value": 6275000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-24"
           }
         },
         "sharesOutstanding": {
@@ -58972,65 +59097,65 @@
       "entityName": "Walmart Inc.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 6.158380617266324,
-          "asOfFiled": "2026-08-28"
+          "value": 5.990660838817674,
+          "asOfFiled": "2026-11-30"
         },
         "epsGrowthTTM": {
-          "value": 3.745318352059912,
-          "asOfFiled": "2026-08-28"
+          "value": -8.71080139372824,
+          "asOfFiled": "2026-11-30"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 5.938489983201989,
-          "asOfFiled": "2026-08-28"
+          "value": 5.202901457414089,
+          "asOfFiled": "2026-11-30"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": -9.090909090909083,
-          "asOfFiled": "2026-08-28"
+          "value": -19.480519480519487,
+          "asOfFiled": "2026-11-30"
         },
         "opMargin": {
-          "value": 4.38682322243966,
-          "asOfFiled": "2026-08-28"
+          "value": 4.47597154509185,
+          "asOfFiled": "2026-11-30"
         },
         "netMargin": {
-          "value": 3.0001087192868017,
-          "asOfFiled": "2026-08-28"
+          "value": 2.801742936931932,
+          "asOfFiled": "2026-11-30"
         },
         "grossMargin": {
           "value": null,
           "reason": "no usable tag (tried: GrossProfit)"
         },
         "fcf": {
-          "value": 13509.0,
-          "asOfFiled": "2026-08-28"
+          "value": 12913.0,
+          "asOfFiled": "2026-11-30"
         },
         "sharesYoYChange": {
-          "value": -0.49047549492170495,
-          "asOfFiled": "2026-08-28"
+          "value": -0.6486321583162202,
+          "asOfFiled": "2026-11-30"
         }
       },
       "raw": {
         "revenue": {
           "tag": "Revenues",
           "ttm": {
-            "value": 735840000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 745179000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-30"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 22076000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 20878000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-30"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 32280000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 33354000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-30"
           }
         },
         "grossProfit": {
@@ -59043,49 +59168,49 @@
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 2.7699999999999996,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 2.6199999999999997,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-30"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 42923000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 43549000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-30"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 29414000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 30636000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-30"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 293914000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 311615000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-30"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 98238000000,
-            "periodEnd": "2026-07-31",
-            "asOfFiled": "2026-08-28"
+            "value": 100223000000,
+            "periodEnd": "2026-10-31",
+            "asOfFiled": "2026-11-30"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 7933746241,
-            "periodEnd": "2026-08-26",
-            "asOfFiled": "2026-08-28"
+            "value": 7918469898,
+            "periodEnd": "2026-11-25",
+            "asOfFiled": "2026-11-30"
           }
         }
       }
@@ -59217,121 +59342,121 @@
       "entityName": "WILLIAMS-SONOMA, INC.",
       "metrics": {
         "revGrowthTTM": {
-          "value": 2.2401328061310677,
-          "asOfFiled": "2026-08-28"
+          "value": 2.5482105763403373,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthTTM": {
-          "value": 10.04514672686232,
-          "asOfFiled": "2026-08-28"
+          "value": 14.785553047404054,
+          "asOfFiled": "2026-11-24"
         },
         "revGrowthQuarterlyYoY": {
-          "value": 6.696411071669672,
-          "asOfFiled": "2026-08-28"
+          "value": 5.755268443935524,
+          "asOfFiled": "2026-11-24"
         },
         "epsGrowthQuarterlyYoY": {
-          "value": 41.99999999999999,
-          "asOfFiled": "2026-08-28"
+          "value": 21.42857142857142,
+          "asOfFiled": "2026-11-24"
         },
         "opMargin": {
-          "value": 19.205534532993486,
-          "asOfFiled": "2026-08-28"
+          "value": 19.661288686521516,
+          "asOfFiled": "2026-11-24"
         },
         "netMargin": {
-          "value": 14.72904463073549,
-          "asOfFiled": "2026-08-28"
+          "value": 15.04448687295534,
+          "asOfFiled": "2026-11-24"
         },
         "grossMargin": {
-          "value": 47.19449564755515,
-          "asOfFiled": "2026-08-28"
+          "value": 47.56260447842779,
+          "asOfFiled": "2026-11-24"
         },
         "fcf": {
-          "value": 1343.494,
-          "asOfFiled": "2026-08-28"
+          "value": 1311.447,
+          "asOfFiled": "2026-11-24"
         },
         "sharesYoYChange": {
-          "value": -3.2934962087672437,
-          "asOfFiled": "2026-08-28"
+          "value": -1.937922785532753,
+          "asOfFiled": "2026-11-24"
         }
       },
       "raw": {
         "revenue": {
           "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
           "ttm": {
-            "value": 8005156000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-28"
+            "value": 8113517000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-24"
           }
         },
         "netIncome": {
           "tag": "NetIncomeLoss",
           "ttm": {
-            "value": 1179083000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-28"
+            "value": 1220637000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-24"
           }
         },
         "operatingIncome": {
           "tag": "OperatingIncomeLoss",
           "ttm": {
-            "value": 1537433000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-28"
+            "value": 1595222000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-24"
           }
         },
         "grossProfit": {
           "tag": "GrossProfit",
           "ttm": {
-            "value": 3777993000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-28"
+            "value": 3859000000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-24"
           }
         },
         "epsDiluted": {
           "tag": "EarningsPerShareDiluted",
           "ttm": {
-            "value": 9.75,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-28"
+            "value": 10.169999999999998,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-24"
           }
         },
         "cfo": {
           "tag": "NetCashProvidedByUsedInOperatingActivities",
           "ttm": {
-            "value": 1609073000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-28"
+            "value": 1572398000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-24"
           }
         },
         "capex": {
           "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
           "ttm": {
-            "value": 265579000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-28"
+            "value": 260951000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-24"
           }
         },
         "assets": {
           "tag": "Assets",
           "latest": {
-            "value": 5506306000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-28"
+            "value": 5686748000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-24"
           }
         },
         "equity": {
           "tag": "StockholdersEquity",
           "latest": {
-            "value": 2140914000,
-            "periodEnd": "2026-08-02",
-            "asOfFiled": "2026-08-28"
+            "value": 2202154000,
+            "periodEnd": "2026-11-01",
+            "asOfFiled": "2026-11-24"
           }
         },
         "sharesOutstanding": {
           "tag": "EntityCommonStockSharesOutstanding",
           "latest": {
-            "value": 117779173,
-            "periodEnd": "2026-08-23",
-            "asOfFiled": "2026-08-28"
+            "value": 117067205,
+            "periodEnd": "2026-11-22",
+            "asOfFiled": "2026-11-24"
           }
         }
       }
@@ -60809,11 +60934,11 @@
     }
   },
   "coverage": {
-    "requested": 503,
-    "mapped": 495,
-    "fetched": 495,
-    "withTtm": 483,
-    "withVintages": 493,
-    "vintageRecords": 18053
+    "requested": 501,
+    "mapped": 496,
+    "fetched": 496,
+    "withTtm": 484,
+    "withVintages": 494,
+    "vintageRecords": 18150
   }
 }

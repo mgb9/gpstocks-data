@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-04",
+  "asOf": "2026-12-07",
   "snapshots": 56,
   "observations": 97,
   "startScoreMin": 80,
@@ -18,16 +18,16 @@
       "n": 59,
       "medianChange": -9,
       "meanChange": -9.8,
-      "retentionAbove80Pct": 22,
+      "retentionAbove80Pct": 20.3,
       "retentionAbove70Pct": 62.7,
       "droppedBelow50Pct": 3.4
     },
     "180": {
-      "n": 37,
+      "n": 39,
       "medianChange": -12,
-      "meanChange": -12.7,
-      "retentionAbove80Pct": 10.8,
-      "retentionAbove70Pct": 51.4,
+      "meanChange": -12.2,
+      "retentionAbove80Pct": 12.8,
+      "retentionAbove70Pct": 51.3,
       "droppedBelow50Pct": 0
     }
   },
@@ -66,11 +66,11 @@
       81
     ],
     "180": [
-      57.2,
-      62,
+      57.6,
+      62.5,
       70,
-      75,
-      79.8
+      76,
+      81
     ],
     "start": [
       80,
@@ -82,7 +82,7 @@
   },
   "buyNowN": 17,
   "verdict": "mixed",
-  "verdictReason": "51.4% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal.",
+  "verdictReason": "51.3% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal.",
   "multiThresholdStats": {
     "72": {
       "observations": 97,
@@ -100,16 +100,16 @@
           "n": 59,
           "medianChange": -9,
           "meanChange": -9.8,
-          "retentionAbove80Pct": 22,
+          "retentionAbove80Pct": 20.3,
           "retentionAbove70Pct": 62.7,
           "droppedBelow50Pct": 3.4
         },
         "180": {
-          "n": 37,
+          "n": 39,
           "medianChange": -12,
-          "meanChange": -12.7,
-          "retentionAbove80Pct": 10.8,
-          "retentionAbove70Pct": 51.4,
+          "meanChange": -12.2,
+          "retentionAbove80Pct": 12.8,
+          "retentionAbove70Pct": 51.3,
           "droppedBelow50Pct": 0
         }
       },
@@ -133,7 +133,7 @@
         }
       },
       "verdict": "mixed",
-      "verdictReason": "51.4% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
+      "verdictReason": "51.3% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
     },
     "77": {
       "observations": 97,
@@ -151,16 +151,16 @@
           "n": 59,
           "medianChange": -9,
           "meanChange": -9.8,
-          "retentionAbove80Pct": 22,
+          "retentionAbove80Pct": 20.3,
           "retentionAbove70Pct": 62.7,
           "droppedBelow50Pct": 3.4
         },
         "180": {
-          "n": 37,
+          "n": 39,
           "medianChange": -12,
-          "meanChange": -12.7,
-          "retentionAbove80Pct": 10.8,
-          "retentionAbove70Pct": 51.4,
+          "meanChange": -12.2,
+          "retentionAbove80Pct": 12.8,
+          "retentionAbove70Pct": 51.3,
           "droppedBelow50Pct": 0
         }
       },
@@ -184,7 +184,7 @@
         }
       },
       "verdict": "mixed",
-      "verdictReason": "51.4% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
+      "verdictReason": "51.3% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
     },
     "80": {
       "observations": 97,
@@ -202,16 +202,16 @@
           "n": 59,
           "medianChange": -9,
           "meanChange": -9.8,
-          "retentionAbove80Pct": 22,
+          "retentionAbove80Pct": 20.3,
           "retentionAbove70Pct": 62.7,
           "droppedBelow50Pct": 3.4
         },
         "180": {
-          "n": 37,
+          "n": 39,
           "medianChange": -12,
-          "meanChange": -12.7,
-          "retentionAbove80Pct": 10.8,
-          "retentionAbove70Pct": 51.4,
+          "meanChange": -12.2,
+          "retentionAbove80Pct": 12.8,
+          "retentionAbove70Pct": 51.3,
           "droppedBelow50Pct": 0
         }
       },
@@ -235,7 +235,7 @@
         }
       },
       "verdict": "mixed",
-      "verdictReason": "51.4% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
+      "verdictReason": "51.3% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
     }
   },
   "avoidStats": {
