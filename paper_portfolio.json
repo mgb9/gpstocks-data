@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-08",
+  "lastUpdated": "2026-12-09",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -13,7 +13,7 @@
     "regime": "Normal",
     "rulesVersion": "3.0"
   },
-  "cashBalance": 7193.19,
+  "cashBalance": 6232.07,
   "positions": [
     {
       "id": "0a945390",
@@ -99,6 +99,40 @@
       "positionPct": 5.0,
       "stopLossPrice": 109.864,
       "reviewDate": "2027-03-07"
+    },
+    {
+      "id": "acb085e6",
+      "ticker": "XOM",
+      "company": "ExxonMobil Holdings Corporation",
+      "sector": "Energy",
+      "homeIndex": "spy",
+      "entryDate": "2026-12-09",
+      "entryPrice": 162.74,
+      "scoreAtEntry": 83,
+      "labelAtEntry": "Buy Now",
+      "costBasis": 479.36,
+      "cashCommitted": 480.56,
+      "entryFee": 1.2,
+      "positionPct": 5.0,
+      "stopLossPrice": 130.192,
+      "reviewDate": "2027-03-09"
+    },
+    {
+      "id": "33f3e72b",
+      "ticker": "MDLZ",
+      "company": "Mondelez International, Inc.",
+      "sector": "Consumer Staples",
+      "homeIndex": "spy",
+      "entryDate": "2026-12-09",
+      "entryPrice": 67.01,
+      "scoreAtEntry": 76,
+      "labelAtEntry": "Buy Now",
+      "costBasis": 479.36,
+      "cashCommitted": 480.56,
+      "entryFee": 1.2,
+      "positionPct": 5.0,
+      "stopLossPrice": 53.608,
+      "reviewDate": "2027-03-09"
     }
   ],
   "trades": [
@@ -1910,18 +1944,29 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2026-12-09",
+      "nav": 9608.76,
+      "benchmarkPrice": 134.34,
+      "segmentNav": {
+        "spy": 2893.18,
+        "isf": 483.51,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -4.17,
+    "totalReturnPct": -3.91,
     "benchmarkReturnPct": null,
     "excessReturnPct": null,
-    "annualizedReturnPct": -6.68,
-    "sharpe": -2.856,
+    "annualizedReturnPct": -6.24,
+    "sharpe": -2.697,
     "maxDrawdownPct": -4.24,
     "tradeCount": 46,
     "winRatePct": 15.2,
     "avgHoldDays": 15.2,
-    "openPositions": 5
+    "openPositions": 7
   }
 }

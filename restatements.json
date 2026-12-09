@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-08",
+  "asOf": "2026-12-09",
   "window": {
     "from": "2025-10-20",
-    "to": "2026-12-08"
+    "to": "2026-12-09"
   },
-  "pairsCompared": 179,
-  "totalEvents": 4856,
+  "pairsCompared": 180,
+  "totalEvents": 4858,
   "events": [
     {
       "ticker": "STX",
@@ -4010,9 +4010,9 @@
   ],
   "summary": {
     "byField": {
-      "opMargin": 1029,
+      "opMargin": 1030,
       "piotroskiF": 992,
-      "fcf": 666,
+      "fcf": 667,
       "netDebtEbitda": 434,
       "revGrowthTTM": 249,
       "epsGrowthTTM": 229,
@@ -4051,6 +4051,6 @@
     },
     "newFilingUpdates": 9803,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 27.13
+    "eventsPerPairAvg": 26.99
   }
 }
