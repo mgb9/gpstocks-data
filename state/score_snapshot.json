@@ -15,6 +15,10 @@
     "score": 85.0,
     "label": "Avoid"
   },
+  "PFG": {
+    "score": 85.0,
+    "label": "Staged Buy"
+  },
   "PSX": {
     "score": 85.0,
     "label": "Avoid"
@@ -35,15 +39,7 @@
     "score": 83.0,
     "label": "Buy Now"
   },
-  "PFG": {
-    "score": 82.0,
-    "label": "Staged Buy"
-  },
   "AJB.L": {
-    "score": 81.0,
-    "label": "Avoid"
-  },
-  "EMG.L": {
     "score": 81.0,
     "label": "Avoid"
   },
@@ -83,6 +79,10 @@
     "score": 79.0,
     "label": "Avoid"
   },
+  "EMG.L": {
+    "score": 79.0,
+    "label": "Avoid"
+  },
   "FOX": {
     "score": 79.0,
     "label": "Staged Buy"
@@ -92,6 +92,10 @@
     "label": "Avoid"
   },
   "BGEO.L": {
+    "score": 78.0,
+    "label": "Avoid"
+  },
+  "BP.L": {
     "score": 78.0,
     "label": "Avoid"
   },
@@ -120,10 +124,6 @@
     "label": "Staged Buy"
   },
   "DIS": {
-    "score": 77.0,
-    "label": "Avoid"
-  },
-  "III.L": {
     "score": 77.0,
     "label": "Avoid"
   },
@@ -239,6 +239,10 @@
     "score": 73.0,
     "label": "Avoid"
   },
+  "TDY": {
+    "score": 73.0,
+    "label": "Buy Now"
+  },
   "APH": {
     "score": 72.0,
     "label": "Staged Buy"
@@ -285,11 +289,11 @@
   },
   "ROP": {
     "score": 72.0,
-    "label": "Staged Buy"
+    "label": "Avoid"
   },
-  "TDY": {
+  "SCT.L": {
     "score": 72.0,
-    "label": "Buy Now"
+    "label": "Avoid"
   },
   "TFW.L": {
     "score": 72.0,
@@ -298,10 +302,6 @@
   "VTRS": {
     "score": 72.0,
     "label": "Avoid"
-  },
-  "ZBRA": {
-    "score": 72.0,
-    "label": "Staged Buy"
   },
   "CNE.L": {
     "score": 71.0,
@@ -322,10 +322,6 @@
   "J": {
     "score": 71.0,
     "label": "Staged Buy"
-  },
-  "MO": {
-    "score": 71.0,
-    "label": "Avoid"
   },
   "MU": {
     "score": 71.0,
@@ -351,9 +347,17 @@
     "score": 71.0,
     "label": "Avoid"
   },
+  "UU.L": {
+    "score": 71.0,
+    "label": "Avoid"
+  },
   "WAB": {
     "score": 71.0,
     "label": "Avoid"
+  },
+  "ZBRA": {
+    "score": 71.0,
+    "label": "Staged Buy"
   },
   "AZN.L": {
     "score": 70.0,
@@ -472,6 +476,10 @@
     "label": "Avoid"
   },
   "LDOS": {
+    "score": 69.0,
+    "label": "Avoid"
+  },
+  "MO": {
     "score": 69.0,
     "label": "Avoid"
   },
@@ -599,10 +607,6 @@
     "score": 68.0,
     "label": "Avoid"
   },
-  "AAPL": {
-    "score": 67.0,
-    "label": "Staged Buy"
-  },
   "ABNB": {
     "score": 67.0,
     "label": "Avoid"
@@ -671,10 +675,6 @@
     "score": 67.0,
     "label": "Avoid"
   },
-  "SCT.L": {
-    "score": 67.0,
-    "label": "Avoid"
-  },
   "SJM": {
     "score": 67.0,
     "label": "Avoid"
@@ -698,6 +698,10 @@
   "AAL.L": {
     "score": 66.0,
     "label": "Avoid"
+  },
+  "AAPL": {
+    "score": 66.0,
+    "label": "Staged Buy"
   },
   "AMGN": {
     "score": 66.0,
@@ -891,7 +895,7 @@
     "score": 65.0,
     "label": "Avoid"
   },
-  "LNT": {
+  "MGAM.L": {
     "score": 65.0,
     "label": "Avoid"
   },
@@ -1167,6 +1171,10 @@
     "score": 63.0,
     "label": "Avoid"
   },
+  "LNT": {
+    "score": 63.0,
+    "label": "Avoid"
+  },
   "MCK": {
     "score": 63.0,
     "label": "Avoid"
@@ -1216,10 +1224,6 @@
     "label": "Avoid"
   },
   "WST": {
-    "score": 63.0,
-    "label": "Staged Buy"
-  },
-  "WTW": {
     "score": 63.0,
     "label": "Staged Buy"
   },
@@ -1355,10 +1359,6 @@
     "score": 62.0,
     "label": "Avoid"
   },
-  "UU.L": {
-    "score": 62.0,
-    "label": "Avoid"
-  },
   "VRSN": {
     "score": 62.0,
     "label": "Avoid"
@@ -1366,6 +1366,10 @@
   "VRT": {
     "score": 62.0,
     "label": "Watchlist"
+  },
+  "WTW": {
+    "score": 62.0,
+    "label": "Avoid"
   },
   "XYZ": {
     "score": 62.0,
@@ -1460,6 +1464,10 @@
     "label": "Avoid"
   },
   "SRE.L": {
+    "score": 61.0,
+    "label": "Avoid"
+  },
+  "STJ.L": {
     "score": 61.0,
     "label": "Avoid"
   },
@@ -1627,10 +1635,6 @@
     "score": 59.0,
     "label": "Avoid"
   },
-  "IBM": {
-    "score": 59.0,
-    "label": "Avoid"
-  },
   "JBL": {
     "score": 59.0,
     "label": "Avoid"
@@ -1703,10 +1707,6 @@
     "score": 59.0,
     "label": "Avoid"
   },
-  "ZTS": {
-    "score": 59.0,
-    "label": "Staged Buy"
-  },
   "AO.L": {
     "score": 58.0,
     "label": "Avoid"
@@ -1747,6 +1747,10 @@
     "score": 58.0,
     "label": "Avoid"
   },
+  "IBM": {
+    "score": 58.0,
+    "label": "Avoid"
+  },
   "IDXX": {
     "score": 58.0,
     "label": "Avoid"
@@ -1770,10 +1774,6 @@
   "LMP.L": {
     "score": 58.0,
     "label": "Avoid"
-  },
-  "PEP": {
-    "score": 58.0,
-    "label": "Watchlist"
   },
   "PTC": {
     "score": 58.0,
@@ -1891,6 +1891,10 @@
     "score": 57.0,
     "label": "Avoid"
   },
+  "PEP": {
+    "score": 57.0,
+    "label": "Watchlist"
+  },
   "PPH.L": {
     "score": 57.0,
     "label": "Avoid"
@@ -1987,6 +1991,10 @@
     "score": 56.0,
     "label": "Avoid"
   },
+  "III.L": {
+    "score": 56.0,
+    "label": "Avoid"
+  },
   "ITRK.L": {
     "score": 56.0,
     "label": "Avoid"
@@ -2003,9 +2011,17 @@
     "score": 56.0,
     "label": "Avoid"
   },
+  "ROST": {
+    "score": 56.0,
+    "label": "Watchlist"
+  },
   "SOLV": {
     "score": 56.0,
     "label": "Avoid"
+  },
+  "ZTS": {
+    "score": 56.0,
+    "label": "Staged Buy"
   },
   "AMT": {
     "score": 55.0,
@@ -2134,10 +2150,6 @@
   "PPL": {
     "score": 54.0,
     "label": "Avoid"
-  },
-  "ROST": {
-    "score": 54.0,
-    "label": "Watchlist"
   },
   "SBRY.L": {
     "score": 54.0,
@@ -2315,6 +2327,10 @@
     "score": 51.0,
     "label": "Avoid"
   },
+  "PLD": {
+    "score": 51.0,
+    "label": "Avoid"
+  },
   "PNR": {
     "score": 51.0,
     "label": "Avoid"
@@ -2431,10 +2447,6 @@
     "score": 49.0,
     "label": "Avoid"
   },
-  "PLD": {
-    "score": 49.0,
-    "label": "Avoid"
-  },
   "QCOM": {
     "score": 49.0,
     "label": "Avoid"
@@ -2464,10 +2476,6 @@
     "label": "Avoid"
   },
   "FISV": {
-    "score": 48.0,
-    "label": "Avoid"
-  },
-  "GS": {
     "score": 48.0,
     "label": "Avoid"
   },
@@ -2515,15 +2523,15 @@
     "score": 46.0,
     "label": "Avoid"
   },
+  "GS": {
+    "score": 46.0,
+    "label": "Avoid"
+  },
   "PNN.L": {
     "score": 46.0,
     "label": "Avoid"
   },
   "SYF": {
-    "score": 46.0,
-    "label": "Avoid"
-  },
-  "TAP": {
     "score": 46.0,
     "label": "Avoid"
   },
@@ -2547,10 +2555,6 @@
     "score": 45.0,
     "label": "Avoid"
   },
-  "MOS": {
-    "score": 45.0,
-    "label": "Avoid"
-  },
   "NKE": {
     "score": 45.0,
     "label": "Avoid"
@@ -2567,6 +2571,10 @@
     "score": 45.0,
     "label": "Avoid"
   },
+  "TAP": {
+    "score": 45.0,
+    "label": "Avoid"
+  },
   "WYNN": {
     "score": 45.0,
     "label": "Avoid"
@@ -2580,6 +2588,10 @@
     "label": "Avoid"
   },
   "HBAN": {
+    "score": 44.0,
+    "label": "Avoid"
+  },
+  "HOOD": {
     "score": 44.0,
     "label": "Avoid"
   },
@@ -2619,15 +2631,15 @@
     "score": 43.0,
     "label": "Avoid"
   },
-  "HOOD": {
-    "score": 43.0,
-    "label": "Avoid"
-  },
   "KKR": {
     "score": 43.0,
     "label": "Avoid"
   },
   "MGM": {
+    "score": 43.0,
+    "label": "Avoid"
+  },
+  "MOS": {
     "score": 43.0,
     "label": "Avoid"
   },
@@ -2651,15 +2663,15 @@
     "score": 42.0,
     "label": "Avoid"
   },
-  "HRL": {
-    "score": 42.0,
-    "label": "Avoid"
-  },
   "F": {
     "score": 41.0,
     "label": "Avoid"
   },
   "GIS": {
+    "score": 41.0,
+    "label": "Avoid"
+  },
+  "HRL": {
     "score": 41.0,
     "label": "Avoid"
   },

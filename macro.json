@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-10T00:54:35Z",
+  "asOf": "2026-12-10T06:15:10Z",
   "series": {
     "VIXCLS": {
       "name": "VIX",
@@ -8044,12 +8044,12 @@
     "FTSE": {
       "name": "FTSE 100",
       "source": "Yahoo Finance",
-      "latest": NaN,
+      "latest": 10978.2001953125,
       "latestDate": "2026-12-09",
-      "delta1mPct": NaN,
-      "delta1yPct": NaN,
-      "deltaYoYPct": NaN,
-      "deltaYoYAbs": NaN,
+      "delta1mPct": 1.8111991914281238,
+      "delta1yPct": 13.85812274748496,
+      "deltaYoYPct": 13.85812274748496,
+      "deltaYoYAbs": 1336.2001953125,
       "history": [
         {
           "date": "2026-03-26",
@@ -8769,19 +8769,19 @@
         },
         {
           "date": "2026-12-09",
-          "value": NaN
+          "value": 10978.2001953125
         }
       ]
     },
     "FTMC": {
       "name": "FTSE 250",
       "source": "Yahoo Finance",
-      "latest": NaN,
+      "latest": 24548.0,
       "latestDate": "2026-12-09",
-      "delta1mPct": NaN,
-      "delta1yPct": NaN,
-      "deltaYoYPct": NaN,
-      "deltaYoYAbs": NaN,
+      "delta1mPct": -0.640730405784329,
+      "delta1yPct": 12.04476878408916,
+      "deltaYoYPct": 12.04476878408916,
+      "deltaYoYAbs": 2638.900390625,
       "history": [
         {
           "date": "2026-03-26",
@@ -9501,7 +9501,7 @@
         },
         {
           "date": "2026-12-09",
-          "value": NaN
+          "value": 24548.0
         }
       ]
     }
