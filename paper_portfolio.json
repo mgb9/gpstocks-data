@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-09",
+  "lastUpdated": "2026-12-10",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -13,7 +13,7 @@
     "regime": "Normal",
     "rulesVersion": "3.0"
   },
-  "cashBalance": 6232.07,
+  "cashBalance": 6226.05,
   "positions": [
     {
       "id": "0a945390",
@@ -118,21 +118,21 @@
       "reviewDate": "2027-03-09"
     },
     {
-      "id": "33f3e72b",
-      "ticker": "MDLZ",
-      "company": "Mondelez International, Inc.",
-      "sector": "Consumer Staples",
+      "id": "c0069601",
+      "ticker": "EOG",
+      "company": "EOG Resources, Inc.",
+      "sector": "Energy",
       "homeIndex": "spy",
-      "entryDate": "2026-12-09",
-      "entryPrice": 67.01,
-      "scoreAtEntry": 76,
+      "entryDate": "2026-12-10",
+      "entryPrice": 150.11,
+      "scoreAtEntry": 86,
       "labelAtEntry": "Buy Now",
-      "costBasis": 479.36,
-      "cashCommitted": 480.56,
+      "costBasis": 479.34,
+      "cashCommitted": 480.54,
       "entryFee": 1.2,
       "positionPct": 5.0,
-      "stopLossPrice": 53.608,
-      "reviewDate": "2027-03-09"
+      "stopLossPrice": 120.088,
+      "reviewDate": "2027-03-10"
     }
   ],
   "trades": [
@@ -1101,6 +1101,27 @@
       "plPct": 1.86,
       "holdDays": 2,
       "positionPct": 5.0
+    },
+    {
+      "id": "33f3e72b",
+      "ticker": "MDLZ",
+      "company": "Mondelez International, Inc.",
+      "sector": "Consumer Staples",
+      "entryDate": "2026-12-09",
+      "entryPrice": 67.01,
+      "scoreAtEntry": 76,
+      "labelAtEntry": "Buy Now",
+      "exitDate": "2026-12-10",
+      "exitPrice": 66.5,
+      "exitReason": "label_changed_avoid",
+      "costBasis": 479.36,
+      "cashCommitted": 480.56,
+      "entryFee": 1.2,
+      "exitFee": 1.19,
+      "proceeds": 474.52,
+      "plPct": -1.26,
+      "holdDays": 1,
+      "positionPct": 5.0
     }
   ],
   "navHistory": [
@@ -1955,18 +1976,29 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2026-12-10",
+      "nav": 9609.58,
+      "benchmarkPrice": 134.1,
+      "segmentNav": {
+        "spy": 2901.67,
+        "isf": 481.86,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -3.91,
+    "totalReturnPct": -3.9,
     "benchmarkReturnPct": null,
     "excessReturnPct": null,
-    "annualizedReturnPct": -6.24,
-    "sharpe": -2.697,
+    "annualizedReturnPct": -6.2,
+    "sharpe": -2.684,
     "maxDrawdownPct": -4.24,
-    "tradeCount": 46,
-    "winRatePct": 15.2,
-    "avgHoldDays": 15.2,
+    "tradeCount": 47,
+    "winRatePct": 14.9,
+    "avgHoldDays": 14.9,
     "openPositions": 7
   }
 }

@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "methodology": "Historical cohorts are reconstructed with the CURRENT discovery rules (cap range $150M-$5B, fundamentals floor F>=4 / FCF>=0 / rev growth>=0, current component weights) applied to archived snapshots. This is in-sample-flavoured reconstruction, not a live track record: the rules were shaped with knowledge of the same period they are scored over. Entries marked live were logged forward at generation time with their entry prices and immutable membership (top 30 by score); only those accumulate a genuine record. Forward returns are price-only (no dividends), measured against the nearest snapshot >= 30/90 days out (within 10 days). Baseline is the same-window mean return of the full cap-range universe at each start date. Weekly cohorts overlap within the 30/90-day windows, so pooled observations are not independent.",
   "reconstructedFrom": "2025-10-20",
   "reconstructedTo": "2026-08-26",
@@ -2605,9 +2605,13 @@
         "mean": 4.5311658408918545,
         "median": 3.4604368382816997
       },
-      "fwd90": null,
+      "fwd90": {
+        "n": 29,
+        "mean": 7.030422879315208,
+        "median": 5.434782608695654
+      },
       "universeFwd30Mean": 2.6423703713001387,
-      "universeFwd90Mean": null,
+      "universeFwd90Mean": 5.2985805524949035,
       "startPrices": {
         "PAY.L": 5.97,
         "FDEV.L": 5.4,
@@ -5834,9 +5838,13 @@
         "DNLM.L"
       ],
       "live": true,
-      "fwd30": null,
+      "fwd30": {
+        "n": 30,
+        "mean": -1.2858668836335165,
+        "median": 0.3505920031055876
+      },
       "fwd90": null,
-      "universeFwd30Mean": null,
+      "universeFwd30Mean": -1.7276851076022117,
       "universeFwd90Mean": null,
       "startPrices": {
         "CNE.L": 4.2,
@@ -7090,15 +7098,88 @@
         "ITV.L": 0.63,
         "INCH.L": 6.81
       }
+    },
+    {
+      "date": "2026-12-10",
+      "n": 41,
+      "tickers": [
+        "CNE.L",
+        "JUP.L",
+        "HOC.L",
+        "POLR.L",
+        "PHP.L",
+        "SRE.L",
+        "ATG.L",
+        "HBR.L",
+        "TRST.L",
+        "AO.L",
+        "SCT.L",
+        "SAGA.L",
+        "BOY.L",
+        "BYIT.L",
+        "BWY.L",
+        "VCT.L",
+        "ESNT.L",
+        "CKN.L",
+        "SVS.L",
+        "ALFA.L",
+        "FGP.L",
+        "HFD.L",
+        "HILS.L",
+        "MONY.L",
+        "KIE.L",
+        "RNK.L",
+        "JDW.L",
+        "ITV.L",
+        "INCH.L",
+        "VSVS.L"
+      ],
+      "live": true,
+      "fwd30": null,
+      "fwd90": null,
+      "universeFwd30Mean": null,
+      "universeFwd90Mean": null,
+      "startPrices": {
+        "CNE.L": 4.41,
+        "JUP.L": 1.86,
+        "HOC.L": 4.44,
+        "POLR.L": 6.92,
+        "PHP.L": 0.97,
+        "SRE.L": 0.97,
+        "ATG.L": 4.49,
+        "HBR.L": 2.59,
+        "TRST.L": 2.72,
+        "AO.L": 0.72,
+        "SCT.L": 17.73,
+        "SAGA.L": 9.65,
+        "BOY.L": 9.23,
+        "BYIT.L": 4.39,
+        "BWY.L": 20.88,
+        "VCT.L": 10.3,
+        "ESNT.L": 1.07,
+        "CKN.L": 48.46,
+        "SVS.L": 10.9,
+        "ALFA.L": 1.7,
+        "FGP.L": 2.28,
+        "HFD.L": 2.57,
+        "HILS.L": 31.3,
+        "MONY.L": 2.35,
+        "KIE.L": 3.23,
+        "RNK.L": 0.79,
+        "JDW.L": 10.07,
+        "ITV.L": 0.64,
+        "INCH.L": 6.86,
+        "VSVS.L": 4.82
+      }
     }
   ],
   "pooled": {
-    "n": 2643,
-    "n30": 2643,
-    "n90": 1221,
-    "mean30": 1.4745763898974829,
-    "mean90": -0.08950474834407283,
-    "universeMean30": 1.0101600914992201,
-    "universeMean90": -0.8364415694163072
+    "n": 2673,
+    "n30": 2673,
+    "n90": 1250,
+    "mean30": 1.4435949839094808,
+    "mean90": 0.07567757261762247,
+    "universeMean30": 0.9794323114868583,
+    "universeMean90": -0.6941090561879671
   }
 }

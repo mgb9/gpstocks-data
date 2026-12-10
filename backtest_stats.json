@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-09",
+  "asOf": "2026-12-10",
   "horizonDays": 90,
   "regime": "Normal",
   "snapshots": 57,
@@ -8,9 +8,9 @@
   "unitOfObservation": "Label-transition, non-overlapping: one row per ticker per label-change; skip ticker until t + horizonDays after emitting. Weekly-sampled start dates.",
   "universeAttrition": {
     "droppedDelisted": 6,
-    "droppedImmature": 290,
+    "droppedImmature": 291,
     "recoveredFromIndex": 4,
-    "totalCandidates": 1074,
+    "totalCandidates": 1075,
     "window": {
       "from": "2025-10-20",
       "to": "2026-12-09"
@@ -298,12 +298,12 @@
         64.38356164383562
       ],
       "bootstrapSnapshots": 20,
-      "avgBenchmarkReturnPct": 2.1647789294994744,
-      "avgExcessReturnPct": -1.380862913375778,
+      "avgBenchmarkReturnPct": 2.1647790354910224,
+      "avgExcessReturnPct": -1.380863019367325,
       "hitRateVsBenchmarkPct": 44.96124031007752,
-      "avgExcessReturnTStat": -1.417083847031429,
+      "avgExcessReturnTStat": -1.4170839859968676,
       "avgExcessReturnTStatDates": 20,
-      "informationRatio": -0.09143681118458427
+      "informationRatio": -0.0914368178467573
     },
     "Staged Buy on Dip": {
       "n": 7,
@@ -449,12 +449,12 @@
         57.692307692307686
       ],
       "bootstrapSnapshots": 18,
-      "avgBenchmarkReturnPct": 2.7642888294890913,
-      "avgExcessReturnPct": -4.369767193128471,
+      "avgBenchmarkReturnPct": 2.764288359145048,
+      "avgExcessReturnPct": -4.369766722784428,
       "hitRateVsBenchmarkPct": 40,
-      "avgExcessReturnTStat": -2.0345712075934728,
+      "avgExcessReturnTStat": -2.034570916847753,
       "avgExcessReturnTStatDates": 18,
-      "informationRatio": -0.24474937538090338
+      "informationRatio": -0.2447493475727752
     },
     "Avoid": {
       "n": 516,
@@ -974,12 +974,12 @@
         59.30700511799787
       ],
       "bootstrapSnapshots": 12,
-      "avgBenchmarkReturnPct": 3.971009039878106,
-      "avgExcessReturnPct": -0.6196098355008793,
+      "avgBenchmarkReturnPct": 3.9710088436840185,
+      "avgExcessReturnPct": -0.6196096393067917,
       "hitRateVsBenchmarkPct": 44.18604651162791,
-      "avgExcessReturnTStat": -0.7397301115639145,
+      "avgExcessReturnTStat": -0.739730032266719,
       "avgExcessReturnTStatDates": 12,
-      "informationRatio": -0.030509576308084246
+      "informationRatio": -0.030509566530792103
     }
   },
   "inSampleCohorts": {
@@ -1022,12 +1022,12 @@
         65.00235849056602
       ],
       "bootstrapSnapshots": 18,
-      "avgBenchmarkReturnPct": 2.361267440987756,
-      "avgExcessReturnPct": -1.3762523030124028,
+      "avgBenchmarkReturnPct": 2.3612675503710334,
+      "avgExcessReturnPct": -1.3762524123956794,
       "hitRateVsBenchmarkPct": 44.800000000000004,
-      "avgExcessReturnTStat": -1.3676377985419261,
+      "avgExcessReturnTStat": -1.3676379394152802,
       "avgExcessReturnTStatDates": 18,
-      "informationRatio": -0.0904554727917032
+      "informationRatio": -0.09045547962236955
     },
     "Staged Buy on Dip": {
       "n": 7,
@@ -1067,12 +1067,12 @@
         50
       ],
       "bootstrapSnapshots": 16,
-      "avgBenchmarkReturnPct": 3.3661512101132556,
-      "avgExcessReturnPct": -5.475129615107833,
+      "avgBenchmarkReturnPct": 3.366150696519185,
+      "avgExcessReturnPct": -5.475129101513763,
       "hitRateVsBenchmarkPct": 35.63218390804598,
-      "avgExcessReturnTStat": -2.708868565722511,
+      "avgExcessReturnTStat": -2.708868228191849,
       "avgExcessReturnTStatDates": 16,
-      "informationRatio": -0.30693643548251165
+      "informationRatio": -0.30693640412558487
     },
     "Avoid": {
       "n": 515,
@@ -1090,12 +1090,12 @@
         59.22858656689973
       ],
       "bootstrapSnapshots": 11,
-      "avgBenchmarkReturnPct": 3.984928275053921,
-      "avgExcessReturnPct": -0.6657191699694743,
+      "avgBenchmarkReturnPct": 3.9849280784788745,
+      "avgExcessReturnPct": -0.6657189733944273,
       "hitRateVsBenchmarkPct": 44.07766990291262,
-      "avgExcessReturnTStat": -0.7484837074284793,
+      "avgExcessReturnTStat": -0.7484836321174537,
       "avgExcessReturnTStatDates": 11,
-      "informationRatio": -0.032791798614174666
+      "informationRatio": -0.03279178880485336
     }
   },
   "outOfSampleCohorts": {
@@ -1206,12 +1206,12 @@
         62.71321673278038
       ],
       "bootstrapSnapshots": 20,
-      "avgBenchmarkReturnPct": 2.1647789294994744,
-      "avgExcessReturnPct": -1.7153590374067849,
+      "avgBenchmarkReturnPct": 2.1647790354910224,
+      "avgExcessReturnPct": -1.715359143398332,
       "hitRateVsBenchmarkPct": 44.96124031007752,
-      "avgExcessReturnTStat": -1.719635687420281,
+      "avgExcessReturnTStat": -1.719635823510752,
       "avgExcessReturnTStatDates": 20,
-      "informationRatio": -0.11326883363793191
+      "informationRatio": -0.11326884021213282
     },
     "Staged Buy on Dip": {
       "n": 7,
@@ -1251,12 +1251,12 @@
         56.36363636363636
       ],
       "bootstrapSnapshots": 18,
-      "avgBenchmarkReturnPct": 2.7642888294890913,
-      "avgExcessReturnPct": -4.618188245760048,
+      "avgBenchmarkReturnPct": 2.764288359145048,
+      "avgExcessReturnPct": -4.618187775416004,
       "hitRateVsBenchmarkPct": 40,
-      "avgExcessReturnTStat": -2.1522045876776854,
+      "avgExcessReturnTStat": -2.15220429216009,
       "avgExcessReturnTStatDates": 18,
-      "informationRatio": -0.2588537763583233
+      "informationRatio": -0.25885374840609016
     },
     "Avoid": {
       "n": 516,
@@ -1274,12 +1274,12 @@
         58.353317881987756
       ],
       "bootstrapSnapshots": 12,
-      "avgBenchmarkReturnPct": 3.971009039878106,
-      "avgExcessReturnPct": -0.8980982075939024,
+      "avgBenchmarkReturnPct": 3.9710088436840185,
+      "avgExcessReturnPct": -0.8980980113998145,
       "hitRateVsBenchmarkPct": 44.18604651162791,
-      "avgExcessReturnTStat": -1.0607131425586163,
+      "avgExcessReturnTStat": -1.0607131318058596,
       "avgExcessReturnTStatDates": 12,
-      "informationRatio": -0.044252142146471565
+      "informationRatio": -0.044252132330363445
     }
   },
   "inSampleCohortsNet": {
@@ -1322,12 +1322,12 @@
         63.532085561497304
       ],
       "bootstrapSnapshots": 18,
-      "avgBenchmarkReturnPct": 2.361267440987756,
-      "avgExcessReturnPct": -1.7166523030124021,
+      "avgBenchmarkReturnPct": 2.3612675503710334,
+      "avgExcessReturnPct": -1.7166524123956788,
       "hitRateVsBenchmarkPct": 44.800000000000004,
-      "avgExcessReturnTStat": -1.6710139136104292,
+      "avgExcessReturnTStat": -1.6710140523697887,
       "avgExcessReturnTStatDates": 18,
-      "informationRatio": -0.11250784992695809
+      "informationRatio": -0.11250785666698497
     },
     "Staged Buy on Dip": {
       "n": 7,
@@ -1367,12 +1367,12 @@
         49.153237010280634
       ],
       "bootstrapSnapshots": 16,
-      "avgBenchmarkReturnPct": 3.3661512101132556,
-      "avgExcessReturnPct": -5.722830764533118,
+      "avgBenchmarkReturnPct": 3.366150696519185,
+      "avgExcessReturnPct": -5.722830250939047,
       "hitRateVsBenchmarkPct": 35.63218390804598,
-      "avgExcessReturnTStat": -2.832708945738097,
+      "avgExcessReturnTStat": -2.832708603619864,
       "avgExcessReturnTStatDates": 16,
-      "informationRatio": -0.3208949749003394
+      "informationRatio": -0.32089494336785174
     },
     "Avoid": {
       "n": 515,
@@ -1390,12 +1390,12 @@
         58.25480551306022
       ],
       "bootstrapSnapshots": 11,
-      "avgBenchmarkReturnPct": 3.984928275053921,
-      "avgExcessReturnPct": -0.944457034047144,
+      "avgBenchmarkReturnPct": 3.9849280784788745,
+      "avgExcessReturnPct": -0.9444568374720966,
       "hitRateVsBenchmarkPct": 44.07766990291262,
-      "avgExcessReturnTStat": -1.0508733409264768,
+      "avgExcessReturnTStat": -1.0508733257450025,
       "avgExcessReturnTStatDates": 11,
-      "informationRatio": -0.04655389789778368
+      "informationRatio": -0.046553888050053754
     }
   },
   "outOfSampleCohortsNet": {
@@ -1504,12 +1504,12 @@
           65.57621727428429
         ],
         "bootstrapSnapshots": 16,
-        "avgBenchmarkReturnPct": 2.080415298866031,
-        "avgExcessReturnPct": -1.5455506237762884,
+        "avgBenchmarkReturnPct": 2.0804150794506793,
+        "avgExcessReturnPct": -1.5455504043609358,
         "hitRateVsBenchmarkPct": 45.54455445544555,
-        "avgExcessReturnTStat": -0.7465613151563294,
+        "avgExcessReturnTStat": -0.7465612295596196,
         "avgExcessReturnTStatDates": 16,
-        "informationRatio": -0.10802551523800466
+        "informationRatio": -0.10802549935496028
       },
       "Staged Buy on Dip": {
         "n": 5,
@@ -1549,12 +1549,12 @@
           56.666666666666664
         ],
         "bootstrapSnapshots": 14,
-        "avgBenchmarkReturnPct": 3.1445704869127007,
-        "avgExcessReturnPct": -3.6786316327029813,
+        "avgBenchmarkReturnPct": 3.144570217264879,
+        "avgExcessReturnPct": -3.6786313630551595,
         "hitRateVsBenchmarkPct": 38.88888888888889,
-        "avgExcessReturnTStat": -1.445553984679794,
+        "avgExcessReturnTStat": -1.4455539558331674,
         "avgExcessReturnTStatDates": 14,
-        "informationRatio": -0.22594705205582413
+        "informationRatio": -0.22594703559948365
       },
       "Avoid": {
         "n": 547,
@@ -1572,12 +1572,12 @@
           58.37654390267938
         ],
         "bootstrapSnapshots": 14,
-        "avgBenchmarkReturnPct": 3.9238900687247,
-        "avgExcessReturnPct": -0.4165476744554321,
+        "avgBenchmarkReturnPct": 3.923889957713173,
+        "avgExcessReturnPct": -0.4165475634439042,
         "hitRateVsBenchmarkPct": 44.05850091407678,
-        "avgExcessReturnTStat": -0.995110680732982,
+        "avgExcessReturnTStat": -0.9951107309275591,
         "avgExcessReturnTStatDates": 14,
-        "informationRatio": -0.02070839836387523
+        "informationRatio": -0.020708392747087773
       }
     },
     "cohortsNet": {
@@ -1620,12 +1620,12 @@
           65.57621727428429
         ],
         "bootstrapSnapshots": 16,
-        "avgBenchmarkReturnPct": 2.080415298866031,
-        "avgExcessReturnPct": -1.8891149802119311,
+        "avgBenchmarkReturnPct": 2.0804150794506793,
+        "avgExcessReturnPct": -1.8891147607965786,
         "hitRateVsBenchmarkPct": 45.54455445544555,
-        "avgExcessReturnTStat": -0.8972950569067667,
+        "avgExcessReturnTStat": -0.8972949767217172,
         "avgExcessReturnTStatDates": 16,
-        "informationRatio": -0.13124334512910796
+        "informationRatio": -0.13124332932099494
       },
       "Staged Buy on Dip": {
         "n": 5,
@@ -1665,12 +1665,12 @@
           56.666666666666664
         ],
         "bootstrapSnapshots": 14,
-        "avgBenchmarkReturnPct": 3.1445704869127007,
-        "avgExcessReturnPct": -3.907335336406687,
+        "avgBenchmarkReturnPct": 3.144570217264879,
+        "avgExcessReturnPct": -3.9073350667588653,
         "hitRateVsBenchmarkPct": 38.88888888888889,
-        "avgExcessReturnTStat": -1.5443269483059503,
+        "avgExcessReturnTStat": -1.5443269245821798,
         "avgExcessReturnTStatDates": 14,
-        "informationRatio": -0.2398047856536065
+        "informationRatio": -0.23980476919713237
       },
       "Avoid": {
         "n": 547,
@@ -1688,12 +1688,12 @@
           57.424740137565166
         ],
         "bootstrapSnapshots": 14,
-        "avgBenchmarkReturnPct": 3.9238900687247,
-        "avgExcessReturnPct": -0.6986317695194171,
+        "avgBenchmarkReturnPct": 3.923889957713173,
+        "avgExcessReturnPct": -0.6986316585078892,
         "hitRateVsBenchmarkPct": 44.05850091407678,
-        "avgExcessReturnTStat": -1.6249882689650323,
+        "avgExcessReturnTStat": -1.6249885103718378,
         "avgExcessReturnTStatDates": 14,
-        "informationRatio": -0.03475632601553219
+        "informationRatio": -0.034756320343025345
       }
     },
     "inSampleCohorts": {
@@ -1736,12 +1736,12 @@
           68.42105263157895
         ],
         "bootstrapSnapshots": 14,
-        "avgBenchmarkReturnPct": 2.3877217758247222,
-        "avgExcessReturnPct": -1.4055463163952895,
+        "avgBenchmarkReturnPct": 2.387721544981487,
+        "avgExcessReturnPct": -1.4055460855520538,
         "hitRateVsBenchmarkPct": 45.83333333333333,
-        "avgExcessReturnTStat": -0.6174231844114549,
+        "avgExcessReturnTStat": -0.6174230968000951,
         "avgExcessReturnTStatDates": 14,
-        "informationRatio": -0.09736555464618878
+        "informationRatio": -0.09736553816050555
       },
       "Staged Buy on Dip": {
         "n": 5,
@@ -1781,12 +1781,12 @@
           53.84615384615385
         ],
         "bootstrapSnapshots": 12,
-        "avgBenchmarkReturnPct": 4.034577679590456,
-        "avgExcessReturnPct": -4.64480383801091,
+        "avgBenchmarkReturnPct": 4.034577376236657,
+        "avgExcessReturnPct": -4.64480353465711,
         "hitRateVsBenchmarkPct": 35.41666666666667,
-        "avgExcessReturnTStat": -2.0522571789161277,
+        "avgExcessReturnTStat": -2.0522569650189375,
         "avgExcessReturnTStatDates": 12,
-        "informationRatio": -0.27778552070045887
+        "informationRatio": -0.27778550239989125
       },
       "Avoid": {
         "n": 547,
@@ -1804,12 +1804,12 @@
           58.37654390267938
         ],
         "bootstrapSnapshots": 14,
-        "avgBenchmarkReturnPct": 3.9238900687247,
-        "avgExcessReturnPct": -0.4165476744554321,
+        "avgBenchmarkReturnPct": 3.923889957713173,
+        "avgExcessReturnPct": -0.4165475634439042,
         "hitRateVsBenchmarkPct": 44.05850091407678,
-        "avgExcessReturnTStat": -0.995110680732982,
+        "avgExcessReturnTStat": -0.9951107309275591,
         "avgExcessReturnTStatDates": 14,
-        "informationRatio": -0.02070839836387523
+        "informationRatio": -0.020708392747087773
       }
     },
     "inSampleCohortsNet": {
@@ -1852,12 +1852,12 @@
           68.42105263157895
         ],
         "bootstrapSnapshots": 14,
-        "avgBenchmarkReturnPct": 2.3877217758247222,
-        "avgExcessReturnPct": -1.7591921497286223,
+        "avgBenchmarkReturnPct": 2.387721544981487,
+        "avgExcessReturnPct": -1.7591919188853868,
         "hitRateVsBenchmarkPct": 45.83333333333333,
-        "avgExcessReturnTStat": -0.7624717524377813,
+        "avgExcessReturnTStat": -0.7624716691813722,
         "avgExcessReturnTStatDates": 14,
-        "informationRatio": -0.12108866323659319
+        "informationRatio": -0.12108864682636139
       },
       "Staged Buy on Dip": {
         "n": 5,
@@ -1897,12 +1897,12 @@
           53.84615384615385
         ],
         "bootstrapSnapshots": 12,
-        "avgBenchmarkReturnPct": 4.034577679590456,
-        "avgExcessReturnPct": -4.883345504677579,
+        "avgBenchmarkReturnPct": 4.034577376236657,
+        "avgExcessReturnPct": -4.883345201323779,
         "hitRateVsBenchmarkPct": 35.41666666666667,
-        "avgExcessReturnTStat": -2.175667138630292,
+        "avgExcessReturnTStat": -2.175666917734814,
         "avgExcessReturnTStatDates": 12,
-        "informationRatio": -0.291896560324856
+        "informationRatio": -0.29189654199745024
       },
       "Avoid": {
         "n": 547,
@@ -1920,12 +1920,12 @@
           57.424740137565166
         ],
         "bootstrapSnapshots": 14,
-        "avgBenchmarkReturnPct": 3.9238900687247,
-        "avgExcessReturnPct": -0.6986317695194171,
+        "avgBenchmarkReturnPct": 3.923889957713173,
+        "avgExcessReturnPct": -0.6986316585078892,
         "hitRateVsBenchmarkPct": 44.05850091407678,
-        "avgExcessReturnTStat": -1.6249882689650323,
+        "avgExcessReturnTStat": -1.6249885103718378,
         "avgExcessReturnTStatDates": 14,
-        "informationRatio": -0.03475632601553219
+        "informationRatio": -0.034756320343025345
       }
     },
     "outOfSampleCohorts": {
@@ -2037,15 +2037,15 @@
     "milestones": [
       {
         "n": 10,
-        "date": "2027-06-12"
+        "date": "2027-06-13"
       },
       {
         "n": 20,
-        "date": "2027-09-24"
+        "date": "2027-09-25"
       },
       {
         "n": 50,
-        "date": "2028-08-03"
+        "date": "2028-08-04"
       }
     ],
     "killTestDate": "2028-09-02",
@@ -3179,77 +3179,77 @@
       "n": 314,
       "avgReturnPct": 3.586498027512393,
       "winRatePct": 56.05095541401274,
-      "avgExcessReturnPct": 0.5524624627461588,
+      "avgExcessReturnPct": 0.5524628117026759,
       "bombRatePct": 6.050955414012739,
-      "infoRatio": 0.028992222715682487,
-      "ci95Low": -1.5739945981313344,
-      "ci95High": 2.6789195236236507
+      "infoRatio": 0.028992240944253976,
+      "ci95Low": -1.5739942629624464,
+      "ci95High": 2.6789198863677965
     },
     {
       "threshold": 68,
       "n": 213,
       "avgReturnPct": 3.537529439414809,
       "winRatePct": 55.39906103286385,
-      "avgExcessReturnPct": 0.5193312892357592,
+      "avgExcessReturnPct": 0.519331703564018,
       "bombRatePct": 5.164319248826291,
-      "infoRatio": 0.02592413739552461,
-      "ci95Low": -2.214576404715427,
-      "ci95High": 3.2532389831869417
+      "infoRatio": 0.02592415791245468,
+      "ci95Low": -2.2145760045503433,
+      "ci95High": 3.2532394116783747
     },
     {
       "threshold": 70,
       "n": 154,
       "avgReturnPct": 3.693204915127131,
       "winRatePct": 57.14285714285714,
-      "avgExcessReturnPct": 0.751699240207968,
+      "avgExcessReturnPct": 0.7516996716649917,
       "bombRatePct": 5.194805194805195,
-      "infoRatio": 0.045417780104583264,
-      "ci95Low": -1.9573451807711,
-      "ci95High": 3.460743661187031
+      "infoRatio": 0.045417805925539484,
+      "ci95Low": -1.9573447554592267,
+      "ci95High": 3.4607440987892053
     },
     {
       "threshold": 72,
       "n": 107,
       "avgReturnPct": 2.580923221154609,
       "winRatePct": 59.813084112149525,
-      "avgExcessReturnPct": -0.04817552376448117,
+      "avgExcessReturnPct": -0.048175208502091754,
       "bombRatePct": 6.5420560747663545,
-      "infoRatio": -0.0032604609953934063,
-      "ci95Low": -2.8829226029105013,
-      "ci95High": 2.786571555381537
+      "infoRatio": -0.003260439627837238,
+      "ci95Low": -2.882922308645404,
+      "ci95High": 2.786571891641219
     },
     {
       "threshold": 74,
       "n": 73,
       "avgReturnPct": 0.6478508332930869,
       "winRatePct": 56.16438356164384,
-      "avgExcessReturnPct": -1.3863625572880447,
+      "avgExcessReturnPct": -1.3863620951911182,
       "bombRatePct": 9.58904109589041,
-      "infoRatio": -0.08719796926231951,
-      "ci95Low": -5.1544620385767175,
-      "ci95High": 2.3817369240006276
+      "infoRatio": -0.08719793892804378,
+      "ci95Low": -5.154461632553865,
+      "ci95High": 2.381737442171628
     },
     {
       "threshold": 76,
       "n": 49,
       "avgReturnPct": -3.1787255508474748,
       "winRatePct": 48.97959183673469,
-      "avgExcessReturnPct": -4.530441427420549,
+      "avgExcessReturnPct": -4.5304409823687655,
       "bombRatePct": 14.285714285714285,
-      "infoRatio": -0.3432130139875988,
-      "ci95Low": -8.49582421831559,
-      "ci95High": -0.5650586365255075
+      "infoRatio": -0.343212978252959,
+      "ci95Low": -8.495823798949672,
+      "ci95High": -0.5650581657878577
     },
     {
       "threshold": 78,
       "n": 34,
       "avgReturnPct": -2.838388866059856,
       "winRatePct": 50,
-      "avgExcessReturnPct": -4.406127155637504,
+      "avgExcessReturnPct": -4.4061268349384255,
       "bombRatePct": 17.647058823529413,
-      "infoRatio": -0.30769970607831265,
-      "ci95Low": -9.706584832563147,
-      "ci95High": 0.8943305212881363
+      "infoRatio": -0.30769968003030473,
+      "ci95Low": -9.706584571198363,
+      "ci95High": 0.8943309013215108
     },
     {
       "threshold": 80,
