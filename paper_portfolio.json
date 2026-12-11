@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-10",
+  "lastUpdated": "2026-12-11",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -13,25 +13,8 @@
     "regime": "Normal",
     "rulesVersion": "3.0"
   },
-  "cashBalance": 6226.05,
+  "cashBalance": 6657.4,
   "positions": [
-    {
-      "id": "0a945390",
-      "ticker": "PFG",
-      "company": "Principal Financial Group Inc",
-      "sector": "Financials",
-      "homeIndex": "spy",
-      "entryDate": "2026-10-27",
-      "entryPrice": 110.13,
-      "scoreAtEntry": 81,
-      "labelAtEntry": "Buy Now",
-      "costBasis": 485.41,
-      "cashCommitted": 486.63,
-      "entryFee": 1.22,
-      "positionPct": 5.0,
-      "stopLossPrice": 88.104,
-      "reviewDate": "2027-01-27"
-    },
     {
       "id": "ad0eb0ba",
       "ticker": "HAS",
@@ -1122,6 +1105,27 @@
       "plPct": -1.26,
       "holdDays": 1,
       "positionPct": 5.0
+    },
+    {
+      "id": "0a945390",
+      "ticker": "PFG",
+      "company": "Principal Financial Group Inc",
+      "sector": "Financials",
+      "entryDate": "2026-10-27",
+      "entryPrice": 110.13,
+      "scoreAtEntry": 81,
+      "labelAtEntry": "Buy Now",
+      "exitDate": "2026-12-11",
+      "exitPrice": 98.11,
+      "exitReason": "label_changed_avoid",
+      "costBasis": 485.41,
+      "cashCommitted": 486.63,
+      "entryFee": 1.22,
+      "exitFee": 1.08,
+      "proceeds": 431.35,
+      "plPct": -11.36,
+      "holdDays": 45,
+      "positionPct": 5.0
     }
   ],
   "navHistory": [
@@ -1987,18 +1991,29 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2026-12-11",
+      "nav": 9535.9,
+      "benchmarkPrice": 134.68,
+      "segmentNav": {
+        "spy": 2393.59,
+        "isf": 484.91,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -3.9,
+    "totalReturnPct": -4.64,
     "benchmarkReturnPct": null,
     "excessReturnPct": null,
-    "annualizedReturnPct": -6.2,
-    "sharpe": -2.684,
-    "maxDrawdownPct": -4.24,
-    "tradeCount": 47,
-    "winRatePct": 14.9,
-    "avgHoldDays": 14.9,
-    "openPositions": 7
+    "annualizedReturnPct": -7.33,
+    "sharpe": -3.001,
+    "maxDrawdownPct": -4.65,
+    "tradeCount": 48,
+    "winRatePct": 14.6,
+    "avgHoldDays": 15.6,
+    "openPositions": 6
   }
 }

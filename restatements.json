@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "window": {
     "from": "2025-10-20",
-    "to": "2026-12-10"
+    "to": "2026-12-11"
   },
-  "pairsCompared": 181,
-  "totalEvents": 4862,
+  "pairsCompared": 182,
+  "totalEvents": 4868,
   "events": [
     {
       "ticker": "STX",
@@ -4010,22 +4010,22 @@
   ],
   "summary": {
     "byField": {
-      "opMargin": 1031,
+      "opMargin": 1032,
       "piotroskiF": 992,
-      "fcf": 668,
+      "fcf": 670,
       "netDebtEbitda": 434,
       "revGrowthTTM": 249,
       "epsGrowthTTM": 229,
-      "gpa": 182,
+      "gpa": 183,
       "currentRatio": 169,
       "interestCover": 168,
-      "grossMargin": 152,
+      "grossMargin": 153,
       "sharesYoYChange": 121,
       "revTrend3y": 119,
       "netMargin": 106,
       "marginTrend3y": 101,
       "roic": 94,
-      "marketCap": 47
+      "marketCap": 48
     },
     "byTicker": {
       "BTRW.L": 61,
@@ -4033,10 +4033,10 @@
       "V": 29,
       "FDEV.L": 28,
       "PAY.L": 27,
+      "WAT": 25,
       "INTC": 24,
       "FCX": 24,
       "PRU": 24,
-      "WAT": 24,
       "LVS": 23,
       "MDLZ": 22,
       "PKG": 21,
@@ -4049,8 +4049,8 @@
       "VRSN": 20,
       "PFG": 19
     },
-    "newFilingUpdates": 9830,
+    "newFilingUpdates": 9875,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 26.86
+    "eventsPerPairAvg": 26.75
   }
 }
