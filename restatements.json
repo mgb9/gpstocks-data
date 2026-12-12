@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-11",
+  "asOf": "2026-12-12",
   "window": {
     "from": "2025-10-20",
-    "to": "2026-12-11"
+    "to": "2026-12-12"
   },
-  "pairsCompared": 182,
-  "totalEvents": 4868,
+  "pairsCompared": 183,
+  "totalEvents": 4871,
   "events": [
     {
       "ticker": "STX",
@@ -470,6 +470,14 @@
       "prev": -5.1,
       "curr": -67.2,
       "relChangePct": -1217.65
+    },
+    {
+      "ticker": "DELL",
+      "date": "2026-12-12",
+      "field": "fcf",
+      "prev": -462,
+      "curr": 5141,
+      "relChangePct": 1212.77
     },
     {
       "ticker": "TFW.L",
@@ -3998,21 +4006,13 @@
       "prev": 23.1,
       "curr": 57.4,
       "relChangePct": 148.48
-    },
-    {
-      "ticker": "SFR.L",
-      "date": "2026-06-26",
-      "field": "fcf",
-      "prev": 13,
-      "curr": 32,
-      "relChangePct": 146.15
     }
   ],
   "summary": {
     "byField": {
       "opMargin": 1032,
       "piotroskiF": 992,
-      "fcf": 670,
+      "fcf": 673,
       "netDebtEbitda": 434,
       "revGrowthTTM": 249,
       "epsGrowthTTM": 229,
@@ -4049,8 +4049,8 @@
       "VRSN": 20,
       "PFG": 19
     },
-    "newFilingUpdates": 9875,
+    "newFilingUpdates": 9881,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 26.75
+    "eventsPerPairAvg": 26.62
   }
 }
