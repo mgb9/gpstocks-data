@@ -8,20 +8,20 @@
   "unitOfObservation": "Label-transition, non-overlapping: one row per ticker per label-change; skip ticker until t + horizonDays after emitting. Weekly-sampled start dates.",
   "universeAttrition": {
     "droppedDelisted": 6,
-    "droppedImmature": 319,
+    "droppedImmature": 318,
     "recoveredFromIndex": 4,
-    "totalCandidates": 1110,
+    "totalCandidates": 1109,
     "window": {
       "from": "2025-10-20",
       "to": "2026-12-16"
     }
   },
   "pitCoverage": {
-    "substituted": 17341,
-    "missing": 7560,
-    "fraction": 0.6963977350307217,
+    "substituted": 17340,
+    "missing": 7521,
+    "fraction": 0.6974779775552069,
     "fromSec": 17196,
-    "secFraction": 0.6905746757158348
+    "secFraction": 0.691685772897309
   },
   "rulesVersion": "v1.6",
   "freezeDate": "2026-09-02",
@@ -3231,7 +3231,7 @@
     }
   ],
   "rankICBasis": "cross-section",
-  "universeGateExcluded": 4489,
+  "universeGateExcluded": 4461,
   "thresholdSensitivity": [
     {
       "threshold": 65,
