@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-15",
-  "snapshots": 57,
-  "observations": 99,
+  "asOf": "2026-12-16",
+  "snapshots": 58,
+  "observations": 100,
   "startScoreMin": 80,
   "regime": "Normal",
   "methodology": "weekly-sampled, non-overlapping 180-day windows, re-scored at each horizon using full model",
@@ -10,7 +10,7 @@
       "n": 60,
       "medianChange": -2,
       "meanChange": -4.2,
-      "retentionAbove80Pct": 43.3,
+      "retentionAbove80Pct": 41.7,
       "retentionAbove70Pct": 86.7,
       "droppedBelow50Pct": 0
     },
@@ -85,14 +85,14 @@
   "verdictReason": "51.3% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal.",
   "multiThresholdStats": {
     "72": {
-      "observations": 99,
+      "observations": 100,
       "buyNowN": 18,
       "scoreStats": {
         "30": {
           "n": 60,
           "medianChange": -2,
           "meanChange": -4.2,
-          "retentionAbove80Pct": 43.3,
+          "retentionAbove80Pct": 41.7,
           "retentionAbove70Pct": 86.7,
           "droppedBelow50Pct": 0
         },
@@ -136,14 +136,14 @@
       "verdictReason": "51.3% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
     },
     "77": {
-      "observations": 99,
+      "observations": 100,
       "buyNowN": 18,
       "scoreStats": {
         "30": {
           "n": 60,
           "medianChange": -2,
           "meanChange": -4.2,
-          "retentionAbove80Pct": 43.3,
+          "retentionAbove80Pct": 41.7,
           "retentionAbove70Pct": 86.7,
           "droppedBelow50Pct": 0
         },
@@ -187,14 +187,14 @@
       "verdictReason": "51.3% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
     },
     "80": {
-      "observations": 99,
+      "observations": 100,
       "buyNowN": 18,
       "scoreStats": {
         "30": {
           "n": 60,
           "medianChange": -2,
           "meanChange": -4.2,
-          "retentionAbove80Pct": 43.3,
+          "retentionAbove80Pct": 41.7,
           "retentionAbove70Pct": 86.7,
           "droppedBelow50Pct": 0
         },
@@ -246,7 +246,7 @@
   },
   "regressionBaseline": {
     "overallMean": 81.9,
-    "rho30": 0.783,
+    "rho30": 0.788,
     "expectedChange30": 0.4,
     "expectedChange90": 1,
     "expectedChange180": 1.5
