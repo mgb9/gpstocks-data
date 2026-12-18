@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "window": {
     "from": "2025-10-20",
-    "to": "2026-12-16"
+    "to": "2026-12-18"
   },
-  "pairsCompared": 185,
-  "totalEvents": 4879,
+  "pairsCompared": 186,
+  "totalEvents": 5214,
   "events": [
     {
       "ticker": "STX",
@@ -3984,6 +3984,14 @@
       "relChangePct": 150.0
     },
     {
+      "ticker": "SPI.L",
+      "date": "2026-12-18",
+      "field": "piotroskiF",
+      "prev": 2,
+      "curr": 5,
+      "relChangePct": 150.0
+    },
+    {
       "ticker": "LVS",
       "date": "2026-04-24",
       "field": "epsGrowthTTM",
@@ -3998,26 +4006,18 @@
       "prev": -10.6,
       "curr": 5.2,
       "relChangePct": 149.06
-    },
-    {
-      "ticker": "HLT",
-      "date": "2026-04-30",
-      "field": "opMargin",
-      "prev": 23.1,
-      "curr": 57.4,
-      "relChangePct": 148.48
     }
   ],
   "summary": {
     "byField": {
+      "piotroskiF": 1320,
       "opMargin": 1033,
-      "piotroskiF": 992,
-      "fcf": 677,
-      "netDebtEbitda": 436,
+      "fcf": 680,
+      "netDebtEbitda": 438,
       "revGrowthTTM": 249,
-      "epsGrowthTTM": 230,
+      "epsGrowthTTM": 231,
       "gpa": 183,
-      "currentRatio": 169,
+      "currentRatio": 170,
       "interestCover": 168,
       "grossMargin": 153,
       "sharesYoYChange": 121,
@@ -4029,28 +4029,28 @@
     },
     "byTicker": {
       "BTRW.L": 61,
-      "CTVA": 29,
-      "V": 29,
+      "CTVA": 30,
+      "V": 30,
+      "PAY.L": 28,
       "FDEV.L": 28,
-      "PAY.L": 27,
       "WAT": 25,
       "INTC": 24,
+      "LVS": 24,
       "FCX": 24,
       "PRU": 24,
-      "LVS": 23,
-      "MDLZ": 22,
+      "MDLZ": 23,
+      "EQT": 22,
       "PKG": 21,
-      "EQT": 21,
       "CB": 21,
+      "AJG": 21,
+      "GLW": 21,
+      "VRSN": 21,
+      "INVH": 20,
       "PCG": 20,
-      "AJG": 20,
-      "DHI": 20,
-      "GLW": 20,
-      "VRSN": 20,
-      "PFG": 19
+      "HLT": 20
     },
-    "newFilingUpdates": 9905,
+    "newFilingUpdates": 9942,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 26.37
+    "eventsPerPairAvg": 28.03
   }
 }

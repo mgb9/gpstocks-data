@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-16",
+  "asOf": "2026-12-18",
   "snapshots": 58,
   "observations": 99,
   "startScoreMin": 80,
@@ -7,11 +7,11 @@
   "methodology": "weekly-sampled, non-overlapping 180-day windows, re-scored at each horizon using full model",
   "scoreStats": {
     "30": {
-      "n": 60,
+      "n": 63,
       "medianChange": -2,
-      "meanChange": -4.2,
-      "retentionAbove80Pct": 41.7,
-      "retentionAbove70Pct": 86.7,
+      "meanChange": -4.3,
+      "retentionAbove80Pct": 41.3,
+      "retentionAbove70Pct": 87.3,
       "droppedBelow50Pct": 0
     },
     "90": {
@@ -34,8 +34,8 @@
   "labelTransitions": {
     "30": {
       "Buy Now": 4,
-      "missing": 11,
-      "Avoid": 3
+      "missing": 10,
+      "Avoid": 4
     },
     "90": {
       "Buy Now": 6,
@@ -52,11 +52,11 @@
   },
   "scorePercentiles": {
     "30": [
-      68.9,
-      74.75,
+      69,
+      74,
       79,
       81,
-      83.1
+      82.80000000000001
     ],
     "90": [
       60,
@@ -89,11 +89,11 @@
       "buyNowN": 18,
       "scoreStats": {
         "30": {
-          "n": 60,
+          "n": 63,
           "medianChange": -2,
-          "meanChange": -4.2,
-          "retentionAbove80Pct": 41.7,
-          "retentionAbove70Pct": 86.7,
+          "meanChange": -4.3,
+          "retentionAbove80Pct": 41.3,
+          "retentionAbove70Pct": 87.3,
           "droppedBelow50Pct": 0
         },
         "90": {
@@ -116,8 +116,8 @@
       "labelTransitions": {
         "30": {
           "Buy Now": 4,
-          "missing": 11,
-          "Avoid": 3
+          "missing": 10,
+          "Avoid": 4
         },
         "90": {
           "Buy Now": 6,
@@ -140,11 +140,11 @@
       "buyNowN": 18,
       "scoreStats": {
         "30": {
-          "n": 60,
+          "n": 63,
           "medianChange": -2,
-          "meanChange": -4.2,
-          "retentionAbove80Pct": 41.7,
-          "retentionAbove70Pct": 86.7,
+          "meanChange": -4.3,
+          "retentionAbove80Pct": 41.3,
+          "retentionAbove70Pct": 87.3,
           "droppedBelow50Pct": 0
         },
         "90": {
@@ -167,8 +167,8 @@
       "labelTransitions": {
         "30": {
           "Buy Now": 4,
-          "missing": 11,
-          "Avoid": 3
+          "missing": 10,
+          "Avoid": 4
         },
         "90": {
           "Buy Now": 6,
@@ -191,11 +191,11 @@
       "buyNowN": 18,
       "scoreStats": {
         "30": {
-          "n": 60,
+          "n": 63,
           "medianChange": -2,
-          "meanChange": -4.2,
-          "retentionAbove80Pct": 41.7,
-          "retentionAbove70Pct": 86.7,
+          "meanChange": -4.3,
+          "retentionAbove80Pct": 41.3,
+          "retentionAbove70Pct": 87.3,
           "droppedBelow50Pct": 0
         },
         "90": {
@@ -218,8 +218,8 @@
       "labelTransitions": {
         "30": {
           "Buy Now": 4,
-          "missing": 11,
-          "Avoid": 3
+          "missing": 10,
+          "Avoid": 4
         },
         "90": {
           "Buy Now": 6,
@@ -246,10 +246,10 @@
   },
   "regressionBaseline": {
     "overallMean": 81.9,
-    "rho30": 0.788,
+    "rho30": 0.811,
     "expectedChange30": 0.4,
-    "expectedChange90": 1,
-    "expectedChange180": 1.5
+    "expectedChange90": 0.9,
+    "expectedChange180": 1.4
   },
   "mostUnstable": [
     {

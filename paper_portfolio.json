@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-16",
+  "lastUpdated": "2026-12-18",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -13,7 +13,7 @@
     "regime": "Normal",
     "rulesVersion": "3.0"
   },
-  "cashBalance": 6657.4,
+  "cashBalance": 7982.85,
   "positions": [
     {
       "id": "ad0eb0ba",
@@ -33,23 +33,6 @@
       "reviewDate": "2027-03-04"
     },
     {
-      "id": "b40aa10d",
-      "ticker": "CVX",
-      "company": "Chevron Corporation",
-      "sector": "Energy",
-      "homeIndex": "spy",
-      "entryDate": "2026-12-07",
-      "entryPrice": 212.31,
-      "scoreAtEntry": 88,
-      "labelAtEntry": "Buy Now",
-      "costBasis": 478.72,
-      "cashCommitted": 479.92,
-      "entryFee": 1.2,
-      "positionPct": 5.0,
-      "stopLossPrice": 169.848,
-      "reviewDate": "2027-03-07"
-    },
-    {
       "id": "483fcc13",
       "ticker": "SHEL.L",
       "company": "SHELL PLC ORD EUR0.07",
@@ -65,40 +48,6 @@
       "positionPct": 5.0,
       "stopLossPrice": 30.064,
       "reviewDate": "2027-03-07"
-    },
-    {
-      "id": "7a4b41fd",
-      "ticker": "COP",
-      "company": "ConocoPhillips",
-      "sector": "Energy",
-      "homeIndex": "spy",
-      "entryDate": "2026-12-07",
-      "entryPrice": 137.33,
-      "scoreAtEntry": 82,
-      "labelAtEntry": "Buy Now",
-      "costBasis": 478.72,
-      "cashCommitted": 479.92,
-      "entryFee": 1.2,
-      "positionPct": 5.0,
-      "stopLossPrice": 109.864,
-      "reviewDate": "2027-03-07"
-    },
-    {
-      "id": "acb085e6",
-      "ticker": "XOM",
-      "company": "ExxonMobil Holdings Corporation",
-      "sector": "Energy",
-      "homeIndex": "spy",
-      "entryDate": "2026-12-09",
-      "entryPrice": 162.74,
-      "scoreAtEntry": 83,
-      "labelAtEntry": "Buy Now",
-      "costBasis": 479.36,
-      "cashCommitted": 480.56,
-      "entryFee": 1.2,
-      "positionPct": 5.0,
-      "stopLossPrice": 130.192,
-      "reviewDate": "2027-03-09"
     },
     {
       "id": "c0069601",
@@ -1126,6 +1075,69 @@
       "plPct": -11.36,
       "holdDays": 45,
       "positionPct": 5.0
+    },
+    {
+      "id": "b40aa10d",
+      "ticker": "CVX",
+      "company": "Chevron Corporation",
+      "sector": "Energy",
+      "entryDate": "2026-12-07",
+      "entryPrice": 212.31,
+      "scoreAtEntry": 88,
+      "labelAtEntry": "Buy Now",
+      "exitDate": "2026-12-18",
+      "exitPrice": 196.74,
+      "exitReason": "label_changed_avoid",
+      "costBasis": 478.72,
+      "cashCommitted": 479.92,
+      "entryFee": 1.2,
+      "exitFee": 1.11,
+      "proceeds": 442.5,
+      "plPct": -7.8,
+      "holdDays": 11,
+      "positionPct": 5.0
+    },
+    {
+      "id": "7a4b41fd",
+      "ticker": "COP",
+      "company": "ConocoPhillips",
+      "sector": "Energy",
+      "entryDate": "2026-12-07",
+      "entryPrice": 137.33,
+      "scoreAtEntry": 82,
+      "labelAtEntry": "Buy Now",
+      "exitDate": "2026-12-18",
+      "exitPrice": 127.07,
+      "exitReason": "label_changed_avoid",
+      "costBasis": 478.72,
+      "cashCommitted": 479.92,
+      "entryFee": 1.2,
+      "exitFee": 1.11,
+      "proceeds": 441.84,
+      "plPct": -7.93,
+      "holdDays": 11,
+      "positionPct": 5.0
+    },
+    {
+      "id": "acb085e6",
+      "ticker": "XOM",
+      "company": "ExxonMobil Holdings Corporation",
+      "sector": "Energy",
+      "entryDate": "2026-12-09",
+      "entryPrice": 162.74,
+      "scoreAtEntry": 83,
+      "labelAtEntry": "Buy Now",
+      "exitDate": "2026-12-18",
+      "exitPrice": 150.13,
+      "exitReason": "label_changed_avoid",
+      "costBasis": 479.36,
+      "cashCommitted": 480.56,
+      "entryFee": 1.2,
+      "exitFee": 1.11,
+      "proceeds": 441.11,
+      "plPct": -8.21,
+      "holdDays": 9,
+      "positionPct": 5.0
     }
   ],
   "navHistory": [
@@ -2035,18 +2047,29 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 9373.15,
+      "benchmarkPrice": 136.13,
+      "segmentNav": {
+        "spy": 935.23,
+        "isf": 455.08,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -6.75,
+    "totalReturnPct": -6.27,
     "benchmarkReturnPct": null,
     "excessReturnPct": null,
-    "annualizedReturnPct": -10.37,
-    "sharpe": -3.835,
+    "annualizedReturnPct": -9.57,
+    "sharpe": -3.543,
     "maxDrawdownPct": -6.75,
-    "tradeCount": 48,
-    "winRatePct": 14.6,
-    "avgHoldDays": 15.6,
-    "openPositions": 6
+    "tradeCount": 51,
+    "winRatePct": 13.7,
+    "avgHoldDays": 15.3,
+    "openPositions": 3
   }
 }
