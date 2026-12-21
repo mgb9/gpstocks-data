@@ -1,49 +1,50 @@
 {
-  "generatedAt": "2026-12-20T11:31:14Z",
+  "generatedAt": "2026-12-21T20:08:58Z",
   "artefacts": {
     "stocks": {
-      "asOf": "2026-12-18T16:29:18.326Z",
+      "asOf": "2026-12-21T20:01:34.256Z",
       "size": 683,
-      "source": "published"
+      "source": "built"
     },
     "macro": {
-      "asOf": "2026-12-18T16:29:26Z",
+      "asOf": "2026-12-21T20:01:47Z",
       "size": 20,
-      "source": "published"
+      "source": "built"
     },
     "benchmarks": {
-      "asOf": "2026-12-18",
-      "source": "published"
+      "asOf": "2026-12-21",
+      "source": "built"
     },
     "insiders": {
-      "asOf": "2026-12-18",
-      "size": 353,
+      "asOf": "2026-12-21",
+      "size": 356,
       "source": "built"
     },
     "factorEtfs": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "size": 3,
-      "source": "published"
+      "source": "built"
     },
     "paperPortfolio": {
-      "asOf": "2026-12-18",
+      "asOf": "2026-12-21",
       "size": 3,
       "source": "built"
     },
     "universeHistory": {
-      "asOf": "2026-12-18",
-      "size": 187,
+      "asOf": "2026-12-21",
+      "size": 188,
       "source": "built"
     },
     "prices": {
       "asOf": "2026-12-20T11:31:12.720844Z",
       "size": 757,
-      "source": "built"
+      "source": "published"
     },
     "snapshots": {
-      "asOf": "2026-12-18",
-      "size": 187,
+      "asOf": "2026-12-21",
+      "size": 188,
       "source": "built"
     }
-  }
+  },
+  "problems": []
 }

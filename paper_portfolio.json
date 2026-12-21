@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-18",
+  "lastUpdated": "2026-12-21",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -2058,14 +2058,25 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2026-12-21",
+      "nav": 9380.48,
+      "benchmarkPrice": 136.81,
+      "segmentNav": {
+        "spy": 932.39,
+        "isf": 465.23,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -6.27,
+    "totalReturnPct": -6.2,
     "benchmarkReturnPct": null,
     "excessReturnPct": null,
-    "annualizedReturnPct": -9.57,
-    "sharpe": -3.543,
+    "annualizedReturnPct": -9.34,
+    "sharpe": -3.492,
     "maxDrawdownPct": -6.75,
     "tradeCount": 51,
     "winRatePct": 13.7,
