@@ -2,21 +2,21 @@
   "asOf": "2026-12-21",
   "secAsOf": "2026-12-21",
   "source": "sec_fundamentals.json vs stocks.json (shadow cross-check, not scored)",
-  "n": 494,
+  "n": 493,
   "coverage": {
     "requested": 501,
     "mapped": 494,
-    "fetched": 494,
-    "withTtm": 481,
-    "withVintages": 491,
-    "vintageRecords": 18048
+    "fetched": 493,
+    "withTtm": 480,
+    "withVintages": 490,
+    "vintageRecords": 18014
   },
   "byMetric": {
     "revGrowthTTM": {
-      "n": 488,
+      "n": 483,
       "mode": "points",
-      "medianAbsDivergencePct": 0.031093502114488025,
-      "p90AbsDivergencePct": 3.0444900957742655,
+      "medianAbsDivergencePct": 0.030991989808403897,
+      "p90AbsDivergencePct": 3.1527796692441976,
       "worst": [
         {
           "ticker": "CPT",
@@ -81,10 +81,10 @@
       ]
     },
     "epsGrowthTTM": {
-      "n": 441,
+      "n": 436,
       "mode": "points",
-      "medianAbsDivergencePct": 0.03802816901407624,
-      "p90AbsDivergencePct": 12.099999999999909,
+      "medianAbsDivergencePct": 0.037854664217153555,
+      "p90AbsDivergencePct": 11.849999999999966,
       "worst": [
         {
           "ticker": "SRE",
@@ -149,10 +149,10 @@
       ]
     },
     "opMargin": {
-      "n": 393,
+      "n": 388,
       "mode": "points",
-      "medianAbsDivergencePct": 0.9771678184900274,
-      "p90AbsDivergencePct": 9.003106185249582,
+      "medianAbsDivergencePct": 0.9761961710230427,
+      "p90AbsDivergencePct": 9.162536044730668,
       "worst": [
         {
           "ticker": "VICI",
@@ -217,10 +217,10 @@
       ]
     },
     "netMargin": {
-      "n": 472,
+      "n": 467,
       "mode": "points",
-      "medianAbsDivergencePct": 0.03364588395864576,
-      "p90AbsDivergencePct": 1.5380378933340058,
+      "medianAbsDivergencePct": 0.03366556741436888,
+      "p90AbsDivergencePct": 1.5255694425916937,
       "worst": [
         {
           "ticker": "IBKR",
@@ -285,10 +285,10 @@
       ]
     },
     "grossMargin": {
-      "n": 238,
+      "n": 234,
       "mode": "points",
       "medianAbsDivergencePct": 0.44217885611419305,
-      "p90AbsDivergencePct": 20.426218286674505,
+      "p90AbsDivergencePct": 19.870013909525632,
       "worst": [
         {
           "ticker": "NEM",
@@ -353,10 +353,10 @@
       ]
     },
     "fcf": {
-      "n": 407,
+      "n": 403,
       "mode": "relative",
-      "medianAbsDivergencePct": 29.876643622068595,
-      "p90AbsDivergencePct": 122.45463265351601,
+      "medianAbsDivergencePct": 30.008324768756424,
+      "p90AbsDivergencePct": 121.88154819500028,
       "worst": [
         {
           "ticker": "RCL",
@@ -421,10 +421,10 @@
       ]
     },
     "sharesYoYChange": {
-      "n": 430,
+      "n": 432,
       "mode": "points",
-      "medianAbsDivergencePct": 1.403458129974845,
-      "p90AbsDivergencePct": 7.575140557887666,
+      "medianAbsDivergencePct": 1.4107433883807265,
+      "p90AbsDivergencePct": 7.557994425929417,
       "worst": [
         {
           "ticker": "EXE",

@@ -28247,129 +28247,6 @@
         }
       }
     },
-    "HSY": {
-      "cik": 47111,
-      "entityName": "HERSHEY CO",
-      "metrics": {
-        "revGrowthTTM": {
-          "value": 6.692511464131856,
-          "asOfFiled": "2026-10-29"
-        },
-        "epsGrowthTTM": {
-          "value": null,
-          "reason": "quarterly chain incomplete"
-        },
-        "revGrowthQuarterlyYoY": {
-          "value": 2.9575491180347857,
-          "asOfFiled": "2026-10-29"
-        },
-        "epsGrowthQuarterlyYoY": {
-          "value": 93.93939393939394,
-          "asOfFiled": "2010-05-12"
-        },
-        "opMargin": {
-          "value": 20.769286745215616,
-          "asOfFiled": "2026-10-29"
-        },
-        "netMargin": {
-          "value": 14.632080394165314,
-          "asOfFiled": "2026-10-29"
-        },
-        "grossMargin": {
-          "value": 41.947147349601124,
-          "asOfFiled": "2026-10-29"
-        },
-        "fcf": {
-          "value": 2122.285,
-          "asOfFiled": "2026-10-29"
-        },
-        "sharesYoYChange": {
-          "value": -0.1260100983010215,
-          "asOfFiled": "2014-02-21"
-        }
-      },
-      "raw": {
-        "revenue": {
-          "tag": "RevenueFromContractWithCustomerExcludingAssessedTax",
-          "ttm": {
-            "value": 12258004000,
-            "periodEnd": "2026-09-27",
-            "asOfFiled": "2026-10-29"
-          }
-        },
-        "netIncome": {
-          "tag": "NetIncomeLoss",
-          "ttm": {
-            "value": 1793601000,
-            "periodEnd": "2026-09-27",
-            "asOfFiled": "2026-10-29"
-          }
-        },
-        "operatingIncome": {
-          "tag": "OperatingIncomeLoss",
-          "ttm": {
-            "value": 2545900000,
-            "periodEnd": "2026-09-27",
-            "asOfFiled": "2026-10-29"
-          }
-        },
-        "grossProfit": {
-          "tag": "GrossProfit",
-          "ttm": {
-            "value": 5141883000,
-            "periodEnd": "2026-09-27",
-            "asOfFiled": "2026-10-29"
-          }
-        },
-        "epsDiluted": {
-          "tag": "EarningsPerShareDiluted",
-          "ttm": {
-            "value": null,
-            "reason": "quarterly chain incomplete"
-          }
-        },
-        "cfo": {
-          "tag": "NetCashProvidedByUsedInOperatingActivities",
-          "ttm": {
-            "value": 2565356000,
-            "periodEnd": "2026-09-27",
-            "asOfFiled": "2026-10-29"
-          }
-        },
-        "capex": {
-          "tag": "PaymentsToAcquirePropertyPlantAndEquipment",
-          "ttm": {
-            "value": 443071000,
-            "periodEnd": "2026-09-27",
-            "asOfFiled": "2026-10-29"
-          }
-        },
-        "assets": {
-          "tag": "Assets",
-          "latest": {
-            "value": 13892827000,
-            "periodEnd": "2026-09-27",
-            "asOfFiled": "2026-10-29"
-          }
-        },
-        "equity": {
-          "tag": "StockholdersEquityIncludingPortionAttributableToNoncontrollingInterest",
-          "latest": {
-            "value": 4875716000,
-            "periodEnd": "2026-09-27",
-            "asOfFiled": "2026-10-29"
-          }
-        },
-        "sharesOutstanding": {
-          "tag": "EntityCommonStockSharesOutstanding",
-          "latest": {
-            "value": 223805223,
-            "periodEnd": "2014-02-07",
-            "asOfFiled": "2014-02-21"
-          }
-        }
-      }
-    },
     "HUBB": {
       "cik": 48898,
       "entityName": "HUBBELL INC",
@@ -51117,7 +50994,7 @@
     },
     "SWKS": {
       "cik": 4127,
-      "entityName": "Skyworks Solutions, Inc.",
+      "entityName": "SKYWORKS SOLUTIONS, INC.",
       "metrics": {
         "revGrowthTTM": {
           "value": -3.11483031148303,
@@ -60671,9 +60548,9 @@
   "coverage": {
     "requested": 501,
     "mapped": 494,
-    "fetched": 494,
-    "withTtm": 481,
-    "withVintages": 491,
-    "vintageRecords": 18048
+    "fetched": 493,
+    "withTtm": 480,
+    "withVintages": 490,
+    "vintageRecords": 18014
   }
 }
