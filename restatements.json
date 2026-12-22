@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-21",
+  "asOf": "2026-12-22",
   "window": {
     "from": "2025-10-20",
-    "to": "2026-12-21"
+    "to": "2026-12-22"
   },
-  "pairsCompared": 187,
-  "totalEvents": 5235,
+  "pairsCompared": 188,
+  "totalEvents": 5242,
   "events": [
     {
       "ticker": "STX",
@@ -1224,6 +1224,14 @@
       "relChangePct": 999.0
     },
     {
+      "ticker": "SNPS",
+      "date": "2026-12-22",
+      "field": "piotroskiF",
+      "prev": 0,
+      "curr": 3,
+      "relChangePct": 999.0
+    },
+    {
       "ticker": "EXR",
       "date": "2026-11-02",
       "field": "currentRatio",
@@ -2394,6 +2402,14 @@
     {
       "ticker": "PKG",
       "date": "2026-12-04",
+      "field": "piotroskiF",
+      "prev": 1,
+      "curr": 4,
+      "relChangePct": 300.0
+    },
+    {
+      "ticker": "VZ",
+      "date": "2026-12-22",
       "field": "piotroskiF",
       "prev": 1,
       "curr": 4,
@@ -3990,27 +4006,11 @@
       "prev": 2,
       "curr": 5,
       "relChangePct": 150.0
-    },
-    {
-      "ticker": "ZBH",
-      "date": "2026-11-26",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "SPI.L",
-      "date": "2026-12-18",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
     }
   ],
   "summary": {
     "byField": {
-      "piotroskiF": 1327,
+      "piotroskiF": 1334,
       "opMargin": 1035,
       "fcf": 681,
       "netDebtEbitda": 439,
@@ -4040,17 +4040,17 @@
       "PRU": 24,
       "MDLZ": 23,
       "EQT": 22,
+      "GLW": 22,
       "PKG": 21,
       "CB": 21,
       "AJG": 21,
-      "GLW": 21,
       "VRSN": 21,
       "INVH": 20,
       "PCG": 20,
       "HLT": 20
     },
-    "newFilingUpdates": 9988,
+    "newFilingUpdates": 9991,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 27.99
+    "eventsPerPairAvg": 27.88
   }
 }
