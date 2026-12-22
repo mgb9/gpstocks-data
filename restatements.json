@@ -5,7 +5,7 @@
     "to": "2026-12-22"
   },
   "pairsCompared": 188,
-  "totalEvents": 5242,
+  "totalEvents": 5251,
   "events": [
     {
       "ticker": "STX",
@@ -1464,6 +1464,14 @@
       "relChangePct": 750.0
     },
     {
+      "ticker": "A",
+      "date": "2026-12-22",
+      "field": "revTrend3y",
+      "prev": 0.6,
+      "curr": 5.1,
+      "relChangePct": 750.0
+    },
+    {
       "ticker": "RJF",
       "date": "2026-04-24",
       "field": "epsGrowthTTM",
@@ -2528,6 +2536,14 @@
       "relChangePct": 275.0
     },
     {
+      "ticker": "VCT.L",
+      "date": "2026-12-22",
+      "field": "sharesYoYChange",
+      "prev": 0.4,
+      "curr": -0.7,
+      "relChangePct": -275.0
+    },
+    {
       "ticker": "FDS",
       "date": "2026-10-26",
       "field": "marginTrend3y",
@@ -2574,6 +2590,14 @@
       "prev": -2.9,
       "curr": -10.7,
       "relChangePct": -268.97
+    },
+    {
+      "ticker": "VCT.L",
+      "date": "2026-12-22",
+      "field": "revTrend3y",
+      "prev": -1.6,
+      "curr": 2.7,
+      "relChangePct": 268.75
     },
     {
       "ticker": "TSCO",
@@ -3400,6 +3424,14 @@
       "relChangePct": 180.0
     },
     {
+      "ticker": "A",
+      "date": "2026-12-22",
+      "field": "marginTrend3y",
+      "prev": 1.5,
+      "curr": -1.2,
+      "relChangePct": -180.0
+    },
+    {
       "ticker": "SMIN.L",
       "date": "2026-09-24",
       "field": "grossMargin",
@@ -3974,43 +4006,11 @@
       "prev": 2,
       "curr": 5,
       "relChangePct": 150.0
-    },
-    {
-      "ticker": "ROP",
-      "date": "2026-11-10",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "TSN",
-      "date": "2026-11-12",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "MDLZ",
-      "date": "2026-11-16",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "PCG",
-      "date": "2026-11-17",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
     }
   ],
   "summary": {
     "byField": {
-      "piotroskiF": 1334,
+      "piotroskiF": 1337,
       "opMargin": 1035,
       "fcf": 681,
       "netDebtEbitda": 439,
@@ -4020,10 +4020,10 @@
       "currentRatio": 170,
       "interestCover": 168,
       "grossMargin": 154,
-      "sharesYoYChange": 124,
-      "revTrend3y": 122,
+      "sharesYoYChange": 126,
+      "revTrend3y": 124,
       "netMargin": 106,
-      "marginTrend3y": 103,
+      "marginTrend3y": 105,
       "roic": 94,
       "marketCap": 48
     },
@@ -4049,8 +4049,8 @@
       "PCG": 20,
       "HLT": 20
     },
-    "newFilingUpdates": 9991,
+    "newFilingUpdates": 9990,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 27.88
+    "eventsPerPairAvg": 27.93
   }
 }

@@ -1,20 +1,16 @@
 {
-  "asOf": "2026-12-22T11:07:56Z",
+  "asOf": "2026-12-22T17:42:16Z",
   "series": {
     "VIXCLS": {
       "name": "VIX",
       "source": "CBOE via FRED",
-      "latest": 17.39,
-      "latestDate": "2026-12-18",
-      "delta1mPct": -29.193811074918564,
-      "delta1yPct": 3.0823947836395944,
-      "deltaYoYPct": 3.0823947836395944,
-      "deltaYoYAbs": 0.5199999999999996,
+      "latest": 17.0,
+      "latestDate": "2026-12-21",
+      "delta1mPct": -36.1382419233659,
+      "delta1yPct": 20.738636363636363,
+      "deltaYoYPct": 20.738636363636363,
+      "deltaYoYAbs": 2.92,
       "history": [
-        {
-          "date": "2026-04-13",
-          "value": 19.12
-        },
         {
           "date": "2026-04-14",
           "value": 18.36
@@ -730,6 +726,10 @@
         {
           "date": "2026-12-18",
           "value": 17.39
+        },
+        {
+          "date": "2026-12-21",
+          "value": 17.0
         }
       ]
     },
@@ -3980,17 +3980,13 @@
     "BAMLH0A0HYM2": {
       "name": "US HY credit spread",
       "source": "ICE BofA via FRED",
-      "latest": 3.65,
-      "latestDate": "2026-12-18",
-      "delta1mPct": 5.187319884726216,
-      "delta1yPct": 23.728813559322024,
-      "deltaYoYPct": 23.728813559322024,
-      "deltaYoYAbs": 0.6999999999999997,
+      "latest": 3.57,
+      "latestDate": "2026-12-21",
+      "delta1mPct": -1.6528925619834725,
+      "delta1yPct": 23.958333333333332,
+      "deltaYoYPct": 23.958333333333332,
+      "deltaYoYAbs": 0.69,
       "history": [
-        {
-          "date": "2026-04-14",
-          "value": 2.84
-        },
         {
           "date": "2026-04-15",
           "value": 2.85
@@ -4706,6 +4702,10 @@
         {
           "date": "2026-12-18",
           "value": 3.65
+        },
+        {
+          "date": "2026-12-21",
+          "value": 3.57
         }
       ]
     },
@@ -8052,12 +8052,12 @@
     "FTSE": {
       "name": "FTSE 100",
       "source": "Yahoo Finance",
-      "latest": 10791.400390625,
+      "latest": 10802.3203125,
       "latestDate": "2026-12-22",
-      "delta1mPct": 2.9635198813604378,
-      "delta1yPct": 9.379691776049057,
-      "deltaYoYPct": 9.379691776049057,
-      "deltaYoYAbs": 925.400390625,
+      "delta1mPct": 3.0677096576990346,
+      "delta1yPct": 9.490374138455302,
+      "deltaYoYPct": 9.490374138455302,
+      "deltaYoYAbs": 936.3203125,
       "history": [
         {
           "date": "2026-04-10",
@@ -8777,19 +8777,19 @@
         },
         {
           "date": "2026-12-22",
-          "value": 10791.400390625
+          "value": 10802.3203125
         }
       ]
     },
     "FTMC": {
       "name": "FTSE 250",
       "source": "Yahoo Finance",
-      "latest": 24597.0,
+      "latest": 24541.099609375,
       "latestDate": "2026-12-22",
-      "delta1mPct": 2.2238460000586056,
-      "delta1yPct": 10.0896528175888,
-      "deltaYoYPct": 10.0896528175888,
-      "deltaYoYAbs": 2254.30078125,
+      "delta1mPct": 1.9915268992498434,
+      "delta1yPct": 9.839457484976128,
+      "deltaYoYPct": 9.839457484976128,
+      "deltaYoYAbs": 2198.400390625,
       "history": [
         {
           "date": "2026-04-10",
@@ -9509,7 +9509,7 @@
         },
         {
           "date": "2026-12-22",
-          "value": 24597.0
+          "value": 24541.099609375
         }
       ]
     }
@@ -9518,7 +9518,7 @@
     "regime": "Normal",
     "confidence": 0.5,
     "reasons": [
-      "VIX at 17.4",
+      "VIX at 17.0",
       "CPI +3.7% YoY"
     ]
   },
