@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-12-22T21:18:28Z",
+  "generatedAt": "2026-12-23T08:59:19Z",
   "artefacts": {
     "stocks": {
       "asOf": "2026-12-22T21:17:21.216Z",
       "size": 669,
-      "source": "built"
+      "source": "published"
     },
     "macro": {
       "asOf": "2026-12-22T21:17:28Z",
       "size": 20,
-      "source": "built"
+      "source": "published"
     },
     "benchmarks": {
       "asOf": "2026-12-22",
-      "source": "built"
+      "source": "published"
     },
     "insiders": {
       "asOf": "2026-12-22",
@@ -23,7 +23,7 @@
     "factorEtfs": {
       "asOf": "2026-12-22",
       "size": 3,
-      "source": "built"
+      "source": "published"
     },
     "paperPortfolio": {
       "asOf": "2026-12-22",
@@ -36,15 +36,14 @@
       "source": "built"
     },
     "prices": {
-      "asOf": "2026-12-20T11:31:12.720844Z",
-      "size": 757,
-      "source": "published"
+      "asOf": "2026-12-23T08:59:17.362394Z",
+      "size": 756,
+      "source": "built"
     },
     "snapshots": {
       "asOf": "2026-12-22",
       "size": 189,
       "source": "built"
     }
-  },
-  "problems": []
+  }
 }
