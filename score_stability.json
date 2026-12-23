@@ -1,7 +1,7 @@
 {
-  "asOf": "2026-12-22",
-  "snapshots": 58,
-  "observations": 99,
+  "asOf": "2026-12-23",
+  "snapshots": 59,
+  "observations": 102,
   "startScoreMin": 80,
   "regime": "Normal",
   "methodology": "weekly-sampled, non-overlapping 180-day windows, re-scored at each horizon using full model",
@@ -76,7 +76,7 @@
       80,
       80,
       81,
-      83,
+      82.75,
       85
     ]
   },
@@ -85,7 +85,7 @@
   "verdictReason": "51.3% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal.",
   "multiThresholdStats": {
     "72": {
-      "observations": 99,
+      "observations": 102,
       "buyNowN": 18,
       "scoreStats": {
         "30": {
@@ -136,7 +136,7 @@
       "verdictReason": "51.3% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
     },
     "77": {
-      "observations": 99,
+      "observations": 102,
       "buyNowN": 18,
       "scoreStats": {
         "30": {
@@ -187,7 +187,7 @@
       "verdictReason": "51.3% of 80+ scores remain at 70+ after 6 months. Scores show moderate drift — treat them as an entry screen, not a buy-and-forget signal."
     },
     "80": {
-      "observations": 99,
+      "observations": 102,
       "buyNowN": 18,
       "scoreStats": {
         "30": {
