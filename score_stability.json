@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-24",
+  "asOf": "2026-12-25",
   "snapshots": 59,
   "observations": 102,
   "startScoreMin": 80,
@@ -7,11 +7,11 @@
   "methodology": "weekly-sampled, non-overlapping 180-day windows, re-scored at each horizon using full model",
   "scoreStats": {
     "30": {
-      "n": 63,
-      "medianChange": -2,
-      "meanChange": -4.3,
-      "retentionAbove80Pct": 41.3,
-      "retentionAbove70Pct": 87.3,
+      "n": 66,
+      "medianChange": -2.5,
+      "meanChange": -4.5,
+      "retentionAbove80Pct": 40.9,
+      "retentionAbove70Pct": 86.4,
       "droppedBelow50Pct": 0
     },
     "90": {
@@ -52,11 +52,11 @@
   },
   "scorePercentiles": {
     "30": [
-      69,
+      68.5,
       74,
       79,
       81,
-      82.80000000000001
+      82.5
     ],
     "90": [
       60,
@@ -89,11 +89,11 @@
       "buyNowN": 18,
       "scoreStats": {
         "30": {
-          "n": 63,
-          "medianChange": -2,
-          "meanChange": -4.3,
-          "retentionAbove80Pct": 41.3,
-          "retentionAbove70Pct": 87.3,
+          "n": 66,
+          "medianChange": -2.5,
+          "meanChange": -4.5,
+          "retentionAbove80Pct": 40.9,
+          "retentionAbove70Pct": 86.4,
           "droppedBelow50Pct": 0
         },
         "90": {
@@ -140,11 +140,11 @@
       "buyNowN": 18,
       "scoreStats": {
         "30": {
-          "n": 63,
-          "medianChange": -2,
-          "meanChange": -4.3,
-          "retentionAbove80Pct": 41.3,
-          "retentionAbove70Pct": 87.3,
+          "n": 66,
+          "medianChange": -2.5,
+          "meanChange": -4.5,
+          "retentionAbove80Pct": 40.9,
+          "retentionAbove70Pct": 86.4,
           "droppedBelow50Pct": 0
         },
         "90": {
@@ -191,11 +191,11 @@
       "buyNowN": 18,
       "scoreStats": {
         "30": {
-          "n": 63,
-          "medianChange": -2,
-          "meanChange": -4.3,
-          "retentionAbove80Pct": 41.3,
-          "retentionAbove70Pct": 87.3,
+          "n": 66,
+          "medianChange": -2.5,
+          "meanChange": -4.5,
+          "retentionAbove80Pct": 40.9,
+          "retentionAbove70Pct": 86.4,
           "droppedBelow50Pct": 0
         },
         "90": {
@@ -246,10 +246,10 @@
   },
   "regressionBaseline": {
     "overallMean": 81.9,
-    "rho30": 0.811,
-    "expectedChange30": 0.4,
-    "expectedChange90": 0.9,
-    "expectedChange180": 1.4
+    "rho30": 0.699,
+    "expectedChange30": 0.6,
+    "expectedChange90": 1.2,
+    "expectedChange180": 1.7
   },
   "mostUnstable": [
     {
