@@ -2,27 +2,33 @@
   "asOf": "2026-12-28",
   "secAsOf": "2026-12-28",
   "source": "sec_fundamentals.json vs stocks.json (shadow cross-check, not scored)",
-  "n": 494,
+  "n": 496,
   "coverage": {
-    "requested": 501,
-    "mapped": 494,
-    "fetched": 494,
-    "withTtm": 481,
-    "withVintages": 491,
-    "vintageRecords": 18048
+    "requested": 496,
+    "mapped": 496,
+    "fetched": 496,
+    "withTtm": 483,
+    "withVintages": 493,
+    "vintageRecords": 18093
   },
   "byMetric": {
     "revGrowthTTM": {
-      "n": 489,
+      "n": 490,
       "mode": "points",
-      "medianAbsDivergencePct": 0.031008297004639473,
-      "p90AbsDivergencePct": 3.0228321810802736,
+      "medianAbsDivergencePct": 0.031093502114488025,
+      "p90AbsDivergencePct": 3.2112940856159264,
       "worst": [
         {
           "ticker": "CPT",
           "sec": 70.64327485380117,
           "yf": -2.3,
           "divergencePct": 72.94327485380117
+        },
+        {
+          "ticker": "VMRK",
+          "sec": 0.1241900734697543,
+          "yf": 55.1,
+          "divergencePct": -54.975809926530246
         },
         {
           "ticker": "HON",
@@ -71,12 +77,6 @@
           "sec": -0.8605072463768071,
           "yf": 19.0,
           "divergencePct": -19.860507246376805
-        },
-        {
-          "ticker": "BDX",
-          "sec": -10.473603802410459,
-          "yf": 5.4,
-          "divergencePct": -15.873603802410459
         }
       ]
     },
@@ -149,10 +149,10 @@
       ]
     },
     "opMargin": {
-      "n": 394,
+      "n": 396,
       "mode": "points",
-      "medianAbsDivergencePct": 0.9772231952294348,
-      "p90AbsDivergencePct": 8.996426566568115,
+      "medianAbsDivergencePct": 0.9796994156788834,
+      "p90AbsDivergencePct": 9.259916459476095,
       "worst": [
         {
           "ticker": "VICI",
@@ -197,6 +197,12 @@
           "divergencePct": -34.488967691095354
         },
         {
+          "ticker": "VMRK",
+          "sec": 47.71549749989927,
+          "yf": 13.5,
+          "divergencePct": 34.21549749989927
+        },
+        {
           "ticker": "REG",
           "sec": 72.31861153958987,
           "yf": 40.0,
@@ -207,26 +213,26 @@
           "sec": 52.178155667222406,
           "yf": 20.9,
           "divergencePct": 31.278155667222407
-        },
-        {
-          "ticker": "KHC",
-          "sec": -13.427233836467833,
-          "yf": 17.7,
-          "divergencePct": -31.12723383646783
         }
       ]
     },
     "netMargin": {
-      "n": 473,
+      "n": 475,
       "mode": "points",
       "medianAbsDivergencePct": 0.03362620050292264,
-      "p90AbsDivergencePct": 1.5355442031855429,
+      "p90AbsDivergencePct": 1.551019423820322,
       "worst": [
         {
           "ticker": "IBKR",
           "sec": 71.01937657961247,
           "yf": 16.7,
           "divergencePct": 54.31937657961247
+        },
+        {
+          "ticker": "VMRK",
+          "sec": 35.98874646322702,
+          "yf": -2.5,
+          "divergencePct": 38.48874646322702
         },
         {
           "ticker": "MAR",
@@ -275,20 +281,14 @@
           "sec": 29.62488433340451,
           "yf": 38.1,
           "divergencePct": -8.475115666595492
-        },
-        {
-          "ticker": "SRE",
-          "sec": 14.282586483725005,
-          "yf": 22.5,
-          "divergencePct": -8.217413516274995
         }
       ]
     },
     "grossMargin": {
-      "n": 239,
+      "n": 240,
       "mode": "points",
-      "medianAbsDivergencePct": 0.4459870810993891,
-      "p90AbsDivergencePct": 20.405857305000918,
+      "medianAbsDivergencePct": 0.45218960181161094,
+      "p90AbsDivergencePct": 20.385496323327324,
       "worst": [
         {
           "ticker": "NEM",
@@ -353,10 +353,10 @@
       ]
     },
     "fcf": {
-      "n": 408,
+      "n": 410,
       "mode": "relative",
       "medianAbsDivergencePct": 29.834358198298755,
-      "p90AbsDivergencePct": 122.40850518590781,
+      "p90AbsDivergencePct": 122.31625025069143,
       "worst": [
         {
           "ticker": "RCL",
@@ -421,10 +421,10 @@
       ]
     },
     "sharesYoYChange": {
-      "n": 433,
+      "n": 434,
       "mode": "points",
-      "medianAbsDivergencePct": 1.404291171188758,
-      "p90AbsDivergencePct": 7.54675982289042,
+      "medianAbsDivergencePct": 1.4107433883807265,
+      "p90AbsDivergencePct": 7.535525219851423,
       "worst": [
         {
           "ticker": "EXE",

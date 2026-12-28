@@ -1,241 +1,221 @@
 {
   "asOf": "2026-12-28",
-  "snapshots": 33,
-  "observations": 101,
+  "snapshots": 30,
+  "observations": 99,
   "startScoreMin": 80,
   "regime": "Normal",
   "methodology": "weekly-sampled, non-overlapping 180-day windows, re-scored at each horizon using full model",
   "scoreStats": {
     "30": {
-      "n": 63,
+      "n": 60,
       "medianChange": -3,
-      "meanChange": -4.6,
-      "retentionAbove80Pct": 39.7,
-      "retentionAbove70Pct": 85.7,
+      "meanChange": -4.8,
+      "retentionAbove80Pct": 41.7,
+      "retentionAbove70Pct": 85,
       "droppedBelow50Pct": 0
     },
     "90": {
       "n": 62,
       "medianChange": -9.5,
-      "meanChange": -10,
+      "meanChange": -9.9,
       "retentionAbove80Pct": 17.7,
       "retentionAbove70Pct": 61.3,
       "droppedBelow50Pct": 3.2
     },
     "180": {
-      "n": 41,
+      "n": 39,
       "medianChange": -13,
-      "meanChange": -13.2,
-      "retentionAbove80Pct": 9.8,
-      "retentionAbove70Pct": 46.3,
+      "meanChange": -13.7,
+      "retentionAbove80Pct": 7.7,
+      "retentionAbove70Pct": 46.2,
       "droppedBelow50Pct": 0
     }
   },
   "labelTransitions": {
     "30": {
-      "missing": 11,
-      "Avoid": 4,
+      "missing": 1,
       "Buy Now": 2
     },
     "90": {
-      "Avoid": 9,
-      "Buy Now": 4,
-      "Watchlist": 1,
-      "missing": 3
+      "Buy Now": 1,
+      "Avoid": 2
     },
     "180": {
-      "Buy Now": 2,
-      "Avoid": 6,
-      "Staged Buy": 4,
-      "missing": 5
+      "Staged Buy": 1,
+      "missing": 2
     }
   },
   "scorePercentiles": {
     "30": [
-      68.2,
+      68,
       74,
-      79,
+      78.5,
       81,
-      82.80000000000001
+      82
     ],
     "90": [
       60,
       67,
       72.5,
-      78,
+      78.75,
       81
     ],
     "180": [
-      58,
+      57.6,
       62,
       68,
-      75,
+      74.5,
       79
     ],
     "start": [
       80,
       80,
       81,
-      83,
+      82.5,
       85
     ]
   },
-  "buyNowN": 17,
+  "buyNowN": 3,
   "verdict": "unstable",
-  "verdictReason": "Only 46.3% of 80+ scores remain at 70+ after 6 months. Scores are reacting to short-term factors. The methodology needs more conservative gates or different rule weights.",
+  "verdictReason": "Only 46.2% of 80+ scores remain at 70+ after 6 months. Scores are reacting to short-term factors. The methodology needs more conservative gates or different rule weights.",
   "multiThresholdStats": {
     "72": {
-      "observations": 101,
-      "buyNowN": 17,
+      "observations": 99,
+      "buyNowN": 3,
       "scoreStats": {
         "30": {
-          "n": 63,
+          "n": 60,
           "medianChange": -3,
-          "meanChange": -4.6,
-          "retentionAbove80Pct": 39.7,
-          "retentionAbove70Pct": 85.7,
+          "meanChange": -4.8,
+          "retentionAbove80Pct": 41.7,
+          "retentionAbove70Pct": 85,
           "droppedBelow50Pct": 0
         },
         "90": {
           "n": 62,
           "medianChange": -9.5,
-          "meanChange": -10,
+          "meanChange": -9.9,
           "retentionAbove80Pct": 17.7,
           "retentionAbove70Pct": 61.3,
           "droppedBelow50Pct": 3.2
         },
         "180": {
-          "n": 41,
+          "n": 39,
           "medianChange": -13,
-          "meanChange": -13.2,
-          "retentionAbove80Pct": 9.8,
-          "retentionAbove70Pct": 46.3,
+          "meanChange": -13.7,
+          "retentionAbove80Pct": 7.7,
+          "retentionAbove70Pct": 46.2,
           "droppedBelow50Pct": 0
         }
       },
       "labelTransitions": {
         "30": {
-          "missing": 11,
-          "Avoid": 4,
+          "missing": 1,
           "Buy Now": 2
         },
         "90": {
-          "Avoid": 9,
-          "Buy Now": 4,
-          "Watchlist": 1,
-          "missing": 3
+          "Buy Now": 1,
+          "Avoid": 2
         },
         "180": {
-          "Buy Now": 2,
-          "Avoid": 6,
-          "Staged Buy": 4,
-          "missing": 5
+          "Staged Buy": 1,
+          "missing": 2
         }
       },
       "verdict": "unstable",
-      "verdictReason": "Only 46.3% of 80+ scores remain at 70+ after 6 months. Scores are reacting to short-term factors. The methodology needs more conservative gates or different rule weights."
+      "verdictReason": "Only 46.2% of 80+ scores remain at 70+ after 6 months. Scores are reacting to short-term factors. The methodology needs more conservative gates or different rule weights."
     },
     "77": {
-      "observations": 101,
-      "buyNowN": 17,
+      "observations": 99,
+      "buyNowN": 3,
       "scoreStats": {
         "30": {
-          "n": 63,
+          "n": 60,
           "medianChange": -3,
-          "meanChange": -4.6,
-          "retentionAbove80Pct": 39.7,
-          "retentionAbove70Pct": 85.7,
+          "meanChange": -4.8,
+          "retentionAbove80Pct": 41.7,
+          "retentionAbove70Pct": 85,
           "droppedBelow50Pct": 0
         },
         "90": {
           "n": 62,
           "medianChange": -9.5,
-          "meanChange": -10,
+          "meanChange": -9.9,
           "retentionAbove80Pct": 17.7,
           "retentionAbove70Pct": 61.3,
           "droppedBelow50Pct": 3.2
         },
         "180": {
-          "n": 41,
+          "n": 39,
           "medianChange": -13,
-          "meanChange": -13.2,
-          "retentionAbove80Pct": 9.8,
-          "retentionAbove70Pct": 46.3,
+          "meanChange": -13.7,
+          "retentionAbove80Pct": 7.7,
+          "retentionAbove70Pct": 46.2,
           "droppedBelow50Pct": 0
         }
       },
       "labelTransitions": {
         "30": {
-          "missing": 11,
-          "Avoid": 4,
+          "missing": 1,
           "Buy Now": 2
         },
         "90": {
-          "Avoid": 9,
-          "Buy Now": 4,
-          "Watchlist": 1,
-          "missing": 3
+          "Buy Now": 1,
+          "Avoid": 2
         },
         "180": {
-          "Buy Now": 2,
-          "Avoid": 6,
-          "Staged Buy": 4,
-          "missing": 5
+          "Staged Buy": 1,
+          "missing": 2
         }
       },
       "verdict": "unstable",
-      "verdictReason": "Only 46.3% of 80+ scores remain at 70+ after 6 months. Scores are reacting to short-term factors. The methodology needs more conservative gates or different rule weights."
+      "verdictReason": "Only 46.2% of 80+ scores remain at 70+ after 6 months. Scores are reacting to short-term factors. The methodology needs more conservative gates or different rule weights."
     },
     "80": {
-      "observations": 101,
-      "buyNowN": 17,
+      "observations": 99,
+      "buyNowN": 3,
       "scoreStats": {
         "30": {
-          "n": 63,
+          "n": 60,
           "medianChange": -3,
-          "meanChange": -4.6,
-          "retentionAbove80Pct": 39.7,
-          "retentionAbove70Pct": 85.7,
+          "meanChange": -4.8,
+          "retentionAbove80Pct": 41.7,
+          "retentionAbove70Pct": 85,
           "droppedBelow50Pct": 0
         },
         "90": {
           "n": 62,
           "medianChange": -9.5,
-          "meanChange": -10,
+          "meanChange": -9.9,
           "retentionAbove80Pct": 17.7,
           "retentionAbove70Pct": 61.3,
           "droppedBelow50Pct": 3.2
         },
         "180": {
-          "n": 41,
+          "n": 39,
           "medianChange": -13,
-          "meanChange": -13.2,
-          "retentionAbove80Pct": 9.8,
-          "retentionAbove70Pct": 46.3,
+          "meanChange": -13.7,
+          "retentionAbove80Pct": 7.7,
+          "retentionAbove70Pct": 46.2,
           "droppedBelow50Pct": 0
         }
       },
       "labelTransitions": {
         "30": {
-          "missing": 11,
-          "Avoid": 4,
+          "missing": 1,
           "Buy Now": 2
         },
         "90": {
-          "Avoid": 9,
-          "Buy Now": 4,
-          "Watchlist": 1,
-          "missing": 3
+          "Buy Now": 1,
+          "Avoid": 2
         },
         "180": {
-          "Buy Now": 2,
-          "Avoid": 6,
-          "Staged Buy": 4,
-          "missing": 5
+          "Staged Buy": 1,
+          "missing": 2
         }
       },
       "verdict": "unstable",
-      "verdictReason": "Only 46.3% of 80+ scores remain at 70+ after 6 months. Scores are reacting to short-term factors. The methodology needs more conservative gates or different rule weights."
+      "verdictReason": "Only 46.2% of 80+ scores remain at 70+ after 6 months. Scores are reacting to short-term factors. The methodology needs more conservative gates or different rule weights."
     }
   },
   "avoidStats": {
@@ -246,7 +226,7 @@
   },
   "regressionBaseline": {
     "overallMean": 81.9,
-    "rho30": 0.727,
+    "rho30": 0.715,
     "expectedChange30": 0.5,
     "expectedChange90": 1.2,
     "expectedChange180": 1.6
@@ -274,7 +254,7 @@
       "ticker": "PRU.L",
       "startDate": "2026-04-20",
       "scoreStart": 88,
-      "labelStart": "Buy Now",
+      "labelStart": "Avoid",
       "maxSwing": 33,
       "scoreAtSwing": 55,
       "horizon": "180"

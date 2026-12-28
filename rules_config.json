@@ -1,5 +1,5 @@
 {
-  "currentVersion": "v1.7",
+  "currentVersion": "v1.8",
   "frozenAt": "2026-12-29",
   "history": [
     {
@@ -80,6 +80,16 @@
         "Forward revenue and EPS growth: next fiscal year's analyst consensus (at least 3 analysts), instead of last quarter's reported growth.",
         "The rules fingerprint now covers scripts/scored_inputs.py, where these calculations live.",
         "No threshold or weight changed. Freeze-date reset: the out-of-sample clock restarts 2026-12-29. preregistration_log.md Entry 0025."
+      ]
+    },
+    {
+      "version": "v1.8",
+      "frozenAt": "2026-12-29",
+      "changes": [
+        "Quality gate: at most 3 of the 16 Quality rules may be failed or have no input. Before, the allowance was round(20%) of the rules that had an input, so a rule with no input could not fail and a stock could pass because data was missing.",
+        "The Quality score is unchanged: it is still the mean over the rules that have an input.",
+        "Cost: an input that never exists for a company counts against it. On the 2026-12-28 feed, financials passing the gate fall from 21 to 13.",
+        "No threshold or weight changed. Released the day v1.7's out-of-sample clock was due to start, so the clock starts 2026-12-29 under v1.8. preregistration_log.md Entry 0026."
       ]
     }
   ]
