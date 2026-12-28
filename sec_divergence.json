@@ -13,10 +13,10 @@
   },
   "byMetric": {
     "revGrowthTTM": {
-      "n": 485,
+      "n": 489,
       "mode": "points",
-      "medianAbsDivergencePct": 0.030991989808403897,
-      "p90AbsDivergencePct": 3.109463839856227,
+      "medianAbsDivergencePct": 0.031008297004639473,
+      "p90AbsDivergencePct": 3.0228321810802736,
       "worst": [
         {
           "ticker": "CPT",
@@ -81,10 +81,10 @@
       ]
     },
     "epsGrowthTTM": {
-      "n": 438,
+      "n": 442,
       "mode": "points",
       "medianAbsDivergencePct": 0.037854664217153555,
-      "p90AbsDivergencePct": 12.259999999999943,
+      "p90AbsDivergencePct": 12.049999999999937,
       "worst": [
         {
           "ticker": "SRE",
@@ -149,10 +149,10 @@
       ]
     },
     "opMargin": {
-      "n": 391,
+      "n": 394,
       "mode": "points",
-      "medianAbsDivergencePct": 0.9752245235560579,
-      "p90AbsDivergencePct": 9.016465422612514,
+      "medianAbsDivergencePct": 0.9772231952294348,
+      "p90AbsDivergencePct": 8.996426566568115,
       "worst": [
         {
           "ticker": "VICI",
@@ -217,10 +217,10 @@
       ]
     },
     "netMargin": {
-      "n": 469,
+      "n": 473,
       "mode": "points",
-      "medianAbsDivergencePct": 0.033408074154340994,
-      "p90AbsDivergencePct": 1.544027530261752,
+      "medianAbsDivergencePct": 0.03362620050292264,
+      "p90AbsDivergencePct": 1.5355442031855429,
       "worst": [
         {
           "ticker": "IBKR",
@@ -285,10 +285,10 @@
       ]
     },
     "grossMargin": {
-      "n": 237,
+      "n": 239,
       "mode": "points",
       "medianAbsDivergencePct": 0.4459870810993891,
-      "p90AbsDivergencePct": 20.44657926834809,
+      "p90AbsDivergencePct": 20.405857305000918,
       "worst": [
         {
           "ticker": "NEM",
@@ -353,10 +353,10 @@
       ]
     },
     "fcf": {
-      "n": 404,
+      "n": 408,
       "mode": "relative",
-      "medianAbsDivergencePct": 29.94248419541251,
-      "p90AbsDivergencePct": 121.68726090095873,
+      "medianAbsDivergencePct": 29.834358198298755,
+      "p90AbsDivergencePct": 122.40850518590781,
       "worst": [
         {
           "ticker": "RCL",

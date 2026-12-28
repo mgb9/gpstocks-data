@@ -1,20 +1,16 @@
 {
-  "asOf": "2026-12-28T09:50:32Z",
+  "asOf": "2026-12-28T20:58:09Z",
   "series": {
     "VIXCLS": {
       "name": "VIX",
       "source": "CBOE via FRED",
-      "latest": 15.68,
-      "latestDate": "2026-12-23",
-      "delta1mPct": -41.09691960931631,
-      "delta1yPct": 11.999999999999998,
-      "deltaYoYPct": 11.999999999999998,
-      "deltaYoYAbs": 1.6799999999999997,
+      "latest": 14.82,
+      "latestDate": "2026-12-24",
+      "delta1mPct": -43.778452200303484,
+      "delta1yPct": 10.022271714922045,
+      "deltaYoYPct": 10.022271714922045,
+      "deltaYoYAbs": 1.3499999999999996,
       "history": [
-        {
-          "date": "2026-04-16",
-          "value": 17.94
-        },
         {
           "date": "2026-04-17",
           "value": 17.48
@@ -730,6 +726,10 @@
         {
           "date": "2026-12-23",
           "value": 15.68
+        },
+        {
+          "date": "2026-12-24",
+          "value": 14.82
         }
       ]
     },
@@ -3980,17 +3980,13 @@
     "BAMLH0A0HYM2": {
       "name": "US HY credit spread",
       "source": "ICE BofA via FRED",
-      "latest": 3.55,
-      "latestDate": "2026-12-23",
-      "delta1mPct": -2.203856749311297,
-      "delta1yPct": 25.441696113074197,
-      "deltaYoYPct": 25.441696113074197,
-      "deltaYoYAbs": 0.7199999999999998,
+      "latest": 3.53,
+      "latestDate": "2026-12-24",
+      "delta1mPct": -5.10752688172044,
+      "delta1yPct": 24.29577464788732,
+      "deltaYoYPct": 24.29577464788732,
+      "deltaYoYAbs": 0.69,
       "history": [
-        {
-          "date": "2026-04-17",
-          "value": 2.83
-        },
         {
           "date": "2026-04-20",
           "value": 2.87
@@ -4706,6 +4702,10 @@
         {
           "date": "2026-12-23",
           "value": 3.55
+        },
+        {
+          "date": "2026-12-24",
+          "value": 3.53
         }
       ]
     },
@@ -9526,7 +9526,7 @@
     "regime": "Normal",
     "confidence": 0.5,
     "reasons": [
-      "VIX at 15.7",
+      "VIX at 14.8",
       "CPI +3.7% YoY"
     ]
   },
