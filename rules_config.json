@@ -1,6 +1,6 @@
 {
-  "currentVersion": "v1.6",
-  "frozenAt": "2026-09-02",
+  "currentVersion": "v1.7",
+  "frozenAt": "2026-12-29",
   "history": [
     {
       "version": "v1.0",
@@ -66,6 +66,20 @@
         "Plausibility bounds added for two scored Quality inputs that had none: sharesYoYChange (+/-50%) and the derived FCF yield (+/-100%). Every other derived ratio in the scorer was already bounds-checked; these two went straight into the Quality mean, so a split-crossing share count or a mismatched cash-flow figure scored as maximum dilution or a spurious yield and counted a failure against the Quality gate. Surfaced by the SEC as-filed back-fill, which exposed Booking Holdings reading as +2,218% share growth across its split, but the live yfinance feed carries the same class of outlier (5 share-count and 3 FCF-yield values on the 2026-08-25 feed, including a -99%).",
         "Measured on the 702-stock feed: Quality moved for 8 stocks, and ZERO labels flipped in any of the four regimes.",
         "Out-of-sample clock unchanged at 2026-09-02: v1.5 reset it to that date earlier the same day, so this bump costs no accumulated evidence."
+      ]
+    },
+    {
+      "version": "v1.7",
+      "frozenAt": "2026-12-29",
+      "changes": [
+        "Dividend yield: Yahoo's figure is used as the percentage it is. Values of 1 or less were being multiplied by 100, so META read 30% instead of 0.3%, and others were blanked.",
+        "Dividend growth: the last 12 months are compared with the same 12 months three years earlier, instead of a part-year with full years.",
+        "Calmar and interest cover: the minus sign is kept, so losses no longer earn credit. Interest cover is blank when there is no EBIT figure, instead of using revenue.",
+        "Revenue and margin trend: the three-year figures now reach back three years. They reached back two.",
+        "Reporting currency: free cash flow, price to sales and EV/EBITDA are converted to the listing currency first. 44 LSE stocks report in USD, EUR or GEL.",
+        "Forward revenue and EPS growth: next fiscal year's analyst consensus (at least 3 analysts), instead of last quarter's reported growth.",
+        "The rules fingerprint now covers scripts/scored_inputs.py, where these calculations live.",
+        "No threshold or weight changed. Freeze-date reset: the out-of-sample clock restarts 2026-12-29. preregistration_log.md Entry 0025."
       ]
     }
   ]

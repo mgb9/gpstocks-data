@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-25",
+  "lastUpdated": "2026-12-28",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -13,7 +13,7 @@
     "regime": "Normal",
     "rulesVersion": "3.1"
   },
-  "cashBalance": 7513.1,
+  "cashBalance": 7999.55,
   "positions": [
     {
       "id": "ad0eb0ba",
@@ -31,27 +31,8 @@
       "positionPct": 5.0,
       "stopLossPrice": 89.488,
       "reviewDate": "2027-03-04",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-28",
       "lastPrice": 107.53
-    },
-    {
-      "id": "483fcc13",
-      "ticker": "SHEL.L",
-      "company": "SHELL PLC ORD EUR0.07",
-      "sector": "Energy",
-      "homeIndex": "isf",
-      "entryDate": "2026-12-07",
-      "entryPrice": 37.58,
-      "scoreAtEntry": 87,
-      "labelAtEntry": "Buy Now",
-      "costBasis": 477.04,
-      "cashCommitted": 479.92,
-      "entryFee": 2.88,
-      "positionPct": 5.0,
-      "stopLossPrice": 30.064,
-      "reviewDate": "2027-03-07",
-      "lastSeen": "2026-12-25",
-      "lastPrice": 38.36
     },
     {
       "id": "c0069601",
@@ -69,7 +50,7 @@
       "positionPct": 5.0,
       "stopLossPrice": 120.088,
       "reviewDate": "2027-03-10",
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-28",
       "lastPrice": 147.72
     },
     {
@@ -84,7 +65,7 @@
       "labelAtEntry": "Buy Now",
       "costBasis": 466.23,
       "lastPrice": 36.5,
-      "lastSeen": "2026-12-25",
+      "lastSeen": "2026-12-28",
       "cashCommitted": 469.75,
       "entryFee": 3.52,
       "positionPct": 5.0,
@@ -1163,6 +1144,27 @@
       "plPct": -8.21,
       "holdDays": 9,
       "positionPct": 5.0
+    },
+    {
+      "id": "483fcc13",
+      "ticker": "SHEL.L",
+      "company": "SHELL PLC ORD EUR0.07",
+      "sector": "Energy",
+      "entryDate": "2026-12-07",
+      "entryPrice": 37.58,
+      "scoreAtEntry": 87,
+      "labelAtEntry": "Buy Now",
+      "exitDate": "2026-12-28",
+      "exitPrice": 38.36,
+      "exitReason": "label_changed_avoid",
+      "costBasis": 477.04,
+      "cashCommitted": 479.92,
+      "entryFee": 2.88,
+      "exitFee": 0.49,
+      "proceeds": 486.45,
+      "plPct": 1.36,
+      "holdDays": 21,
+      "positionPct": 5.0
     }
   ],
   "navHistory": [
@@ -2138,18 +2140,29 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2026-12-28",
+      "nav": 9394.23,
+      "benchmarkPrice": 138.03,
+      "segmentNav": {
+        "spy": 1394.68,
+        "isf": 0.0,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -6.05,
+    "totalReturnPct": -6.06,
     "benchmarkReturnPct": 1.23,
     "excessReturnPct": -7.28,
-    "annualizedReturnPct": -16.91,
-    "sharpe": -3.375,
+    "annualizedReturnPct": -16.56,
+    "sharpe": -3.366,
     "maxDrawdownPct": -6.75,
-    "tradeCount": 51,
-    "winRatePct": 13.7,
-    "avgHoldDays": 15.3,
-    "openPositions": 4
+    "tradeCount": 52,
+    "winRatePct": 15.4,
+    "avgHoldDays": 15.4,
+    "openPositions": 3
   }
 }

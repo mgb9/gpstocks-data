@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-25",
+  "asOf": "2026-12-28",
   "window": {
     "from": "2025-10-20",
-    "to": "2026-12-25"
+    "to": "2026-12-28"
   },
-  "pairsCompared": 191,
-  "totalEvents": 5253,
+  "pairsCompared": 192,
+  "totalEvents": 6392,
   "events": [
     {
       "ticker": "STX",
@@ -48,12 +48,36 @@
       "relChangePct": 12000.0
     },
     {
+      "ticker": "APO",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.6,
+      "curr": 43,
+      "relChangePct": 7266.67
+    },
+    {
+      "ticker": "CRDA.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.1,
+      "curr": -6.7,
+      "relChangePct": -6800.0
+    },
+    {
       "ticker": "CSX",
       "date": "2026-04-24",
       "field": "epsGrowthTTM",
       "prev": -0.4,
       "curr": 26.5,
       "relChangePct": 6725.0
+    },
+    {
+      "ticker": "KMI",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.1,
+      "curr": 6.7,
+      "relChangePct": 6600.0
     },
     {
       "ticker": "AMP",
@@ -72,6 +96,14 @@
       "relChangePct": 4930.0
     },
     {
+      "ticker": "ALB",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.7,
+      "curr": -32.5,
+      "relChangePct": -4542.86
+    },
+    {
       "ticker": "DELL",
       "date": "2026-06-11",
       "field": "fcf",
@@ -86,6 +118,22 @@
       "prev": 21.2,
       "curr": 941.3,
       "relChangePct": 4340.09
+    },
+    {
+      "ticker": "SMIN.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.1,
+      "curr": 4.1,
+      "relChangePct": 4200.0
+    },
+    {
+      "ticker": "LVS",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1,
+      "curr": 42.5,
+      "relChangePct": 4150.0
     },
     {
       "ticker": "WY",
@@ -104,12 +152,28 @@
       "relChangePct": 4000.0
     },
     {
+      "ticker": "CF",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.4,
+      "curr": -16.3,
+      "relChangePct": -3975.0
+    },
+    {
       "ticker": "LMT",
       "date": "2026-07-27",
       "field": "epsGrowthTTM",
       "prev": -11.5,
       "curr": 443.8,
       "relChangePct": 3959.13
+    },
+    {
+      "ticker": "MOS",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.4,
+      "curr": -16.1,
+      "relChangePct": -3925.0
     },
     {
       "ticker": "PAY.L",
@@ -126,6 +190,14 @@
       "prev": 0.2,
       "curr": 7.8,
       "relChangePct": 3800.0
+    },
+    {
+      "ticker": "INTC",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.1,
+      "curr": -3.7,
+      "relChangePct": -3600.0
     },
     {
       "ticker": "LMT",
@@ -150,6 +222,38 @@
       "prev": 5.8,
       "curr": 200.8,
       "relChangePct": 3362.07
+    },
+    {
+      "ticker": "AAL.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.3,
+      "curr": -9.6,
+      "relChangePct": -3300.0
+    },
+    {
+      "ticker": "QQ.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.2,
+      "curr": 6.7,
+      "relChangePct": 3250.0
+    },
+    {
+      "ticker": "DD",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.1,
+      "curr": -3,
+      "relChangePct": -3100.0
+    },
+    {
+      "ticker": "EMG.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.7,
+      "curr": -20.8,
+      "relChangePct": -3071.43
     },
     {
       "ticker": "AFL",
@@ -232,6 +336,22 @@
       "relChangePct": -2350.0
     },
     {
+      "ticker": "VRTX",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.4,
+      "curr": -9.6,
+      "relChangePct": -2300.0
+    },
+    {
+      "ticker": "VICI",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -1.4,
+      "curr": 28.5,
+      "relChangePct": 2135.71
+    },
+    {
       "ticker": "PFG",
       "date": "2026-04-27",
       "field": "epsGrowthTTM",
@@ -312,6 +432,14 @@
       "relChangePct": 1900.0
     },
     {
+      "ticker": "WSM",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.2,
+      "curr": -3.5,
+      "relChangePct": -1850.0
+    },
+    {
       "ticker": "NEM",
       "date": "2026-04-27",
       "field": "epsGrowthTTM",
@@ -333,6 +461,14 @@
       "field": "fcf",
       "prev": 15,
       "curr": 285,
+      "relChangePct": 1800.0
+    },
+    {
+      "ticker": "TSCO.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.1,
+      "curr": 1.9,
       "relChangePct": 1800.0
     },
     {
@@ -360,6 +496,14 @@
       "relChangePct": 1735.14
     },
     {
+      "ticker": "DD",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 1.2,
+      "curr": -19.3,
+      "relChangePct": -1708.33
+    },
+    {
       "ticker": "OMC",
       "date": "2026-05-03",
       "field": "sharesYoYChange",
@@ -376,11 +520,51 @@
       "relChangePct": 1703.12
     },
     {
+      "ticker": "FRAS.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.1,
+      "curr": -1.6,
+      "relChangePct": -1700.0
+    },
+    {
+      "ticker": "SNA",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.1,
+      "curr": 1.8,
+      "relChangePct": 1700.0
+    },
+    {
+      "ticker": "CMI",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.4,
+      "curr": 6.2,
+      "relChangePct": 1650.0
+    },
+    {
       "ticker": "BWY.L",
       "date": "2026-10-27",
       "field": "sharesYoYChange",
       "prev": -0.1,
       "curr": -1.7,
+      "relChangePct": -1600.0
+    },
+    {
+      "ticker": "EXPN.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.3,
+      "curr": 5.1,
+      "relChangePct": 1600.0
+    },
+    {
+      "ticker": "NSC",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.1,
+      "curr": -1.5,
       "relChangePct": -1600.0
     },
     {
@@ -408,6 +592,30 @@
       "relChangePct": 1500.0
     },
     {
+      "ticker": "AME",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.1,
+      "curr": 1.4,
+      "relChangePct": 1500.0
+    },
+    {
+      "ticker": "SRE",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.3,
+      "curr": 4.8,
+      "relChangePct": 1500.0
+    },
+    {
+      "ticker": "TXN",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.3,
+      "curr": -4.1,
+      "relChangePct": -1466.67
+    },
+    {
       "ticker": "CBRE",
       "date": "2026-04-24",
       "field": "fcf",
@@ -430,6 +638,14 @@
       "prev": -0.5,
       "curr": 6.4,
       "relChangePct": 1380.0
+    },
+    {
+      "ticker": "CAT",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.3,
+      "curr": 4.4,
+      "relChangePct": 1366.67
     },
     {
       "ticker": "WDC",
@@ -456,12 +672,44 @@
       "relChangePct": -1339.13
     },
     {
+      "ticker": "HSIC",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.1,
+      "curr": -1.2,
+      "relChangePct": -1300.0
+    },
+    {
+      "ticker": "LNT",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.1,
+      "curr": 1.4,
+      "relChangePct": 1300.0
+    },
+    {
+      "ticker": "MRSH",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.2,
+      "curr": 2.4,
+      "relChangePct": 1300.0
+    },
+    {
       "ticker": "ALGN",
       "date": "2026-10-30",
       "field": "epsGrowthTTM",
       "prev": -12.1,
       "curr": 143.6,
       "relChangePct": 1286.78
+    },
+    {
+      "ticker": "NEE",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.8,
+      "curr": 9.4,
+      "relChangePct": 1275.0
     },
     {
       "ticker": "VTRS",
@@ -493,6 +741,14 @@
       "field": "marginTrend3y",
       "prev": 0.2,
       "curr": 2.6,
+      "relChangePct": 1200.0
+    },
+    {
+      "ticker": "INCH.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.1,
+      "curr": 1.3,
       "relChangePct": 1200.0
     },
     {
@@ -536,6 +792,38 @@
       "relChangePct": 1147.62
     },
     {
+      "ticker": "SHEL.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.6,
+      "curr": -6.2,
+      "relChangePct": -1133.33
+    },
+    {
+      "ticker": "AJG",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.1,
+      "curr": -1.2,
+      "relChangePct": -1100.0
+    },
+    {
+      "ticker": "MSCI",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.1,
+      "curr": 1,
+      "relChangePct": 1100.0
+    },
+    {
+      "ticker": "BRK-B",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.6,
+      "curr": 7.1,
+      "relChangePct": 1083.33
+    },
+    {
       "ticker": "INTC",
       "date": "2026-04-27",
       "field": "netMargin",
@@ -552,11 +840,35 @@
       "relChangePct": 1078.12
     },
     {
+      "ticker": "MGM",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -2.2,
+      "curr": 20.7,
+      "relChangePct": 1040.91
+    },
+    {
+      "ticker": "FOUR.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.5,
+      "curr": 5.7,
+      "relChangePct": 1040.0
+    },
+    {
       "ticker": "WY",
       "date": "2026-11-02",
       "field": "revGrowthTTM",
       "prev": -0.9,
       "curr": 8.4,
+      "relChangePct": 1033.33
+    },
+    {
+      "ticker": "NDAQ",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.3,
+      "curr": 2.8,
       "relChangePct": 1033.33
     },
     {
@@ -582,6 +894,14 @@
       "prev": 1.2,
       "curr": 13.4,
       "relChangePct": 1016.67
+    },
+    {
+      "ticker": "WTB.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.4,
+      "curr": 3.6,
+      "relChangePct": 1000.0
     },
     {
       "ticker": "INTC",
@@ -1232,12 +1552,108 @@
       "relChangePct": 999.0
     },
     {
+      "ticker": "GPE.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0,
+      "curr": -1.1,
+      "relChangePct": -999.0
+    },
+    {
+      "ticker": "HILS.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0,
+      "curr": 3.6,
+      "relChangePct": 999.0
+    },
+    {
+      "ticker": "HWDN.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0,
+      "curr": -3.2,
+      "relChangePct": -999.0
+    },
+    {
+      "ticker": "IGG.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0,
+      "curr": -1.1,
+      "relChangePct": -999.0
+    },
+    {
+      "ticker": "MCD",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0,
+      "curr": 1.5,
+      "relChangePct": 999.0
+    },
+    {
+      "ticker": "PPG",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0,
+      "curr": 3,
+      "relChangePct": 999.0
+    },
+    {
+      "ticker": "WMT",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0,
+      "curr": 0.8,
+      "relChangePct": 999.0
+    },
+    {
       "ticker": "EXR",
       "date": "2026-11-02",
       "field": "currentRatio",
       "prev": 0.08,
       "curr": 0.87,
       "relChangePct": 987.5
+    },
+    {
+      "ticker": "PFE",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 1.7,
+      "curr": -14.8,
+      "relChangePct": -970.59
+    },
+    {
+      "ticker": "EFX",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.3,
+      "curr": -2.6,
+      "relChangePct": -966.67
+    },
+    {
+      "ticker": "MPWR",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.3,
+      "curr": -3.2,
+      "relChangePct": -966.67
+    },
+    {
+      "ticker": "FSLR",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 3.9,
+      "curr": 41.3,
+      "relChangePct": 958.97
+    },
+    {
+      "ticker": "CRDA.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.7,
+      "curr": -6,
+      "relChangePct": -957.14
     },
     {
       "ticker": "OMC",
@@ -1248,12 +1664,36 @@
       "relChangePct": 952.17
     },
     {
+      "ticker": "WEIR.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.2,
+      "curr": 1.7,
+      "relChangePct": 950.0
+    },
+    {
       "ticker": "UAL",
       "date": "2026-04-23",
       "field": "epsGrowthTTM",
       "prev": 8.1,
       "curr": 84.4,
       "relChangePct": 941.98
+    },
+    {
+      "ticker": "VRSK",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.5,
+      "curr": -12.6,
+      "relChangePct": -940.0
+    },
+    {
+      "ticker": "BAB.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.3,
+      "curr": 3.1,
+      "relChangePct": 933.33
     },
     {
       "ticker": "GSK.L",
@@ -1280,12 +1720,44 @@
       "relChangePct": -900.0
     },
     {
+      "ticker": "FFIV",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.5,
+      "curr": 5,
+      "relChangePct": 900.0
+    },
+    {
+      "ticker": "WFC",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.4,
+      "curr": 4,
+      "relChangePct": 900.0
+    },
+    {
       "ticker": "MRNA",
       "date": "2026-11-11",
       "field": "opMargin",
       "prev": 10.4,
       "curr": -80.8,
       "relChangePct": -876.92
+    },
+    {
+      "ticker": "CMG",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.3,
+      "curr": 2.9,
+      "relChangePct": 866.67
+    },
+    {
+      "ticker": "NCLH",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 5,
+      "curr": 47.9,
+      "relChangePct": 858.0
     },
     {
       "ticker": "APA",
@@ -1296,12 +1768,36 @@
       "relChangePct": 853.99
     },
     {
+      "ticker": "APO",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 6.9,
+      "curr": 65.7,
+      "relChangePct": 852.17
+    },
+    {
+      "ticker": "PETS.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.2,
+      "curr": 1.5,
+      "relChangePct": 850.0
+    },
+    {
       "ticker": "BAB.L",
       "date": "2026-07-01",
       "field": "grossMargin",
       "prev": 6.1,
       "curr": 57.7,
       "relChangePct": 845.9
+    },
+    {
+      "ticker": "TSLA",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.7,
+      "curr": 5.2,
+      "relChangePct": 842.86
     },
     {
       "ticker": "COO",
@@ -1400,6 +1896,22 @@
       "relChangePct": 785.71
     },
     {
+      "ticker": "APTV",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.6,
+      "curr": 5.3,
+      "relChangePct": 783.33
+    },
+    {
+      "ticker": "PKG",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.4,
+      "curr": -3.5,
+      "relChangePct": -775.0
+    },
+    {
       "ticker": "HST",
       "date": "2026-11-06",
       "field": "epsGrowthTTM",
@@ -1414,6 +1926,14 @@
       "prev": 14.8,
       "curr": 128.3,
       "relChangePct": 766.89
+    },
+    {
+      "ticker": "DAL",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.3,
+      "curr": 2,
+      "relChangePct": 766.67
     },
     {
       "ticker": "OXY",
@@ -1472,6 +1992,14 @@
       "relChangePct": 750.0
     },
     {
+      "ticker": "CF",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 2.2,
+      "curr": -14.1,
+      "relChangePct": -740.91
+    },
+    {
       "ticker": "RJF",
       "date": "2026-04-24",
       "field": "epsGrowthTTM",
@@ -1504,12 +2032,52 @@
       "relChangePct": 730.95
     },
     {
+      "ticker": "WMB",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -1.5,
+      "curr": 9.4,
+      "relChangePct": 726.67
+    },
+    {
+      "ticker": "IVZ",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -4,
+      "curr": -33,
+      "relChangePct": -725.0
+    },
+    {
       "ticker": "VST",
       "date": "2026-10-26",
       "field": "sharesYoYChange",
       "prev": -0.5,
       "curr": -4.1,
       "relChangePct": -720.0
+    },
+    {
+      "ticker": "PAY.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 3.2,
+      "curr": 26.2,
+      "relChangePct": 718.75
+    },
+    {
+      "ticker": "RVTY",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.6,
+      "curr": -9.9,
+      "relChangePct": -718.75
+    },
+    {
+      "ticker": "DRX.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -1.4,
+      "curr": 8.6,
+      "relChangePct": 714.29
     },
     {
       "ticker": "CB",
@@ -1552,6 +2120,30 @@
       "relChangePct": 700.0
     },
     {
+      "ticker": "AAF.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.1,
+      "curr": -0.6,
+      "relChangePct": -700.0
+    },
+    {
+      "ticker": "ENT.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.8,
+      "curr": -4.8,
+      "relChangePct": -700.0
+    },
+    {
+      "ticker": "JMAT.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.7,
+      "curr": -5.6,
+      "relChangePct": -700.0
+    },
+    {
       "ticker": "SNDK",
       "date": "2026-08-19",
       "field": "interestCover",
@@ -1566,6 +2158,22 @@
       "prev": -1.5,
       "curr": 8.8,
       "relChangePct": 686.67
+    },
+    {
+      "ticker": "COP",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 1.6,
+      "curr": -9.1,
+      "relChangePct": -668.75
+    },
+    {
+      "ticker": "TKO",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 5.3,
+      "curr": -30.1,
+      "relChangePct": -667.92
     },
     {
       "ticker": "FDS",
@@ -1584,12 +2192,68 @@
       "relChangePct": 664.0
     },
     {
+      "ticker": "MCG.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.5,
+      "curr": 3.8,
+      "relChangePct": 660.0
+    },
+    {
+      "ticker": "FDX",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.2,
+      "curr": 1.1,
+      "relChangePct": 650.0
+    },
+    {
       "ticker": "HRL",
       "date": "2026-09-16",
       "field": "netDebtEbitda",
       "prev": -0.3,
       "curr": 1.6,
       "relChangePct": 633.33
+    },
+    {
+      "ticker": "DDOG",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.3,
+      "curr": 2.2,
+      "relChangePct": 633.33
+    },
+    {
+      "ticker": "SSE.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.9,
+      "curr": -6.6,
+      "relChangePct": -633.33
+    },
+    {
+      "ticker": "FTV",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 2,
+      "curr": -10.6,
+      "relChangePct": -630.0
+    },
+    {
+      "ticker": "SGRO.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -1.4,
+      "curr": 7.3,
+      "relChangePct": 621.43
+    },
+    {
+      "ticker": "PAY.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.7,
+      "curr": -8.8,
+      "relChangePct": -617.65
     },
     {
       "ticker": "BKR",
@@ -1624,6 +2288,38 @@
       "relChangePct": -609.09
     },
     {
+      "ticker": "OXY",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -2.3,
+      "curr": -16.2,
+      "relChangePct": -604.35
+    },
+    {
+      "ticker": "BNZL.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.1,
+      "curr": -0.5,
+      "relChangePct": -600.0
+    },
+    {
+      "ticker": "HLT",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.3,
+      "curr": -1.5,
+      "relChangePct": -600.0
+    },
+    {
+      "ticker": "ULVR.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.8,
+      "curr": -5.6,
+      "relChangePct": -600.0
+    },
+    {
       "ticker": "SCT.L",
       "date": "2026-10-29",
       "field": "revTrend3y",
@@ -1632,12 +2328,44 @@
       "relChangePct": 592.73
     },
     {
+      "ticker": "BEN",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.8,
+      "curr": -3.9,
+      "relChangePct": -587.5
+    },
+    {
       "ticker": "BR",
       "date": "2026-11-05",
       "field": "epsGrowthTTM",
       "prev": 8.4,
       "curr": -40.7,
       "relChangePct": -584.52
+    },
+    {
+      "ticker": "SHC.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 7,
+      "curr": 47.7,
+      "relChangePct": 581.43
+    },
+    {
+      "ticker": "IGG.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -1.9,
+      "curr": -12.9,
+      "relChangePct": -578.95
+    },
+    {
+      "ticker": "CCL",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 7.8,
+      "curr": 52.8,
+      "relChangePct": 576.92
     },
     {
       "ticker": "BTRW.L",
@@ -1712,6 +2440,30 @@
       "relChangePct": -550.0
     },
     {
+      "ticker": "BIIB",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.2,
+      "curr": -0.9,
+      "relChangePct": -550.0
+    },
+    {
+      "ticker": "T",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.2,
+      "curr": 0.9,
+      "relChangePct": 550.0
+    },
+    {
+      "ticker": "RNK.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 4,
+      "curr": 25.5,
+      "relChangePct": 537.5
+    },
+    {
       "ticker": "TMUS",
       "date": "2026-10-30",
       "field": "epsGrowthTTM",
@@ -1728,6 +2480,22 @@
       "relChangePct": 533.33
     },
     {
+      "ticker": "INTC",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.9,
+      "curr": -5.7,
+      "relChangePct": -533.33
+    },
+    {
+      "ticker": "NVDA",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 6.3,
+      "curr": 39.7,
+      "relChangePct": 530.16
+    },
+    {
       "ticker": "EXR",
       "date": "2026-05-03",
       "field": "currentRatio",
@@ -1742,6 +2510,30 @@
       "prev": -3.7,
       "curr": -22.8,
       "relChangePct": -516.22
+    },
+    {
+      "ticker": "OXY",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -3.3,
+      "curr": -20.1,
+      "relChangePct": -509.09
+    },
+    {
+      "ticker": "XOM",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -1.1,
+      "curr": -6.7,
+      "relChangePct": -509.09
+    },
+    {
+      "ticker": "ICG.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 2.9,
+      "curr": 17.5,
+      "relChangePct": 503.45
     },
     {
       "ticker": "CB",
@@ -1768,11 +2560,51 @@
       "relChangePct": 500.0
     },
     {
+      "ticker": "PEP",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.2,
+      "curr": 1.2,
+      "relChangePct": 500.0
+    },
+    {
+      "ticker": "LVS",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 7.9,
+      "curr": 46.9,
+      "relChangePct": 493.67
+    },
+    {
+      "ticker": "STLD",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -1.1,
+      "curr": -6.5,
+      "relChangePct": -490.91
+    },
+    {
+      "ticker": "LUV",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.7,
+      "curr": -2.7,
+      "relChangePct": -485.71
+    },
+    {
       "ticker": "DTE",
       "date": "2026-11-09",
       "field": "revGrowthTTM",
       "prev": -1.5,
       "curr": 5.7,
+      "relChangePct": 480.0
+    },
+    {
+      "ticker": "INCH.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -1,
+      "curr": 3.8,
       "relChangePct": 480.0
     },
     {
@@ -1800,11 +2632,27 @@
       "relChangePct": 475.0
     },
     {
+      "ticker": "RVTY",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 1.3,
+      "curr": -4.8,
+      "relChangePct": -469.23
+    },
+    {
       "ticker": "OMC",
       "date": "2026-07-30",
       "field": "netMargin",
       "prev": 0.3,
       "curr": 1.7,
+      "relChangePct": 466.67
+    },
+    {
+      "ticker": "MKS.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.3,
+      "curr": 1.1,
       "relChangePct": 466.67
     },
     {
@@ -1824,12 +2672,28 @@
       "relChangePct": 462.5
     },
     {
+      "ticker": "AO.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.5,
+      "curr": 2.8,
+      "relChangePct": 460.0
+    },
+    {
       "ticker": "CCR.L",
       "date": "2026-06-15",
       "field": "gpa",
       "prev": 0.052,
       "curr": 0.291,
       "relChangePct": 459.62
+    },
+    {
+      "ticker": "NCLH",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 4.8,
+      "curr": 26.6,
+      "relChangePct": 454.17
     },
     {
       "ticker": "TXN",
@@ -1848,6 +2712,46 @@
       "relChangePct": 450.85
     },
     {
+      "ticker": "AOS",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.2,
+      "curr": 0.7,
+      "relChangePct": 450.0
+    },
+    {
+      "ticker": "CBRE",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.2,
+      "curr": -1.1,
+      "relChangePct": -450.0
+    },
+    {
+      "ticker": "FIS",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.6,
+      "curr": 3.3,
+      "relChangePct": 450.0
+    },
+    {
+      "ticker": "KDP",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.4,
+      "curr": 2.2,
+      "relChangePct": 450.0
+    },
+    {
+      "ticker": "TGT",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.4,
+      "curr": 1.4,
+      "relChangePct": 450.0
+    },
+    {
       "ticker": "URI",
       "date": "2026-04-24",
       "field": "epsGrowthTTM",
@@ -1862,6 +2766,14 @@
       "prev": -2.6,
       "curr": 9,
       "relChangePct": 446.15
+    },
+    {
+      "ticker": "RTO.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 2.7,
+      "curr": 14.7,
+      "relChangePct": 444.44
     },
     {
       "ticker": "ROK",
@@ -1904,6 +2816,14 @@
       "relChangePct": 438.1
     },
     {
+      "ticker": "RCL",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 6.7,
+      "curr": 36,
+      "relChangePct": 437.31
+    },
+    {
       "ticker": "CCR.L",
       "date": "2026-06-15",
       "field": "grossMargin",
@@ -1912,12 +2832,60 @@
       "relChangePct": 435.56
     },
     {
+      "ticker": "DOC",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.6,
+      "curr": 2,
+      "relChangePct": 433.33
+    },
+    {
+      "ticker": "GPN",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 1.5,
+      "curr": -5,
+      "relChangePct": -433.33
+    },
+    {
+      "ticker": "PSN.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -1.5,
+      "curr": -8,
+      "relChangePct": -433.33
+    },
+    {
       "ticker": "ROK",
       "date": "2026-11-16",
       "field": "marginTrend3y",
       "prev": -1.6,
       "curr": 5.3,
       "relChangePct": 431.25
+    },
+    {
+      "ticker": "TRGP",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 2,
+      "curr": -6.6,
+      "relChangePct": -430.0
+    },
+    {
+      "ticker": "IHG.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.1,
+      "curr": 5.8,
+      "relChangePct": 427.27
+    },
+    {
+      "ticker": "MNDI.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 1.5,
+      "curr": -4.9,
+      "relChangePct": -426.67
     },
     {
       "ticker": "ES",
@@ -1952,6 +2920,30 @@
       "relChangePct": 425.0
     },
     {
+      "ticker": "CRST.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -2.4,
+      "curr": -12.6,
+      "relChangePct": -425.0
+    },
+    {
+      "ticker": "WEC",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.8,
+      "curr": 4.2,
+      "relChangePct": 425.0
+    },
+    {
+      "ticker": "DTE",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -2.1,
+      "curr": 6.8,
+      "relChangePct": 423.81
+    },
+    {
       "ticker": "EA",
       "date": "2026-06-10",
       "field": "marginTrend3y",
@@ -1966,6 +2958,30 @@
       "prev": 16.5,
       "curr": 86,
       "relChangePct": 421.21
+    },
+    {
+      "ticker": "MMM",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.5,
+      "curr": -1.6,
+      "relChangePct": -420.0
+    },
+    {
+      "ticker": "SHW",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.5,
+      "curr": 2.6,
+      "relChangePct": 420.0
+    },
+    {
+      "ticker": "VST",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -6.3,
+      "curr": 20.1,
+      "relChangePct": 419.05
     },
     {
       "ticker": "WAT",
@@ -2008,6 +3024,46 @@
       "relChangePct": 400.0
     },
     {
+      "ticker": "CL",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.2,
+      "curr": 0.6,
+      "relChangePct": 400.0
+    },
+    {
+      "ticker": "DHR",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.9,
+      "curr": -2.7,
+      "relChangePct": -400.0
+    },
+    {
+      "ticker": "ROL",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.2,
+      "curr": 1,
+      "relChangePct": 400.0
+    },
+    {
+      "ticker": "UPS",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.8,
+      "curr": -4,
+      "relChangePct": -400.0
+    },
+    {
+      "ticker": "SSE.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -8.1,
+      "curr": 24.2,
+      "relChangePct": 398.77
+    },
+    {
       "ticker": "PG",
       "date": "2026-04-27",
       "field": "revGrowthTTM",
@@ -2024,6 +3080,22 @@
       "relChangePct": 392.81
     },
     {
+      "ticker": "KKR",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 10.3,
+      "curr": 50.6,
+      "relChangePct": 391.26
+    },
+    {
+      "ticker": "CCI",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 2.9,
+      "curr": 14.1,
+      "relChangePct": 386.21
+    },
+    {
       "ticker": "ROK",
       "date": "2026-11-16",
       "field": "fcf",
@@ -2032,12 +3104,28 @@
       "relChangePct": 385.77
     },
     {
+      "ticker": "CPT",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.7,
+      "curr": 3.4,
+      "relChangePct": 385.71
+    },
+    {
       "ticker": "PNN.L",
       "date": "2026-06-19",
       "field": "marginTrend3y",
       "prev": -2.7,
       "curr": 7.7,
       "relChangePct": 385.19
+    },
+    {
+      "ticker": "CHRW",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -2.7,
+      "curr": -13.1,
+      "relChangePct": -385.19
     },
     {
       "ticker": "STT",
@@ -2054,6 +3142,62 @@
       "prev": 4,
       "curr": -11.3,
       "relChangePct": -382.5
+    },
+    {
+      "ticker": "PLUS.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -3.9,
+      "curr": -18.8,
+      "relChangePct": -382.05
+    },
+    {
+      "ticker": "SHC.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 3.1,
+      "curr": 14.9,
+      "relChangePct": 380.65
+    },
+    {
+      "ticker": "APA",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 2.5,
+      "curr": -7,
+      "relChangePct": -380.0
+    },
+    {
+      "ticker": "ITH.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -1.5,
+      "curr": -7.2,
+      "relChangePct": -380.0
+    },
+    {
+      "ticker": "SGRO.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -1,
+      "curr": 2.8,
+      "relChangePct": 380.0
+    },
+    {
+      "ticker": "WKP.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -0.5,
+      "curr": 1.4,
+      "relChangePct": 380.0
+    },
+    {
+      "ticker": "LYB",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -3.3,
+      "curr": -15.8,
+      "relChangePct": -378.79
     },
     {
       "ticker": "ROK",
@@ -2088,6 +3232,70 @@
       "relChangePct": -375.0
     },
     {
+      "ticker": "HST",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.4,
+      "curr": -1.9,
+      "relChangePct": -375.0
+    },
+    {
+      "ticker": "SPX.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.4,
+      "curr": 1.9,
+      "relChangePct": 375.0
+    },
+    {
+      "ticker": "WIZZ.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -6.2,
+      "curr": 17,
+      "relChangePct": 374.19
+    },
+    {
+      "ticker": "KMB",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -1.4,
+      "curr": -6.6,
+      "relChangePct": -371.43
+    },
+    {
+      "ticker": "EQT",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 25.3,
+      "curr": -68.6,
+      "relChangePct": -371.15
+    },
+    {
+      "ticker": "EBAY",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.3,
+      "curr": -3.5,
+      "relChangePct": -369.23
+    },
+    {
+      "ticker": "DEC.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 15.1,
+      "curr": -40.5,
+      "relChangePct": -368.21
+    },
+    {
+      "ticker": "BOY.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.3,
+      "curr": 0.8,
+      "relChangePct": 366.67
+    },
+    {
       "ticker": "PAY.L",
       "date": "2026-11-26",
       "field": "epsGrowthTTM",
@@ -2102,6 +3310,14 @@
       "prev": -10.1,
       "curr": 26.6,
       "relChangePct": 363.37
+    },
+    {
+      "ticker": "MAS",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.5,
+      "curr": 1.3,
+      "relChangePct": 360.0
     },
     {
       "ticker": "GEN",
@@ -2120,6 +3336,14 @@
       "relChangePct": -357.14
     },
     {
+      "ticker": "TAP",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.1,
+      "curr": 5,
+      "relChangePct": 354.55
+    },
+    {
       "ticker": "HAS.L",
       "date": "2026-09-23",
       "field": "gpa",
@@ -2134,6 +3358,30 @@
       "prev": 9.9,
       "curr": 44.8,
       "relChangePct": 352.53
+    },
+    {
+      "ticker": "TER",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 2.1,
+      "curr": -5.3,
+      "relChangePct": -352.38
+    },
+    {
+      "ticker": "BLND.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -3.1,
+      "curr": 7.8,
+      "relChangePct": 351.61
+    },
+    {
+      "ticker": "OCDO.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 7.2,
+      "curr": -18.1,
+      "relChangePct": -351.39
     },
     {
       "ticker": "VOD.L",
@@ -2168,12 +3416,84 @@
       "relChangePct": 350.0
     },
     {
+      "ticker": "GD",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.2,
+      "curr": -0.5,
+      "relChangePct": -350.0
+    },
+    {
+      "ticker": "HAL",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -1.2,
+      "curr": 3,
+      "relChangePct": 350.0
+    },
+    {
+      "ticker": "LHX",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.6,
+      "curr": -1.5,
+      "relChangePct": -350.0
+    },
+    {
+      "ticker": "WTB.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.6,
+      "curr": 1.5,
+      "relChangePct": 350.0
+    },
+    {
+      "ticker": "CCI",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -3.4,
+      "curr": -15.2,
+      "relChangePct": -347.06
+    },
+    {
+      "ticker": "LH",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.6,
+      "curr": -3.9,
+      "relChangePct": -343.75
+    },
+    {
+      "ticker": "TKO",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 13.7,
+      "curr": 60.7,
+      "relChangePct": 343.07
+    },
+    {
       "ticker": "AMP",
       "date": "2026-05-03",
       "field": "sharesYoYChange",
       "prev": 2.1,
       "curr": -5.1,
       "relChangePct": -342.86
+    },
+    {
+      "ticker": "VICI",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 3.5,
+      "curr": 15.5,
+      "relChangePct": 342.86
+    },
+    {
+      "ticker": "PLD",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 3.1,
+      "curr": 13.7,
+      "relChangePct": 341.94
     },
     {
       "ticker": "CMCSA",
@@ -2184,12 +3504,36 @@
       "relChangePct": 341.67
     },
     {
+      "ticker": "UAL",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -1.2,
+      "curr": 2.9,
+      "relChangePct": 341.67
+    },
+    {
+      "ticker": "MCG.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": -2.6,
+      "curr": 6.2,
+      "relChangePct": 338.46
+    },
+    {
       "ticker": "PAY.L",
       "date": "2026-06-29",
       "field": "fcf",
       "prev": 24,
       "curr": 105,
       "relChangePct": 337.5
+    },
+    {
+      "ticker": "MONY.L",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 1.1,
+      "curr": 4.8,
+      "relChangePct": 336.36
     },
     {
       "ticker": "SBAC",
@@ -2208,12 +3552,28 @@
       "relChangePct": 334.0
     },
     {
+      "ticker": "IQV",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.3,
+      "curr": 1.3,
+      "relChangePct": 333.33
+    },
+    {
       "ticker": "GEV",
       "date": "2026-04-23",
       "field": "revGrowthTTM",
       "prev": 3.8,
       "curr": 16.3,
       "relChangePct": 328.95
+    },
+    {
+      "ticker": "VOD.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -1.1,
+      "curr": -4.7,
+      "relChangePct": -327.27
     },
     {
       "ticker": "CCR.L",
@@ -2240,12 +3600,68 @@
       "relChangePct": 325.0
     },
     {
+      "ticker": "J",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.4,
+      "curr": 0.9,
+      "relChangePct": 325.0
+    },
+    {
+      "ticker": "WM",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.4,
+      "curr": 0.9,
+      "relChangePct": 325.0
+    },
+    {
+      "ticker": "AUTO.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.7,
+      "curr": 7.2,
+      "relChangePct": 323.53
+    },
+    {
+      "ticker": "EXPD",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 6,
+      "curr": -13.4,
+      "relChangePct": -323.33
+    },
+    {
       "ticker": "EMR",
       "date": "2026-11-11",
       "field": "marginTrend3y",
       "prev": 1.4,
       "curr": 5.9,
       "relChangePct": 321.43
+    },
+    {
+      "ticker": "LYV",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 3.5,
+      "curr": 14.7,
+      "relChangePct": 320.0
+    },
+    {
+      "ticker": "STZ",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.6,
+      "curr": 1.3,
+      "relChangePct": 316.67
+    },
+    {
+      "ticker": "NEE",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -5.7,
+      "curr": 12.3,
+      "relChangePct": 315.79
     },
     {
       "ticker": "HAS.L",
@@ -2264,6 +3680,14 @@
       "relChangePct": -314.63
     },
     {
+      "ticker": "AOS",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": -0.7,
+      "curr": 1.5,
+      "relChangePct": 314.29
+    },
+    {
       "ticker": "MRK",
       "date": "2026-05-03",
       "field": "opMargin",
@@ -2272,12 +3696,28 @@
       "relChangePct": 314.04
     },
     {
+      "ticker": "CCL",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 7.2,
+      "curr": 29.8,
+      "relChangePct": 313.89
+    },
+    {
       "ticker": "CI",
       "date": "2026-11-09",
       "field": "epsGrowthTTM",
       "prev": 10.2,
       "curr": -21.6,
       "relChangePct": -311.76
+    },
+    {
+      "ticker": "FISV",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.5,
+      "curr": 6.1,
+      "relChangePct": 306.67
     },
     {
       "ticker": "IPO.L",
@@ -2424,6 +3864,62 @@
       "relChangePct": 300.0
     },
     {
+      "ticker": "BDX",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.9,
+      "curr": 3.6,
+      "relChangePct": 300.0
+    },
+    {
+      "ticker": "CHRT.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.7,
+      "curr": 2.8,
+      "relChangePct": 300.0
+    },
+    {
+      "ticker": "HUBB",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.6,
+      "curr": 6.4,
+      "relChangePct": 300.0
+    },
+    {
+      "ticker": "LSEG.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 3,
+      "curr": -6,
+      "relChangePct": -300.0
+    },
+    {
+      "ticker": "LYV",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 0.2,
+      "curr": 0.8,
+      "relChangePct": 300.0
+    },
+    {
+      "ticker": "TROW",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 2.3,
+      "curr": -4.6,
+      "relChangePct": -300.0
+    },
+    {
+      "ticker": "VMC",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.7,
+      "curr": 2.8,
+      "relChangePct": 300.0
+    },
+    {
       "ticker": "AMP",
       "date": "2026-04-27",
       "field": "currentRatio",
@@ -2440,12 +3936,36 @@
       "relChangePct": -294.12
     },
     {
+      "ticker": "SO",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1.6,
+      "curr": 6.3,
+      "relChangePct": 293.75
+    },
+    {
+      "ticker": "BTRW.L",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 3.1,
+      "curr": -6,
+      "relChangePct": -293.55
+    },
+    {
       "ticker": "COHR",
       "date": "2026-08-18",
       "field": "interestCover",
       "prev": 1.4,
       "curr": 5.5,
       "relChangePct": 292.86
+    },
+    {
+      "ticker": "MLM",
+      "date": "2026-12-28",
+      "field": "marginTrend3y",
+      "prev": 1,
+      "curr": 3.9,
+      "relChangePct": 290.0
     },
     {
       "ticker": "F",
@@ -2464,6 +3984,14 @@
       "relChangePct": 288.89
     },
     {
+      "ticker": "WTW",
+      "date": "2026-12-28",
+      "field": "revTrend3y",
+      "prev": 0.8,
+      "curr": 3.1,
+      "relChangePct": 287.5
+    },
+    {
       "ticker": "PRU",
       "date": "2026-11-05",
       "field": "revGrowthTTM",
@@ -2478,1579 +4006,51 @@
       "prev": 1.4,
       "curr": 5.4,
       "relChangePct": 285.71
-    },
-    {
-      "ticker": "IBKR",
-      "date": "2026-04-29",
-      "field": "marketCap",
-      "prev": 34281.0,
-      "curr": 129929.0,
-      "relChangePct": 279.01
-    },
-    {
-      "ticker": "PRU",
-      "date": "2026-08-10",
-      "field": "netDebtEbitda",
-      "prev": 0.9,
-      "curr": 3.4,
-      "relChangePct": 277.78
-    },
-    {
-      "ticker": "XEL",
-      "date": "2026-08-03",
-      "field": "revGrowthTTM",
-      "prev": 2.9,
-      "curr": -5.1,
-      "relChangePct": -275.86
-    },
-    {
-      "ticker": "INTC",
-      "date": "2026-04-27",
-      "field": "revGrowthTTM",
-      "prev": -4.1,
-      "curr": 7.2,
-      "relChangePct": 275.61
-    },
-    {
-      "ticker": "CCR.L",
-      "date": "2026-06-15",
-      "field": "marginTrend3y",
-      "prev": -0.4,
-      "curr": 0.7,
-      "relChangePct": 275.0
-    },
-    {
-      "ticker": "BG",
-      "date": "2026-07-30",
-      "field": "opMargin",
-      "prev": 1.2,
-      "curr": 4.5,
-      "relChangePct": 275.0
-    },
-    {
-      "ticker": "PRU",
-      "date": "2026-11-06",
-      "field": "netDebtEbitda",
-      "prev": 0.8,
-      "curr": 3,
-      "relChangePct": 275.0
-    },
-    {
-      "ticker": "VCT.L",
-      "date": "2026-12-22",
-      "field": "sharesYoYChange",
-      "prev": 0.4,
-      "curr": -0.7,
-      "relChangePct": -275.0
-    },
-    {
-      "ticker": "FDS",
-      "date": "2026-10-26",
-      "field": "marginTrend3y",
-      "prev": 2.1,
-      "curr": -3.6,
-      "relChangePct": -271.43
-    },
-    {
-      "ticker": "CMS",
-      "date": "2026-11-03",
-      "field": "sharesYoYChange",
-      "prev": 0.7,
-      "curr": 2.6,
-      "relChangePct": 271.43
-    },
-    {
-      "ticker": "AFL",
-      "date": "2026-11-06",
-      "field": "epsGrowthTTM",
-      "prev": 46.8,
-      "curr": -80.2,
-      "relChangePct": -271.37
-    },
-    {
-      "ticker": "COHR",
-      "date": "2026-08-18",
-      "field": "revTrend3y",
-      "prev": 4,
-      "curr": 14.8,
-      "relChangePct": 270.0
-    },
-    {
-      "ticker": "ABF.L",
-      "date": "2026-11-06",
-      "field": "marginTrend3y",
-      "prev": 1.3,
-      "curr": -2.2,
-      "relChangePct": -269.23
-    },
-    {
-      "ticker": "INTC",
-      "date": "2026-07-27",
-      "field": "roic",
-      "prev": -2.9,
-      "curr": -10.7,
-      "relChangePct": -268.97
-    },
-    {
-      "ticker": "VCT.L",
-      "date": "2026-12-22",
-      "field": "revTrend3y",
-      "prev": -1.6,
-      "curr": 2.7,
-      "relChangePct": 268.75
-    },
-    {
-      "ticker": "TSCO",
-      "date": "2026-04-22",
-      "field": "epsGrowthTTM",
-      "prev": -2.2,
-      "curr": -8.1,
-      "relChangePct": -268.18
-    },
-    {
-      "ticker": "PRU",
-      "date": "2026-05-11",
-      "field": "netDebtEbitda",
-      "prev": 0.9,
-      "curr": 3.3,
-      "relChangePct": 266.67
-    },
-    {
-      "ticker": "YOU.L",
-      "date": "2026-11-06",
-      "field": "fcf",
-      "prev": 6,
-      "curr": 22,
-      "relChangePct": 266.67
-    },
-    {
-      "ticker": "MAR",
-      "date": "2026-05-08",
-      "field": "opMargin",
-      "prev": 16.1,
-      "curr": 59,
-      "relChangePct": 266.46
-    },
-    {
-      "ticker": "EIX",
-      "date": "2026-11-02",
-      "field": "revGrowthTTM",
-      "prev": -4.1,
-      "curr": -15,
-      "relChangePct": -265.85
-    },
-    {
-      "ticker": "MAR",
-      "date": "2026-11-04",
-      "field": "opMargin",
-      "prev": 18.2,
-      "curr": 66.2,
-      "relChangePct": 263.74
-    },
-    {
-      "ticker": "JKHY",
-      "date": "2026-09-07",
-      "field": "marginTrend3y",
-      "prev": 0.8,
-      "curr": 2.9,
-      "relChangePct": 262.5
-    },
-    {
-      "ticker": "APD",
-      "date": "2026-11-24",
-      "field": "revTrend3y",
-      "prev": -1.5,
-      "curr": 2.4,
-      "relChangePct": 260.0
-    },
-    {
-      "ticker": "HSBA.L",
-      "date": "2026-06-23",
-      "field": "revTrend3y",
-      "prev": 0.9,
-      "curr": 3.2,
-      "relChangePct": 255.56
-    },
-    {
-      "ticker": "JBL",
-      "date": "2026-10-28",
-      "field": "revTrend3y",
-      "prev": -4.9,
-      "curr": 7.6,
-      "relChangePct": 255.1
-    },
-    {
-      "ticker": "KKR",
-      "date": "2026-08-10",
-      "field": "revGrowthTTM",
-      "prev": 2.2,
-      "curr": 7.8,
-      "relChangePct": 254.55
-    },
-    {
-      "ticker": "GSK.L",
-      "date": "2026-07-30",
-      "field": "revGrowthTTM",
-      "prev": 1.5,
-      "curr": 5.3,
-      "relChangePct": 253.33
-    },
-    {
-      "ticker": "INTC",
-      "date": "2026-07-27",
-      "field": "revGrowthTTM",
-      "prev": 7.2,
-      "curr": 25.4,
-      "relChangePct": 252.78
-    },
-    {
-      "ticker": "MDLZ",
-      "date": "2026-07-30",
-      "field": "epsGrowthTTM",
-      "prev": 41.3,
-      "curr": 144.9,
-      "relChangePct": 250.85
-    },
-    {
-      "ticker": "WKP.L",
-      "date": "2026-06-23",
-      "field": "marginTrend3y",
-      "prev": -1.2,
-      "curr": -4.2,
-      "relChangePct": -250.0
-    },
-    {
-      "ticker": "SCT.L",
-      "date": "2026-10-29",
-      "field": "marginTrend3y",
-      "prev": 3.4,
-      "curr": -5.1,
-      "relChangePct": -250.0
-    },
-    {
-      "ticker": "UU.L",
-      "date": "2026-06-23",
-      "field": "marginTrend3y",
-      "prev": 4.9,
-      "curr": 17.1,
-      "relChangePct": 248.98
-    },
-    {
-      "ticker": "CNP",
-      "date": "2026-07-30",
-      "field": "epsGrowthTTM",
-      "prev": 6.7,
-      "curr": 23.3,
-      "relChangePct": 247.76
-    },
-    {
-      "ticker": "HFD.L",
-      "date": "2026-08-10",
-      "field": "sharesYoYChange",
-      "prev": 0.7,
-      "curr": -1,
-      "relChangePct": -242.86
-    },
-    {
-      "ticker": "TDG",
-      "date": "2026-11-12",
-      "field": "sharesYoYChange",
-      "prev": 0.7,
-      "curr": -1,
-      "relChangePct": -242.86
-    },
-    {
-      "ticker": "APA",
-      "date": "2026-11-06",
-      "field": "revGrowthTTM",
-      "prev": 9.2,
-      "curr": 31.5,
-      "relChangePct": 242.39
-    },
-    {
-      "ticker": "V",
-      "date": "2026-07-10",
-      "field": "sharesYoYChange",
-      "prev": -2.5,
-      "curr": -8.5,
-      "relChangePct": -240.0
-    },
-    {
-      "ticker": "CHRT.L",
-      "date": "2026-08-25",
-      "field": "fcf",
-      "prev": 5,
-      "curr": -7,
-      "relChangePct": -240.0
-    },
-    {
-      "ticker": "LII",
-      "date": "2026-10-30",
-      "field": "revGrowthTTM",
-      "prev": 3,
-      "curr": 10.2,
-      "relChangePct": 240.0
-    },
-    {
-      "ticker": "INTC",
-      "date": "2026-07-27",
-      "field": "netMargin",
-      "prev": -5.9,
-      "curr": -19.8,
-      "relChangePct": -235.59
-    },
-    {
-      "ticker": "PAY.L",
-      "date": "2026-11-25",
-      "field": "netDebtEbitda",
-      "prev": 0.3,
-      "curr": -0.4,
-      "relChangePct": -233.33
-    },
-    {
-      "ticker": "III.L",
-      "date": "2026-06-10",
-      "field": "revTrend3y",
-      "prev": 3.3,
-      "curr": 10.9,
-      "relChangePct": 230.3
-    },
-    {
-      "ticker": "DLR",
-      "date": "2026-04-27",
-      "field": "epsGrowthTTM",
-      "prev": -53.4,
-      "curr": 69.4,
-      "relChangePct": 229.96
-    },
-    {
-      "ticker": "SPGI",
-      "date": "2026-10-30",
-      "field": "revGrowthTTM",
-      "prev": -5.4,
-      "curr": 6.8,
-      "relChangePct": 225.93
-    },
-    {
-      "ticker": "VP.L",
-      "date": "2026-06-19",
-      "field": "revTrend3y",
-      "prev": 0.8,
-      "curr": -1,
-      "relChangePct": -225.0
-    },
-    {
-      "ticker": "ZTS",
-      "date": "2026-11-09",
-      "field": "revGrowthTTM",
-      "prev": -0.4,
-      "curr": -1.3,
-      "relChangePct": -225.0
-    },
-    {
-      "ticker": "F",
-      "date": "2026-07-30",
-      "field": "fcf",
-      "prev": -2248,
-      "curr": -7289,
-      "relChangePct": -224.24
-    },
-    {
-      "ticker": "RICA.L",
-      "date": "2026-11-11",
-      "field": "opMargin",
-      "prev": 25.4,
-      "curr": 82.3,
-      "relChangePct": 224.02
-    },
-    {
-      "ticker": "FCX",
-      "date": "2026-04-27",
-      "field": "epsGrowthTTM",
-      "prev": 47.7,
-      "curr": 154.0,
-      "relChangePct": 222.85
-    },
-    {
-      "ticker": "HST",
-      "date": "2026-11-06",
-      "field": "currentRatio",
-      "prev": 1.67,
-      "curr": 5.39,
-      "relChangePct": 222.75
-    },
-    {
-      "ticker": "DOC",
-      "date": "2026-11-06",
-      "field": "currentRatio",
-      "prev": 0.46,
-      "curr": 1.48,
-      "relChangePct": 221.74
-    },
-    {
-      "ticker": "SBRY.L",
-      "date": "2026-04-24",
-      "field": "fcf",
-      "prev": 393.0,
-      "curr": -475.0,
-      "relChangePct": -220.87
-    },
-    {
-      "ticker": "STX",
-      "date": "2026-08-06",
-      "field": "revTrend3y",
-      "prev": 7.2,
-      "curr": 23,
-      "relChangePct": 219.44
-    },
-    {
-      "ticker": "WRB",
-      "date": "2026-04-23",
-      "field": "epsGrowthTTM",
-      "prev": -21.8,
-      "curr": 26.0,
-      "relChangePct": 219.27
-    },
-    {
-      "ticker": "ACGL",
-      "date": "2026-07-30",
-      "field": "revGrowthTTM",
-      "prev": -3.3,
-      "curr": -10.5,
-      "relChangePct": -218.18
-    },
-    {
-      "ticker": "APD",
-      "date": "2026-11-24",
-      "field": "interestCover",
-      "prev": 1.1,
-      "curr": 3.5,
-      "relChangePct": 218.18
-    },
-    {
-      "ticker": "FDEV.L",
-      "date": "2026-10-23",
-      "field": "revTrend3y",
-      "prev": -4.7,
-      "curr": 5.5,
-      "relChangePct": 217.02
-    },
-    {
-      "ticker": "FE",
-      "date": "2026-10-30",
-      "field": "epsGrowthTTM",
-      "prev": 8.3,
-      "curr": 26.3,
-      "relChangePct": 216.87
-    },
-    {
-      "ticker": "CASY",
-      "date": "2026-06-24",
-      "field": "revTrend3y",
-      "prev": 1.8,
-      "curr": 5.7,
-      "relChangePct": 216.67
-    },
-    {
-      "ticker": "CNC",
-      "date": "2026-10-29",
-      "field": "opMargin",
-      "prev": -0.6,
-      "curr": 0.7,
-      "relChangePct": 216.67
-    },
-    {
-      "ticker": "CMCSA",
-      "date": "2026-07-27",
-      "field": "fcf",
-      "prev": 4013,
-      "curr": 12698,
-      "relChangePct": 216.42
-    },
-    {
-      "ticker": "TEL",
-      "date": "2026-11-11",
-      "field": "revTrend3y",
-      "prev": 2.5,
-      "curr": 7.9,
-      "relChangePct": 216.0
-    },
-    {
-      "ticker": "LRCX",
-      "date": "2026-08-11",
-      "field": "marginTrend3y",
-      "prev": 2.1,
-      "curr": 6.6,
-      "relChangePct": 214.29
-    },
-    {
-      "ticker": "FRES.L",
-      "date": "2026-04-21",
-      "field": "marginTrend3y",
-      "prev": 14.1,
-      "curr": 44.1,
-      "relChangePct": 212.77
-    },
-    {
-      "ticker": "CBG.L",
-      "date": "2026-11-11",
-      "field": "opMargin",
-      "prev": 6.6,
-      "curr": -7.4,
-      "relChangePct": -212.12
-    },
-    {
-      "ticker": "BLND.L",
-      "date": "2026-06-12",
-      "field": "revTrend3y",
-      "prev": 2.8,
-      "curr": -3.1,
-      "relChangePct": -210.71
-    },
-    {
-      "ticker": "PCAR",
-      "date": "2026-05-01",
-      "field": "currentRatio",
-      "prev": 1.79,
-      "curr": 5.56,
-      "relChangePct": 210.61
-    },
-    {
-      "ticker": "MMM",
-      "date": "2026-04-23",
-      "field": "fcf",
-      "prev": 749.0,
-      "curr": 2322.0,
-      "relChangePct": 210.01
-    },
-    {
-      "ticker": "BRK-B",
-      "date": "2026-08-14",
-      "field": "epsGrowthTTM",
-      "prev": -99.8,
-      "curr": 107.8,
-      "relChangePct": 208.02
-    },
-    {
-      "ticker": "STZ",
-      "date": "2026-04-24",
-      "field": "revTrend3y",
-      "prev": 2.6,
-      "curr": -2.8,
-      "relChangePct": -207.69
-    },
-    {
-      "ticker": "PG",
-      "date": "2026-04-27",
-      "field": "epsGrowthTTM",
-      "prev": -5.4,
-      "curr": 5.8,
-      "relChangePct": 207.41
-    },
-    {
-      "ticker": "FICO",
-      "date": "2026-11-09",
-      "field": "sharesYoYChange",
-      "prev": -2.1,
-      "curr": -6.4,
-      "relChangePct": -204.76
-    },
-    {
-      "ticker": "ROK",
-      "date": "2026-11-16",
-      "field": "revTrend3y",
-      "prev": -2.7,
-      "curr": 2.8,
-      "relChangePct": 203.7
-    },
-    {
-      "ticker": "PCAR",
-      "date": "2026-07-31",
-      "field": "currentRatio",
-      "prev": 1.82,
-      "curr": 5.52,
-      "relChangePct": 203.3
-    },
-    {
-      "ticker": "CME",
-      "date": "2026-04-27",
-      "field": "netDebtEbitda",
-      "prev": 0.1,
-      "curr": 0.3,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "AVB",
-      "date": "2026-05-11",
-      "field": "piotroskiF",
-      "prev": 1,
-      "curr": 3,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "PKG",
-      "date": "2026-05-11",
-      "field": "piotroskiF",
-      "prev": 1,
-      "curr": 3,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "WKP.L",
-      "date": "2026-06-12",
-      "field": "sharesYoYChange",
-      "prev": 0.3,
-      "curr": -0.3,
-      "relChangePct": -200.0
-    },
-    {
-      "ticker": "DCC.L",
-      "date": "2026-06-19",
-      "field": "marginTrend3y",
-      "prev": 0.3,
-      "curr": 0.9,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "CSGP",
-      "date": "2026-07-30",
-      "field": "roic",
-      "prev": 0.3,
-      "curr": 0.9,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "CSGP",
-      "date": "2026-07-30",
-      "field": "netMargin",
-      "prev": 0.7,
-      "curr": 2.1,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "OMC",
-      "date": "2026-07-31",
-      "field": "piotroskiF",
-      "prev": 1,
-      "curr": 3,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "AVB",
-      "date": "2026-08-03",
-      "field": "piotroskiF",
-      "prev": 1,
-      "curr": 3,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "WRB",
-      "date": "2026-08-03",
-      "field": "netDebtEbitda",
-      "prev": -0.1,
-      "curr": -0.3,
-      "relChangePct": -200.0
-    },
-    {
-      "ticker": "PKG",
-      "date": "2026-08-10",
-      "field": "piotroskiF",
-      "prev": 1,
-      "curr": 3,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "CHRT.L",
-      "date": "2026-08-20",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 6,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "SPG",
-      "date": "2026-10-02",
-      "field": "piotroskiF",
-      "prev": 1,
-      "curr": 3,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "ENOG.L",
-      "date": "2026-10-08",
-      "field": "piotroskiF",
-      "prev": 1,
-      "curr": 3,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "CTVA",
-      "date": "2026-10-12",
-      "field": "netDebtEbitda",
-      "prev": 1.4,
-      "curr": 4.2,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "IBST.L",
-      "date": "2026-10-16",
-      "field": "piotroskiF",
-      "prev": 1,
-      "curr": 3,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "CCR.L",
-      "date": "2026-11-02",
-      "field": "roic",
-      "prev": 0.6,
-      "curr": 1.8,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "BLK",
-      "date": "2026-11-06",
-      "field": "netDebtEbitda",
-      "prev": 0.1,
-      "curr": -0.1,
-      "relChangePct": -200.0
-    },
-    {
-      "ticker": "BA",
-      "date": "2026-11-11",
-      "field": "opMargin",
-      "prev": 0.3,
-      "curr": -0.3,
-      "relChangePct": -200.0
-    },
-    {
-      "ticker": "FDEV.L",
-      "date": "2026-11-26",
-      "field": "netDebtEbitda",
-      "prev": -0.6,
-      "curr": -1.8,
-      "relChangePct": -200.0
-    },
-    {
-      "ticker": "YUM",
-      "date": "2026-12-02",
-      "field": "piotroskiF",
-      "prev": 1,
-      "curr": 3,
-      "relChangePct": 200.0
-    },
-    {
-      "ticker": "ES",
-      "date": "2026-11-09",
-      "field": "fcf",
-      "prev": 812,
-      "curr": -798,
-      "relChangePct": -198.28
-    },
-    {
-      "ticker": "MCK",
-      "date": "2026-11-06",
-      "field": "epsGrowthTTM",
-      "prev": -17.6,
-      "curr": 17,
-      "relChangePct": 196.59
-    },
-    {
-      "ticker": "CERT",
-      "date": "2026-05-14",
-      "field": "opMargin",
-      "prev": -4,
-      "curr": 3.8,
-      "relChangePct": 195.0
-    },
-    {
-      "ticker": "LEN",
-      "date": "2026-06-15",
-      "field": "netDebtEbitda",
-      "prev": -2,
-      "curr": 1.9,
-      "relChangePct": 195.0
-    },
-    {
-      "ticker": "IBST.L",
-      "date": "2026-11-11",
-      "field": "opMargin",
-      "prev": 1.7,
-      "curr": 5,
-      "relChangePct": 194.12
-    },
-    {
-      "ticker": "BRK-B",
-      "date": "2026-08-12",
-      "field": "epsGrowthTTM",
-      "prev": 107.8,
-      "curr": -99.8,
-      "relChangePct": -192.58
-    },
-    {
-      "ticker": "ALB",
-      "date": "2026-11-06",
-      "field": "netMargin",
-      "prev": 3.8,
-      "curr": 11.1,
-      "relChangePct": 192.11
-    },
-    {
-      "ticker": "DHI",
-      "date": "2026-11-20",
-      "field": "revTrend3y",
-      "prev": -1.2,
-      "curr": -3.5,
-      "relChangePct": -191.67
-    },
-    {
-      "ticker": "PLD",
-      "date": "2026-10-19",
-      "field": "revGrowthTTM",
-      "prev": 3.5,
-      "curr": 10.2,
-      "relChangePct": 191.43
-    },
-    {
-      "ticker": "PCAR",
-      "date": "2026-11-02",
-      "field": "currentRatio",
-      "prev": 1.88,
-      "curr": 5.47,
-      "relChangePct": 190.96
-    },
-    {
-      "ticker": "MGM",
-      "date": "2026-10-30",
-      "field": "revGrowthTTM",
-      "prev": 1,
-      "curr": -0.9,
-      "relChangePct": -190.0
-    },
-    {
-      "ticker": "AAL.L",
-      "date": "2026-09-03",
-      "field": "sharesYoYChange",
-      "prev": -6.7,
-      "curr": 6,
-      "relChangePct": 189.55
-    },
-    {
-      "ticker": "GEV",
-      "date": "2026-04-27",
-      "field": "opMargin",
-      "prev": 1.9,
-      "curr": 5.5,
-      "relChangePct": 189.47
-    },
-    {
-      "ticker": "FGP.L",
-      "date": "2026-11-11",
-      "field": "opMargin",
-      "prev": 0.9,
-      "curr": 2.6,
-      "relChangePct": 188.89
-    },
-    {
-      "ticker": "MTO.L",
-      "date": "2026-06-23",
-      "field": "marginTrend3y",
-      "prev": 0.7,
-      "curr": -0.6,
-      "relChangePct": -185.71
-    },
-    {
-      "ticker": "NWS",
-      "date": "2026-08-10",
-      "field": "sharesYoYChange",
-      "prev": -0.7,
-      "curr": -2,
-      "relChangePct": -185.71
-    },
-    {
-      "ticker": "NWSA",
-      "date": "2026-08-10",
-      "field": "sharesYoYChange",
-      "prev": -0.7,
-      "curr": -2,
-      "relChangePct": -185.71
-    },
-    {
-      "ticker": "HAS.L",
-      "date": "2026-09-23",
-      "field": "opMargin",
-      "prev": -1.3,
-      "curr": 1.1,
-      "relChangePct": 184.62
-    },
-    {
-      "ticker": "SATS",
-      "date": "2026-05-13",
-      "field": "fcf",
-      "prev": 543,
-      "curr": -458,
-      "relChangePct": -184.35
-    },
-    {
-      "ticker": "FCX",
-      "date": "2026-07-27",
-      "field": "revGrowthTTM",
-      "prev": 8.8,
-      "curr": -7.3,
-      "relChangePct": -182.95
-    },
-    {
-      "ticker": "CB",
-      "date": "2026-04-23",
-      "field": "epsGrowthTTM",
-      "prev": 27.9,
-      "curr": 78.7,
-      "relChangePct": 182.08
-    },
-    {
-      "ticker": "SMIN.L",
-      "date": "2026-09-24",
-      "field": "gpa",
-      "prev": 0.068,
-      "curr": 0.191,
-      "relChangePct": 180.88
-    },
-    {
-      "ticker": "WST",
-      "date": "2026-04-27",
-      "field": "revGrowthTTM",
-      "prev": 7.5,
-      "curr": 21.0,
-      "relChangePct": 180.0
-    },
-    {
-      "ticker": "A",
-      "date": "2026-12-22",
-      "field": "marginTrend3y",
-      "prev": 1.5,
-      "curr": -1.2,
-      "relChangePct": -180.0
-    },
-    {
-      "ticker": "SMIN.L",
-      "date": "2026-09-24",
-      "field": "grossMargin",
-      "prev": 14.9,
-      "curr": 41.7,
-      "relChangePct": 179.87
-    },
-    {
-      "ticker": "BKR",
-      "date": "2026-04-27",
-      "field": "fcf",
-      "prev": 1127.0,
-      "curr": 3151.0,
-      "relChangePct": 179.59
-    },
-    {
-      "ticker": "TKO",
-      "date": "2026-06-10",
-      "field": "marketCap",
-      "prev": 14136,
-      "curr": 39415,
-      "relChangePct": 178.83
-    },
-    {
-      "ticker": "COIN",
-      "date": "2026-08-03",
-      "field": "opMargin",
-      "prev": -5,
-      "curr": -13.9,
-      "relChangePct": -178.0
-    },
-    {
-      "ticker": "BLND.L",
-      "date": "2026-06-12",
-      "field": "marginTrend3y",
-      "prev": -0.9,
-      "curr": -2.5,
-      "relChangePct": -177.78
-    },
-    {
-      "ticker": "AFL",
-      "date": "2026-05-08",
-      "field": "netDebtEbitda",
-      "prev": 0.4,
-      "curr": 1.1,
-      "relChangePct": 175.0
-    },
-    {
-      "ticker": "MCHP",
-      "date": "2026-06-10",
-      "field": "sharesYoYChange",
-      "prev": -2,
-      "curr": 1.5,
-      "relChangePct": 175.0
-    },
-    {
-      "ticker": "AZO",
-      "date": "2026-10-29",
-      "field": "marginTrend3y",
-      "prev": -0.8,
-      "curr": -2.2,
-      "relChangePct": -175.0
-    },
-    {
-      "ticker": "INCY",
-      "date": "2026-11-02",
-      "field": "opMargin",
-      "prev": -45.4,
-      "curr": 33.7,
-      "relChangePct": 174.23
-    },
-    {
-      "ticker": "CNC",
-      "date": "2026-11-11",
-      "field": "opMargin",
-      "prev": 0.7,
-      "curr": 1.9,
-      "relChangePct": 171.43
-    },
-    {
-      "ticker": "BRBY.L",
-      "date": "2026-11-16",
-      "field": "roic",
-      "prev": 2.1,
-      "curr": 5.7,
-      "relChangePct": 171.43
-    },
-    {
-      "ticker": "HON",
-      "date": "2026-07-27",
-      "field": "revGrowthTTM",
-      "prev": -6.1,
-      "curr": 4.3,
-      "relChangePct": 170.49
-    },
-    {
-      "ticker": "GEV",
-      "date": "2026-04-23",
-      "field": "epsGrowthTTM",
-      "prev": 671.7,
-      "curr": 1816.5,
-      "relChangePct": 170.43
-    },
-    {
-      "ticker": "HFD.L",
-      "date": "2026-08-10",
-      "field": "interestCover",
-      "prev": 2,
-      "curr": 5.4,
-      "relChangePct": 170.0
-    },
-    {
-      "ticker": "ALL",
-      "date": "2026-11-06",
-      "field": "epsGrowthTTM",
-      "prev": 61.2,
-      "curr": -42.4,
-      "relChangePct": -169.28
-    },
-    {
-      "ticker": "ALB",
-      "date": "2026-11-06",
-      "field": "roic",
-      "prev": 2.6,
-      "curr": 7,
-      "relChangePct": 169.23
-    },
-    {
-      "ticker": "AVB",
-      "date": "2026-07-16",
-      "field": "marketCap",
-      "prev": 27222,
-      "curr": 73042,
-      "relChangePct": 168.32
-    },
-    {
-      "ticker": "STLD",
-      "date": "2026-04-22",
-      "field": "epsGrowthTTM",
-      "prev": 34.7,
-      "curr": 93.1,
-      "relChangePct": 168.3
-    },
-    {
-      "ticker": "ARES",
-      "date": "2026-09-28",
-      "field": "grossMargin",
-      "prev": 37.4,
-      "curr": 100,
-      "relChangePct": 167.38
-    },
-    {
-      "ticker": "WRB",
-      "date": "2026-04-23",
-      "field": "revGrowthTTM",
-      "prev": 1.5,
-      "curr": 4.0,
-      "relChangePct": 166.67
-    },
-    {
-      "ticker": "WTB.L",
-      "date": "2026-06-10",
-      "field": "marginTrend3y",
-      "prev": 0.9,
-      "curr": -0.6,
-      "relChangePct": -166.67
-    },
-    {
-      "ticker": "PNN.L",
-      "date": "2026-06-19",
-      "field": "interestCover",
-      "prev": 0.6,
-      "curr": 1.6,
-      "relChangePct": 166.67
-    },
-    {
-      "ticker": "MU",
-      "date": "2026-10-26",
-      "field": "sharesYoYChange",
-      "prev": 0.6,
-      "curr": 1.6,
-      "relChangePct": 166.67
-    },
-    {
-      "ticker": "COR",
-      "date": "2026-11-06",
-      "field": "fcf",
-      "prev": 677,
-      "curr": 1790,
-      "relChangePct": 164.4
-    },
-    {
-      "ticker": "FRAS.L",
-      "date": "2026-08-20",
-      "field": "opMargin",
-      "prev": 5.3,
-      "curr": 14,
-      "relChangePct": 164.15
-    },
-    {
-      "ticker": "MET",
-      "date": "2026-11-06",
-      "field": "opMargin",
-      "prev": 5.5,
-      "curr": 14.5,
-      "relChangePct": 163.64
-    },
-    {
-      "ticker": "DIS",
-      "date": "2026-11-19",
-      "field": "sharesYoYChange",
-      "prev": -1.1,
-      "curr": -2.9,
-      "relChangePct": -163.64
-    },
-    {
-      "ticker": "BA",
-      "date": "2026-04-23",
-      "field": "opMargin",
-      "prev": -3.2,
-      "curr": 2.0,
-      "relChangePct": 162.5
-    },
-    {
-      "ticker": "PAY.L",
-      "date": "2026-11-25",
-      "field": "revGrowthTTM",
-      "prev": 10.3,
-      "curr": -6.3,
-      "relChangePct": -161.17
-    },
-    {
-      "ticker": "SFR.L",
-      "date": "2026-07-24",
-      "field": "marginTrend3y",
-      "prev": -1.8,
-      "curr": -4.7,
-      "relChangePct": -161.11
-    },
-    {
-      "ticker": "PAYX",
-      "date": "2026-07-21",
-      "field": "marginTrend3y",
-      "prev": -1,
-      "curr": -2.6,
-      "relChangePct": -160.0
-    },
-    {
-      "ticker": "F",
-      "date": "2026-07-30",
-      "field": "revGrowthTTM",
-      "prev": 6.4,
-      "curr": -3.8,
-      "relChangePct": -159.37
-    },
-    {
-      "ticker": "VP.L",
-      "date": "2026-06-19",
-      "field": "marginTrend3y",
-      "prev": -4.4,
-      "curr": -11.4,
-      "relChangePct": -159.09
-    },
-    {
-      "ticker": "INTC",
-      "date": "2026-07-27",
-      "field": "fcf",
-      "prev": -8301,
-      "curr": 4866,
-      "relChangePct": 158.62
-    },
-    {
-      "ticker": "EXR",
-      "date": "2026-07-30",
-      "field": "epsGrowthTTM",
-      "prev": -10.6,
-      "curr": 6.2,
-      "relChangePct": 158.49
-    },
-    {
-      "ticker": "SNPS",
-      "date": "2026-12-21",
-      "field": "sharesYoYChange",
-      "prev": 6.2,
-      "curr": 16,
-      "relChangePct": 158.06
-    },
-    {
-      "ticker": "FRAS.L",
-      "date": "2026-08-20",
-      "field": "fcf",
-      "prev": -99,
-      "curr": 57,
-      "relChangePct": 157.58
-    },
-    {
-      "ticker": "NRG",
-      "date": "2026-05-08",
-      "field": "netDebtEbitda",
-      "prev": 4,
-      "curr": 10.3,
-      "relChangePct": 157.5
-    },
-    {
-      "ticker": "SGRO.L",
-      "date": "2026-08-03",
-      "field": "fcf",
-      "prev": 117,
-      "curr": 301,
-      "relChangePct": 157.26
-    },
-    {
-      "ticker": "URI",
-      "date": "2026-04-24",
-      "field": "revGrowthTTM",
-      "prev": 2.8,
-      "curr": 7.2,
-      "relChangePct": 157.14
-    },
-    {
-      "ticker": "SJM",
-      "date": "2026-06-18",
-      "field": "marginTrend3y",
-      "prev": 5.1,
-      "curr": -2.9,
-      "relChangePct": -156.86
-    },
-    {
-      "ticker": "BDX",
-      "date": "2026-08-10",
-      "field": "revGrowthTTM",
-      "prev": -9.5,
-      "curr": 5.4,
-      "relChangePct": 156.84
-    },
-    {
-      "ticker": "GEHC",
-      "date": "2026-07-31",
-      "field": "epsGrowthTTM",
-      "prev": -30.9,
-      "curr": 16.8,
-      "relChangePct": 154.37
-    },
-    {
-      "ticker": "PLD",
-      "date": "2026-05-03",
-      "field": "currentRatio",
-      "prev": 0.21,
-      "curr": 0.53,
-      "relChangePct": 152.38
-    },
-    {
-      "ticker": "MGM",
-      "date": "2026-11-11",
-      "field": "opMargin",
-      "prev": 2.3,
-      "curr": 5.8,
-      "relChangePct": 152.17
-    },
-    {
-      "ticker": "BDX",
-      "date": "2026-11-26",
-      "field": "revGrowthTTM",
-      "prev": -10.5,
-      "curr": 5.4,
-      "relChangePct": 151.43
-    },
-    {
-      "ticker": "PRU",
-      "date": "2026-05-11",
-      "field": "revGrowthTTM",
-      "prev": 6.1,
-      "curr": 15.3,
-      "relChangePct": 150.82
-    },
-    {
-      "ticker": "RTO.L",
-      "date": "2026-05-08",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "GIS",
-      "date": "2026-07-06",
-      "field": "revTrend3y",
-      "prev": -1,
-      "curr": -2.5,
-      "relChangePct": -150.0
-    },
-    {
-      "ticker": "NKE",
-      "date": "2026-07-17",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "SCT.L",
-      "date": "2026-08-28",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "PCG",
-      "date": "2026-08-31",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "SMCI",
-      "date": "2026-09-02",
-      "field": "sharesYoYChange",
-      "prev": 4.4,
-      "curr": 11,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "FUTR.L",
-      "date": "2026-09-03",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "DGE.L",
-      "date": "2026-09-07",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "MTD",
-      "date": "2026-09-15",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "FDM.L",
-      "date": "2026-09-17",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "GNRC",
-      "date": "2026-09-30",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "NWSA",
-      "date": "2026-10-02",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "GPN",
-      "date": "2026-10-07",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "SVT.L",
-      "date": "2026-10-13",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "MAA",
-      "date": "2026-10-19",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "HPE",
-      "date": "2026-10-20",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "GAW.L",
-      "date": "2026-10-22",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "IR",
-      "date": "2026-10-22",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "CPB",
-      "date": "2026-10-23",
-      "field": "marginTrend3y",
-      "prev": -0.8,
-      "curr": -2,
-      "relChangePct": -150.0
-    },
-    {
-      "ticker": "MAA",
-      "date": "2026-10-23",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "MRK",
-      "date": "2026-10-26",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "SHEL.L",
-      "date": "2026-10-26",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "MCD",
-      "date": "2026-10-27",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "JNJ",
-      "date": "2026-11-03",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
-    },
-    {
-      "ticker": "RTO.L",
-      "date": "2026-11-09",
-      "field": "piotroskiF",
-      "prev": 2,
-      "curr": 5,
-      "relChangePct": 150.0
     }
   ],
   "summary": {
     "byField": {
-      "piotroskiF": 1336,
+      "piotroskiF": 1340,
       "opMargin": 1036,
-      "fcf": 682,
+      "fcf": 718,
+      "revTrend3y": 690,
+      "marginTrend3y": 609,
       "netDebtEbitda": 439,
       "revGrowthTTM": 249,
       "epsGrowthTTM": 232,
+      "interestCover": 197,
       "gpa": 184,
       "currentRatio": 170,
-      "interestCover": 168,
       "grossMargin": 154,
       "sharesYoYChange": 126,
-      "revTrend3y": 124,
       "netMargin": 106,
-      "marginTrend3y": 105,
       "roic": 94,
       "marketCap": 48
     },
     "byTicker": {
-      "BTRW.L": 61,
-      "CTVA": 30,
-      "V": 30,
-      "PAY.L": 28,
-      "FDEV.L": 28,
-      "WAT": 25,
-      "INTC": 24,
-      "LVS": 24,
-      "FCX": 24,
-      "PRU": 24,
-      "MDLZ": 23,
-      "EQT": 22,
-      "GLW": 22,
-      "PKG": 21,
-      "CB": 21,
-      "AJG": 21,
-      "VRSN": 21,
-      "INVH": 20,
-      "PCG": 20,
-      "HLT": 20
+      "BTRW.L": 63,
+      "CTVA": 31,
+      "V": 31,
+      "PAY.L": 30,
+      "FDEV.L": 30,
+      "LVS": 26,
+      "INTC": 26,
+      "WAT": 26,
+      "FCX": 25,
+      "PRU": 25,
+      "MDLZ": 25,
+      "EQT": 24,
+      "GLW": 24,
+      "AJG": 23,
+      "PKG": 23,
+      "VRSN": 23,
+      "HLT": 22,
+      "CB": 22,
+      "DHI": 22,
+      "INVH": 21
     },
-    "newFilingUpdates": 9995,
+    "newFilingUpdates": 9999,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 27.5
+    "eventsPerPairAvg": 33.29
   }
 }
