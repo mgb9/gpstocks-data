@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-28",
+  "lastUpdated": "2026-12-29",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -13,7 +13,7 @@
     "regime": "Normal",
     "rulesVersion": "3.1"
   },
-  "cashBalance": 7999.55,
+  "cashBalance": 8472.22,
   "positions": [
     {
       "id": "ad0eb0ba",
@@ -31,27 +31,8 @@
       "positionPct": 5.0,
       "stopLossPrice": 89.488,
       "reviewDate": "2027-03-04",
-      "lastSeen": "2026-12-28",
-      "lastPrice": 107.53
-    },
-    {
-      "id": "c0069601",
-      "ticker": "EOG",
-      "company": "EOG Resources, Inc.",
-      "sector": "Energy",
-      "homeIndex": "spy",
-      "entryDate": "2026-12-10",
-      "entryPrice": 150.11,
-      "scoreAtEntry": 86,
-      "labelAtEntry": "Buy Now",
-      "costBasis": 479.34,
-      "cashCommitted": 480.54,
-      "entryFee": 1.2,
-      "positionPct": 5.0,
-      "stopLossPrice": 120.088,
-      "reviewDate": "2027-03-10",
-      "lastSeen": "2026-12-28",
-      "lastPrice": 147.72
+      "lastSeen": "2026-12-29",
+      "lastPrice": 108.33
     },
     {
       "id": "f634d08c",
@@ -65,7 +46,7 @@
       "labelAtEntry": "Buy Now",
       "costBasis": 466.23,
       "lastPrice": 36.5,
-      "lastSeen": "2026-12-28",
+      "lastSeen": "2026-12-29",
       "cashCommitted": 469.75,
       "entryFee": 3.52,
       "positionPct": 5.0,
@@ -1165,6 +1146,27 @@
       "plPct": 1.36,
       "holdDays": 21,
       "positionPct": 5.0
+    },
+    {
+      "id": "c0069601",
+      "ticker": "EOG",
+      "company": "EOG Resources, Inc.",
+      "sector": "Energy",
+      "entryDate": "2026-12-10",
+      "entryPrice": 150.11,
+      "scoreAtEntry": 86,
+      "labelAtEntry": "Buy Now",
+      "exitDate": "2026-12-29",
+      "exitPrice": 148.39,
+      "exitReason": "label_changed_avoid",
+      "costBasis": 479.34,
+      "cashCommitted": 480.54,
+      "entryFee": 1.2,
+      "exitFee": 1.18,
+      "proceeds": 472.67,
+      "plPct": -1.64,
+      "holdDays": 19,
+      "positionPct": 5.0
     }
   ],
   "navHistory": [
@@ -2151,18 +2153,29 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2026-12-29",
+      "nav": 9398.61,
+      "benchmarkPrice": 138.03,
+      "segmentNav": {
+        "spy": 926.39,
+        "isf": 0.0,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -6.06,
+    "totalReturnPct": -6.01,
     "benchmarkReturnPct": 1.23,
-    "excessReturnPct": -7.28,
-    "annualizedReturnPct": -16.56,
-    "sharpe": -3.366,
+    "excessReturnPct": -7.24,
+    "annualizedReturnPct": -16.33,
+    "sharpe": -3.333,
     "maxDrawdownPct": -6.75,
-    "tradeCount": 52,
-    "winRatePct": 15.4,
+    "tradeCount": 53,
+    "winRatePct": 15.1,
     "avgHoldDays": 15.4,
-    "openPositions": 3
+    "openPositions": 2
   }
 }

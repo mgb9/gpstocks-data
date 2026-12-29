@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-28",
+  "asOf": "2026-12-29",
   "snapshots": 30,
   "observations": 99,
   "startScoreMin": 80,
@@ -15,11 +15,11 @@
       "droppedBelow50Pct": 0
     },
     "90": {
-      "n": 62,
-      "medianChange": -9.5,
-      "meanChange": -9.9,
-      "retentionAbove80Pct": 17.7,
-      "retentionAbove70Pct": 61.3,
+      "n": 63,
+      "medianChange": -9,
+      "meanChange": -9.8,
+      "retentionAbove80Pct": 17.5,
+      "retentionAbove70Pct": 61.9,
       "droppedBelow50Pct": 3.2
     },
     "180": {
@@ -49,15 +49,15 @@
     "30": [
       68,
       74,
-      78.5,
+      78,
       81,
       82
     ],
     "90": [
       60,
       67,
-      72.5,
-      78.75,
+      73,
+      78.5,
       81
     ],
     "180": [
@@ -92,11 +92,11 @@
           "droppedBelow50Pct": 0
         },
         "90": {
-          "n": 62,
-          "medianChange": -9.5,
-          "meanChange": -9.9,
-          "retentionAbove80Pct": 17.7,
-          "retentionAbove70Pct": 61.3,
+          "n": 63,
+          "medianChange": -9,
+          "meanChange": -9.8,
+          "retentionAbove80Pct": 17.5,
+          "retentionAbove70Pct": 61.9,
           "droppedBelow50Pct": 3.2
         },
         "180": {
@@ -138,11 +138,11 @@
           "droppedBelow50Pct": 0
         },
         "90": {
-          "n": 62,
-          "medianChange": -9.5,
-          "meanChange": -9.9,
-          "retentionAbove80Pct": 17.7,
-          "retentionAbove70Pct": 61.3,
+          "n": 63,
+          "medianChange": -9,
+          "meanChange": -9.8,
+          "retentionAbove80Pct": 17.5,
+          "retentionAbove70Pct": 61.9,
           "droppedBelow50Pct": 3.2
         },
         "180": {
@@ -184,11 +184,11 @@
           "droppedBelow50Pct": 0
         },
         "90": {
-          "n": 62,
-          "medianChange": -9.5,
-          "meanChange": -9.9,
-          "retentionAbove80Pct": 17.7,
-          "retentionAbove70Pct": 61.3,
+          "n": 63,
+          "medianChange": -9,
+          "meanChange": -9.8,
+          "retentionAbove80Pct": 17.5,
+          "retentionAbove70Pct": 61.9,
           "droppedBelow50Pct": 3.2
         },
         "180": {
@@ -226,7 +226,7 @@
   },
   "regressionBaseline": {
     "overallMean": 81.9,
-    "rho30": 0.715,
+    "rho30": 0.716,
     "expectedChange30": 0.5,
     "expectedChange90": 1.2,
     "expectedChange180": 1.6
