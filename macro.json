@@ -1,5 +1,5 @@
 {
-  "asOf": "2026-12-29T18:04:28Z",
+  "asOf": "2026-12-29T22:17:28Z",
   "series": {
     "VIXCLS": {
       "name": "VIX",
@@ -736,17 +736,13 @@
     "T10Y2Y": {
       "name": "10y-2y spread",
       "source": "Federal Reserve Board via FRED",
-      "latest": 0.19,
-      "latestDate": "2026-12-28",
-      "delta1mPct": 0.0,
-      "delta1yPct": -71.64179104477611,
-      "deltaYoYPct": -71.64179104477611,
-      "deltaYoYAbs": -0.48000000000000004,
+      "latest": 0.22,
+      "latestDate": "2026-12-29",
+      "delta1mPct": 15.789473684210526,
+      "delta1yPct": -67.16417910447761,
+      "deltaYoYPct": -67.16417910447761,
+      "deltaYoYAbs": -0.45000000000000007,
       "history": [
-        {
-          "date": "2026-04-09",
-          "value": 0.51
-        },
         {
           "date": "2026-04-10",
           "value": 0.5
@@ -1462,6 +1458,10 @@
         {
           "date": "2026-12-28",
           "value": 0.19
+        },
+        {
+          "date": "2026-12-29",
+          "value": 0.22
         }
       ]
     },
@@ -1469,16 +1469,12 @@
       "name": "US 10y yield",
       "source": "Federal Reserve Board via FRED",
       "latest": 5.04,
-      "latestDate": "2026-12-24",
-      "delta1mPct": 2.647657841140527,
-      "delta1yPct": 21.44578313253011,
-      "deltaYoYPct": 21.44578313253011,
-      "deltaYoYAbs": 0.8899999999999997,
+      "latestDate": "2026-12-28",
+      "delta1mPct": 2.2312373225152196,
+      "delta1yPct": 22.33009708737864,
+      "deltaYoYPct": 22.33009708737864,
+      "deltaYoYAbs": 0.9199999999999999,
       "history": [
-        {
-          "date": "2026-04-08",
-          "value": 4.29
-        },
         {
           "date": "2026-04-09",
           "value": 4.29
@@ -2193,6 +2189,10 @@
         },
         {
           "date": "2026-12-24",
+          "value": 5.04
+        },
+        {
+          "date": "2026-12-28",
           "value": 5.04
         }
       ]
@@ -5665,16 +5665,12 @@
       "name": "US 10y real yield",
       "source": "Federal Reserve Board via FRED",
       "latest": 2.87,
-      "latestDate": "2026-12-24",
-      "delta1mPct": 2.8673835125448055,
-      "delta1yPct": 50.26178010471205,
-      "deltaYoYPct": 50.26178010471205,
-      "deltaYoYAbs": 0.9600000000000002,
+      "latestDate": "2026-12-28",
+      "delta1mPct": 3.237410071942457,
+      "delta1yPct": 51.052631578947384,
+      "deltaYoYPct": 51.052631578947384,
+      "deltaYoYAbs": 0.9700000000000002,
       "history": [
-        {
-          "date": "2026-04-08",
-          "value": 1.96
-        },
         {
           "date": "2026-04-09",
           "value": 1.95
@@ -6389,6 +6385,10 @@
         },
         {
           "date": "2026-12-24",
+          "value": 2.87
+        },
+        {
+          "date": "2026-12-28",
           "value": 2.87
         }
       ]

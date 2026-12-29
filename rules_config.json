@@ -1,6 +1,6 @@
 {
-  "currentVersion": "v1.8",
-  "frozenAt": "2026-12-29",
+  "currentVersion": "v1.9",
+  "frozenAt": "2026-12-30",
   "history": [
     {
       "version": "v1.0",
@@ -90,6 +90,17 @@
         "The Quality score is unchanged: it is still the mean over the rules that have an input.",
         "Cost: an input that never exists for a company counts against it. On the 2026-12-28 feed, financials passing the gate fall from 21 to 13.",
         "No threshold or weight changed. Released the day v1.7's out-of-sample clock was due to start, so the clock starts 2026-12-29 under v1.8. preregistration_log.md Entry 0026."
+      ]
+    },
+    {
+      "version": "v1.9",
+      "frozenAt": "2026-12-30",
+      "changes": [
+        "Free cash flow is operating cash flow minus capital expenditure from the cash flow statement, trailing twelve months (the latest annual statement where that is newer). Before, the input was Yahoo's levered free cash flow estimate, which is a different quantity: 28.5bn for General Motors against 1.6bn on the statement.",
+        "Still blank for the financial companies Yahoo publishes no free cash flow for (43 on the 2026-12-29 feed). The row records which statement was used (fcfBasis).",
+        "Manufacturers that consolidate a lending arm (GM, Ford, Caterpillar, Deere, PACCAR; hand-kept list): net debt/EBITDA counts only when it clears the ceiling and Altman Z only when it is above 2.99. A figure that fails is treated as no input, because group debt is mostly the lending arm's. The 5x net debt risk gate cannot fail on the group figure.",
+        "Each scoring reason now records whether it is a strength, a weakness or neither. Two reasons are reworded. Neither changes a score.",
+        "No threshold or weight changed. On the 2026-12-29 feed 15 of 682 labels change (11 up, 4 down), all from the free cash flow input. The out-of-sample clock restarts 2026-12-30. preregistration_log.md Entry 0027, recorded after the change."
       ]
     }
   ]
