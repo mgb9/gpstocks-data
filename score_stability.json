@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-29",
-  "snapshots": 30,
+  "asOf": "2026-12-30",
+  "snapshots": 31,
   "observations": 99,
   "startScoreMin": 80,
   "regime": "Normal",
@@ -226,9 +226,9 @@
   },
   "regressionBaseline": {
     "overallMean": 81.9,
-    "rho30": 0.716,
+    "rho30": 0.736,
     "expectedChange30": 0.5,
-    "expectedChange90": 1.2,
+    "expectedChange90": 1.1,
     "expectedChange180": 1.6
   },
   "mostUnstable": [
