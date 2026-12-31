@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-30",
+  "asOf": "2026-12-31",
   "window": {
     "from": "2025-10-20",
-    "to": "2026-12-30"
+    "to": "2026-12-31"
   },
-  "pairsCompared": 194,
-  "totalEvents": 6384,
+  "pairsCompared": 195,
+  "totalEvents": 6391,
   "events": [
     {
       "ticker": "STX",
@@ -3560,6 +3560,14 @@
       "relChangePct": 328.95
     },
     {
+      "ticker": "SKYD",
+      "date": "2026-12-31",
+      "field": "revTrend3y",
+      "prev": 0.7,
+      "curr": -1.6,
+      "relChangePct": -328.57
+    },
+    {
       "ticker": "VOD.L",
       "date": "2026-12-28",
       "field": "marginTrend3y",
@@ -3998,27 +4006,19 @@
       "prev": 1.4,
       "curr": 5.4,
       "relChangePct": 285.71
-    },
-    {
-      "ticker": "ETR",
-      "date": "2026-12-28",
-      "field": "marginTrend3y",
-      "prev": 2.9,
-      "curr": 11.1,
-      "relChangePct": 282.76
     }
   ],
   "summary": {
     "byField": {
       "piotroskiF": 1336,
-      "opMargin": 1036,
+      "opMargin": 1037,
       "fcf": 718,
-      "revTrend3y": 688,
-      "marginTrend3y": 607,
+      "revTrend3y": 691,
+      "marginTrend3y": 609,
       "netDebtEbitda": 439,
       "revGrowthTTM": 249,
       "epsGrowthTTM": 232,
-      "interestCover": 197,
+      "interestCover": 198,
       "gpa": 184,
       "currentRatio": 170,
       "grossMargin": 154,
@@ -4040,10 +4040,10 @@
       "PRU": 25,
       "MDLZ": 25,
       "EQT": 24,
+      "VRSN": 24,
       "GLW": 24,
       "AJG": 23,
       "PKG": 23,
-      "VRSN": 23,
       "HLT": 22,
       "CB": 22,
       "DHI": 22,
@@ -4051,6 +4051,6 @@
     },
     "newFilingUpdates": 10000,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 32.91
+    "eventsPerPairAvg": 32.77
   }
 }
