@@ -1,11 +1,11 @@
 {
-  "asOf": "2026-12-31",
+  "asOf": "2027-01-01",
   "window": {
     "from": "2025-10-20",
-    "to": "2026-12-31"
+    "to": "2027-01-01"
   },
-  "pairsCompared": 195,
-  "totalEvents": 6391,
+  "pairsCompared": 196,
+  "totalEvents": 6393,
   "events": [
     {
       "ticker": "STX",
@@ -1606,6 +1606,14 @@
       "prev": 0,
       "curr": 0.8,
       "relChangePct": 999.0
+    },
+    {
+      "ticker": "NCC.L",
+      "date": "2027-01-01",
+      "field": "opMargin",
+      "prev": 0,
+      "curr": -0.9,
+      "relChangePct": -999.0
     },
     {
       "ticker": "EXR",
@@ -3998,24 +4006,16 @@
       "prev": 14.1,
       "curr": -26.2,
       "relChangePct": -285.82
-    },
-    {
-      "ticker": "BAB.L",
-      "date": "2026-11-11",
-      "field": "opMargin",
-      "prev": 1.4,
-      "curr": 5.4,
-      "relChangePct": 285.71
     }
   ],
   "summary": {
     "byField": {
       "piotroskiF": 1336,
-      "opMargin": 1037,
+      "opMargin": 1038,
       "fcf": 718,
       "revTrend3y": 691,
       "marginTrend3y": 609,
-      "netDebtEbitda": 439,
+      "netDebtEbitda": 440,
       "revGrowthTTM": 249,
       "epsGrowthTTM": 232,
       "interestCover": 198,
@@ -4045,12 +4045,12 @@
       "AJG": 23,
       "PKG": 23,
       "HLT": 22,
+      "NCC.L": 22,
       "CB": 22,
-      "DHI": 22,
-      "INVH": 21
+      "DHI": 22
     },
     "newFilingUpdates": 10000,
     "unclassifiedChanges": 110,
-    "eventsPerPairAvg": 32.77
+    "eventsPerPairAvg": 32.62
   }
 }

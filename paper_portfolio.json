@@ -1,7 +1,7 @@
 {
   "version": "1",
   "startDate": "2026-04-27",
-  "lastUpdated": "2026-12-31",
+  "lastUpdated": "2027-01-01",
   "config": {
     "initialCapital": 10000,
     "currency": "GBP",
@@ -31,8 +31,8 @@
       "positionPct": 5.0,
       "stopLossPrice": 89.488,
       "reviewDate": "2027-03-04",
-      "lastSeen": "2026-12-31",
-      "lastPrice": 103.9
+      "lastSeen": "2027-01-01",
+      "lastPrice": 105.58
     },
     {
       "id": "f634d08c",
@@ -45,8 +45,8 @@
       "scoreAtEntry": 75,
       "labelAtEntry": "Buy Now",
       "costBasis": 466.23,
-      "lastPrice": 36.52,
-      "lastSeen": "2026-12-31",
+      "lastPrice": 36.46,
+      "lastSeen": "2027-01-01",
       "cashCommitted": 469.75,
       "entryFee": 3.52,
       "positionPct": 5.0,
@@ -2186,14 +2186,25 @@
         "midd": 0.0,
         "vwrl": 0.0
       }
+    },
+    {
+      "date": "2027-01-01",
+      "nav": 9386.34,
+      "benchmarkPrice": 137.5,
+      "segmentNav": {
+        "spy": 914.12,
+        "isf": 0.0,
+        "midd": 0.0,
+        "vwrl": 0.0
+      }
     }
   ],
   "metrics": {
-    "totalReturnPct": -6.2,
+    "totalReturnPct": -6.14,
     "benchmarkReturnPct": 0.84,
-    "excessReturnPct": -7.04,
-    "annualizedReturnPct": -16.57,
-    "sharpe": -3.397,
+    "excessReturnPct": -6.97,
+    "annualizedReturnPct": -16.29,
+    "sharpe": -3.355,
     "maxDrawdownPct": -6.75,
     "tradeCount": 53,
     "winRatePct": 15.1,
