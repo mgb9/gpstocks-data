@@ -1,6 +1,6 @@
 {
-  "currentVersion": "v1.9",
-  "frozenAt": "2026-12-30",
+  "currentVersion": "v1.10",
+  "frozenAt": "2027-01-02",
   "history": [
     {
       "version": "v1.0",
@@ -101,6 +101,18 @@
         "Manufacturers that consolidate a lending arm (GM, Ford, Caterpillar, Deere, PACCAR; hand-kept list): net debt/EBITDA counts only when it clears the ceiling and Altman Z only when it is above 2.99. A figure that fails is treated as no input, because group debt is mostly the lending arm's. The 5x net debt risk gate cannot fail on the group figure.",
         "Each scoring reason now records whether it is a strength, a weakness or neither. Two reasons are reworded. Neither changes a score.",
         "No threshold or weight changed. On the 2026-12-29 feed 15 of 682 labels change (11 up, 4 down), all from the free cash flow input. The out-of-sample clock restarts 2026-12-30. preregistration_log.md Entry 0027, recorded after the change."
+      ]
+    },
+    {
+      "version": "v1.10",
+      "frozenAt": "2027-01-02",
+      "changes": [
+        "Leases are left out of net debt and enterprise value. Yahoo's debt includes leases while its EBITDA is after rent, so net debt/EBITDA and EV/EBITDA counted rent twice. B&M: 4.1 times becomes 1.2. leverageBasis records how each figure was made.",
+        "Free cash flow and operating cash flow of IFRS reporters (London names except DEC.L) are after lease principal and interest booked as financing, which makes them comparable with US figures. Lease principal is estimated by the lease liability due within a year. Affects FCF yield, the DCF, CFO/net income and the accruals diagnostic. Piotroski keeps reported cash flow.",
+        "EPS growth is the last twelve months against the twelve before, with the year-ago figure interpolated between annual reports. It was the latest quarter or half against the same one a year earlier. None when the year-ago figure is a loss, or when the earnings are more than 100 days behind the latest reported quarter. Revenue growth is still quarterly.",
+        "Three-year dividend growth compares windows with the same number of payments, moving both back by up to 45 days to find them. The calendar-year fallback is gone. One-off returns of capital are left out, and a company that began or resumed paying part-way through the earlier year has no figure.",
+        "The Quality/Value bonus and penalty are phased in over one point of category score (5.5 to 6.5 for +5, 3.5 to 2.5 for -3) instead of switching on at 6 and 3.",
+        "No threshold or weight changed otherwise. Replayed on the 2026-12-31 feed, 14 of 682 labels change (10 up, 4 down). The out-of-sample clock restarts 2027-01-02. preregistration_log.md Entry 0028, recorded after the change."
       ]
     }
   ]
