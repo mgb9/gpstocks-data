@@ -1,5 +1,5 @@
 {
-  "currentVersion": "v1.10",
+  "currentVersion": "v1.11",
   "frozenAt": "2027-01-02",
   "history": [
     {
@@ -113,6 +113,16 @@
         "Three-year dividend growth compares windows with the same number of payments, moving both back by up to 45 days to find them. The calendar-year fallback is gone. One-off returns of capital are left out, and a company that began or resumed paying part-way through the earlier year has no figure.",
         "The Quality/Value bonus and penalty are phased in over one point of category score (5.5 to 6.5 for +5, 3.5 to 2.5 for -3) instead of switching on at 6 and 3.",
         "No threshold or weight changed otherwise. Replayed on the 2026-12-31 feed, 14 of 682 labels change (10 up, 4 down). The out-of-sample clock restarts 2027-01-02. preregistration_log.md Entry 0028, recorded after the change."
+      ]
+    },
+    {
+      "version": "v1.11",
+      "frozenAt": "2027-01-02",
+      "changes": [
+        "One-off gains and losses (Yahoo's Total Unusual Items) are taken off EBIT for interest cover, tangible ROIC and the Altman Z-Score. Comcast's 2025 EBIT held a gain on Hulu: interest cover 6.8 becomes 4.6. ebitBasis records how EBIT was made.",
+        "EPS growth leaves out one-off gains and losses and discontinued businesses at both ends, or at neither when Yahoo lacks normalized income for a year it needs (epsGrowthBasis gains _underlying). Alphabet: 89% becomes 19%.",
+        "The free cash flow against profit rule now says when it passed because profit fell. Its score is unchanged. The red flag for lower earnings no longer says the earnings are negative.",
+        "No threshold, weight or gate changed. On the 2027-01-01 feed 8 of 682 labels change against v1.10 (6 up, 2 down), and 12 against v1.9. Dated the same day as v1.10. One data run scored all 682 stocks under v1.10, on 2027-01-01, before that date, so no v1.10 row counts as out-of-sample. preregistration_log.md Entry 0030."
       ]
     }
   ]
